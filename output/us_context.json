@@ -1,360 +1,7 @@
 {
- "generated_at": "2026-12-04T10:42:09Z",
- "count": 29,
+ "generated_at": "2026-12-05T02:56:21Z",
+ "count": 36,
  "items": {
-  "ACHC": {
-   "ticker": "ACHC",
-   "name": "Acadia Healthcare Company, Inc.",
-   "sector": "Healthcare",
-   "industry": "Medical Care Facilities",
-   "market_cap": 3457431040,
-   "description": "Acadia Healthcare Company, Inc. provides behavioral healthcare services in the United States and Puerto Rico. The company owns and operates acute inpatient psychiatric facilities; specialty treatment facilities comprising residential recovery facilities and eating disorder facilities; comprehensive treatment centers; and residential treatment centers, as well as facilities providing outpatient behavioral healthcare services for the behavioral healthcare and recovery needs of communities. Acadia Healthcare Company, Inc. was founded in 2005 and is headquartered in Franklin, Tennessee.",
-   "price": 37.19,
-   "analyst": {
-    "recommendation": "의견 없음",
-    "count": 14,
-    "target_mean": 39.07143,
-    "target_low": 19.0,
-    "target_high": 46.0,
-    "upside_pct": 5.1,
-    "breakdown": {
-     "strong_buy": 2,
-     "buy": 6,
-     "hold": 5,
-     "sell": 0,
-     "strong_sell": 1
-    }
-   },
-   "next_earnings": "2027-02-24",
-   "earnings_est": {
-    "eps_avg": 0.39196,
-    "revenue_avg": 861051700
-   },
-   "short": {
-    "pct_of_float": 22.5,
-    "days_to_cover": 5.92,
-    "level": "높음",
-    "institutions_pct": 135.7,
-    "insiders_pct": 1.5
-   },
-   "health": {
-    "overall": "C",
-    "overall_word": "보통",
-    "items": [
-     {
-      "key": "debt",
-      "name": "부채비율",
-      "value": 112.185,
-      "unit": "%",
-      "grade": "C",
-      "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
-      "word": "보통"
-     },
-     {
-      "key": "liquidity",
-      "name": "유동비율",
-      "value": 1.597,
-      "unit": "x",
-      "grade": "B",
-      "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
-      "word": "좋음"
-     },
-     {
-      "key": "fcf",
-      "name": "잉여현금흐름/매출",
-      "value": 1.0,
-      "unit": "%",
-      "grade": "B",
-      "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
-      "word": "좋음"
-     },
-     {
-      "key": "op_margin",
-      "name": "영업이익률",
-      "value": 9.8,
-      "unit": "%",
-      "grade": "C",
-      "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
-      "word": "보통"
-     },
-     {
-      "key": "growth",
-      "name": "매출 성장(yoy)",
-      "value": 5.1,
-      "unit": "%",
-      "grade": "C",
-      "note": "최근 분기 매출의 전년 대비 성장",
-      "word": "보통"
-     },
-     {
-      "key": "roe",
-      "name": "ROE",
-      "value": -40.5,
-      "unit": "%",
-      "grade": "F",
-      "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
-      "word": "위험"
-     },
-     {
-      "key": "net_margin",
-      "name": "순이익률",
-      "value": -33.1,
-      "unit": "%",
-      "grade": "F",
-      "note": "매출에서 최종적으로 남는 비율",
-      "word": "위험"
-     }
-    ],
-    "piotroski": {
-     "score": 5,
-     "points": {
-      "순이익 흑자": false,
-      "영업현금흐름 흑자": true,
-      "ROA 개선": false,
-      "현금흐름 > 순이익": true,
-      "장기부채 감소": false,
-      "유동비율 개선": true,
-      "신주 발행 없음": false,
-      "매출총이익률 개선": true,
-      "자산회전율 개선": true
-     }
-    },
-    "altman": {
-     "z": 0.53,
-     "zone": "위험"
-    },
-    "summary": "재무건전성 종합 C (보통) · 부채가 현금보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 5/9 (보통) · 알트만 Z 0.53 (위험)",
-    "cash": 163307008,
-    "debt": 2526828032,
-    "years": [
-     {
-      "year": "2025",
-      "revenue": 3312769000.0,
-      "operating_income": 387965000.0,
-      "net_income": -1102772000.0,
-      "eps": null,
-      "operating_cash_flow": 131898000.0,
-      "free_cash_flow": -439909000.0,
-      "total_debt": 2644177000.0,
-      "cash": 133242000.0,
-      "equity": 1948960000.0
-     },
-     {
-      "year": "2024",
-      "revenue": 3153963000.0,
-      "operating_income": 522276000.0,
-      "net_income": 255612000.0,
-      "eps": null,
-      "operating_cash_flow": 129693000.0,
-      "free_cash_flow": -560692000.0,
-      "total_debt": 2085288000.0,
-      "cash": 76305000.0,
-      "equity": 3073715000.0
-     },
-     {
-      "year": "2023",
-      "revenue": 2928738000.0,
-      "operating_income": 513015000.0,
-      "net_income": -21667000.0,
-      "eps": null,
-      "operating_cash_flow": 462340000.0,
-      "free_cash_flow": 38207000.0,
-      "total_debt": 1499833000.0,
-      "cash": 100073000.0,
-      "equity": 2781974000.0
-     },
-     {
-      "year": "2022",
-      "revenue": 2610399000.0,
-      "operating_income": 467695000.0,
-      "net_income": 273139000.0,
-      "eps": null,
-      "operating_cash_flow": 380569000.0,
-      "free_cash_flow": 84420000.0,
-      "total_debt": 1529673000.0,
-      "cash": 97649000.0,
-      "equity": 2812727000.0
-     }
-    ]
-   },
-   "valuation": {
-    "trailing_pe": null,
-    "forward_pe": 18.344505,
-    "price_to_book": 1.671686,
-    "peg": null
-   },
-   "news": [],
-   "updated": "2026-12-04T10:42:09.369609+00:00"
-  },
-  "AII": {
-   "ticker": "AII",
-   "name": "American Integrity Insurance Gr",
-   "sector": "Financial Services",
-   "industry": "Insurance - Property & Casualty",
-   "market_cap": 583348160,
-   "description": "American Integrity Insurance Group, Inc., together with its subsidiaries, operates as an insurance company in the United States. The company offers personal residential property insurance for single-family homeowners and condominium owners, as well as coverage for vacant dwellings and investment properties. It also provides manufactured home, commercial residential, dwelling property, and specialty insurance products. In addition, the company offers optional endorsements that provide higher levels of standard coverage and optional coverage, such as personal injury, animal liability, identity r",
-   "price": 29.77,
-   "analyst": {
-    "recommendation": "매수",
-    "count": 4,
-    "target_mean": 32.75,
-    "target_low": 32.0,
-    "target_high": 34.0,
-    "upside_pct": 10.0,
-    "breakdown": {
-     "strong_buy": 4,
-     "buy": 1,
-     "hold": 1,
-     "sell": 0,
-     "strong_sell": 0
-    }
-   },
-   "next_earnings": "2027-02-23",
-   "earnings_est": {
-    "eps_avg": 0.228,
-    "revenue_avg": 117047500
-   },
-   "short": {
-    "pct_of_float": 5.6,
-    "days_to_cover": 2.97,
-    "level": "보통",
-    "institutions_pct": 64.1,
-    "insiders_pct": 35.2
-   },
-   "health": {
-    "overall": "A",
-    "overall_word": "매우 좋음",
-    "items": [
-     {
-      "key": "debt",
-      "name": "부채비율",
-      "value": 8.56,
-      "unit": "%",
-      "grade": "A",
-      "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
-      "word": "매우 좋음"
-     },
-     {
-      "key": "liquidity",
-      "name": "유동비율",
-      "value": 1.23,
-      "unit": "x",
-      "grade": "C",
-      "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
-      "word": "보통"
-     },
-     {
-      "key": "fcf",
-      "name": "잉여현금흐름/매출",
-      "value": 94.1,
-      "unit": "%",
-      "grade": "A",
-      "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
-      "word": "매우 좋음"
-     },
-     {
-      "key": "op_margin",
-      "name": "영업이익률",
-      "value": 36.4,
-      "unit": "%",
-      "grade": "A",
-      "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
-      "word": "매우 좋음"
-     },
-     {
-      "key": "growth",
-      "name": "매출 성장(yoy)",
-      "value": 83.0,
-      "unit": "%",
-      "grade": "A",
-      "note": "최근 분기 매출의 전년 대비 성장",
-      "word": "매우 좋음"
-     },
-     {
-      "key": "roe",
-      "name": "ROE",
-      "value": 29.2,
-      "unit": "%",
-      "grade": "A",
-      "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
-      "word": "매우 좋음"
-     },
-     {
-      "key": "net_margin",
-      "name": "순이익률",
-      "value": 26.6,
-      "unit": "%",
-      "grade": "A",
-      "note": "매출에서 최종적으로 남는 비율",
-      "word": "매우 좋음"
-     }
-    ],
-    "piotroski": {
-     "score": 6,
-     "points": {
-      "순이익 흑자": true,
-      "영업현금흐름 흑자": true,
-      "ROA 개선": true,
-      "현금흐름 > 순이익": true,
-      "장기부채 감소": true,
-      "유동비율 개선": false,
-      "신주 발행 없음": false,
-      "매출총이익률 개선": false,
-      "자산회전율 개선": true
-     }
-    },
-    "altman": null,
-    "summary": "재무건전성 종합 A (매우 좋음) · 현금이 부채보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 6/9 (보통)",
-    "cash": 319382016,
-    "debt": 33483000,
-    "years": [
-     {
-      "year": "2025",
-      "revenue": 276485000.0,
-      "operating_income": null,
-      "net_income": 99621000.0,
-      "eps": null,
-      "operating_cash_flow": 138192000.0,
-      "free_cash_flow": 133175000.0,
-      "total_debt": 1076000.0,
-      "cash": 203902000.0,
-      "equity": 337022000.0
-     },
-     {
-      "year": "2024",
-      "revenue": 204354000.0,
-      "operating_income": null,
-      "net_income": 39742000.0,
-      "eps": null,
-      "operating_cash_flow": 148909000.0,
-      "free_cash_flow": 147602000.0,
-      "total_debt": 3641000.0,
-      "cash": 173220000.0,
-      "equity": 162392000.0
-     },
-     {
-      "year": "2023",
-      "revenue": 200871000.0,
-      "operating_income": null,
-      "net_income": 37797000.0,
-      "eps": null,
-      "operating_cash_flow": 64438000.0,
-      "free_cash_flow": 63682000.0,
-      "total_debt": 6082000.0,
-      "cash": 61645000.0,
-      "equity": 133966000.0
-     }
-    ]
-   },
-   "valuation": {
-    "trailing_pe": 5.7250004,
-    "forward_pe": 7.9983883,
-    "price_to_book": 1.4913336,
-    "peg": null
-   },
-   "news": [],
-   "updated": "2026-12-04T10:42:09.369609+00:00"
-  },
   "APA": {
    "ticker": "APA",
    "name": "APA Corporation",
@@ -537,7 +184,176 @@
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-04T10:42:09.369609+00:00"
+   "updated": "2026-12-05T02:56:21.043767+00:00"
+  },
+  "APPF": {
+   "ticker": "APPF",
+   "name": "",
+   "sector": "",
+   "industry": "",
+   "market_cap": null,
+   "description": "",
+   "price": null,
+   "analyst": {
+    "recommendation": "정보 없음",
+    "count": null,
+    "target_mean": null,
+    "target_low": null,
+    "target_high": null,
+    "upside_pct": null
+   },
+   "short": {
+    "pct_of_float": null,
+    "days_to_cover": null,
+    "level": null,
+    "institutions_pct": null,
+    "insiders_pct": null
+   },
+   "health": {
+    "overall": null,
+    "overall_word": null,
+    "items": [
+     {
+      "key": "debt",
+      "name": "부채비율",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "liquidity",
+      "name": "유동비율",
+      "value": null,
+      "unit": "x",
+      "grade": null,
+      "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
+      "word": "정보 없음"
+     },
+     {
+      "key": "fcf",
+      "name": "잉여현금흐름/매출",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
+      "word": "정보 없음"
+     },
+     {
+      "key": "op_margin",
+      "name": "영업이익률",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "growth",
+      "name": "매출 성장(yoy)",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "최근 분기 매출의 전년 대비 성장",
+      "word": "정보 없음"
+     },
+     {
+      "key": "roe",
+      "name": "ROE",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "net_margin",
+      "name": "순이익률",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "매출에서 최종적으로 남는 비율",
+      "word": "정보 없음"
+     }
+    ],
+    "piotroski": {
+     "score": 5,
+     "points": {
+      "순이익 흑자": true,
+      "영업현금흐름 흑자": true,
+      "ROA 개선": false,
+      "현금흐름 > 순이익": true,
+      "장기부채 감소": false,
+      "유동비율 개선": false,
+      "신주 발행 없음": true,
+      "매출총이익률 개선": false,
+      "자산회전율 개선": true
+     }
+    },
+    "altman": null,
+    "summary": "피오트로스키 F점수 5/9 (보통)",
+    "cash": null,
+    "debt": null,
+    "years": [
+     {
+      "year": "2025",
+      "revenue": 950822000.0,
+      "operating_income": 152917000.0,
+      "net_income": 140923000.0,
+      "eps": 3.88,
+      "operating_cash_flow": 242105000.0,
+      "free_cash_flow": 235510000.0,
+      "total_debt": 38160000.0,
+      "cash": 106967000.0,
+      "equity": 542579000.0
+     },
+     {
+      "year": "2024",
+      "revenue": 794202000.0,
+      "operating_income": 135644000.0,
+      "net_income": 204068000.0,
+      "eps": 5.55,
+      "operating_cash_flow": 188159000.0,
+      "free_cash_flow": 180973000.0,
+      "total_debt": 41749000.0,
+      "cash": 42504000.0,
+      "equity": 519290000.0
+     },
+     {
+      "year": "2023",
+      "revenue": 620445000.0,
+      "operating_income": 963000.0,
+      "net_income": 2702000.0,
+      "eps": 0.07,
+      "operating_cash_flow": 60283000.0,
+      "free_cash_flow": 46417000.0,
+      "total_debt": 44740000.0,
+      "cash": 49509000.0,
+      "equity": 297312000.0
+     },
+     {
+      "year": "2022",
+      "revenue": 471883000.0,
+      "operating_income": -72370000.0,
+      "net_income": -68119000.0,
+      "eps": -1.95,
+      "operating_cash_flow": 25365000.0,
+      "free_cash_flow": 4137000.0,
+      "total_debt": 53594000.0,
+      "cash": 70769000.0,
+      "equity": 265546000.0
+     }
+    ]
+   },
+   "valuation": {
+    "trailing_pe": null,
+    "forward_pe": null,
+    "price_to_book": null,
+    "peg": null
+   },
+   "news": [],
+   "updated": "2026-12-05T02:56:21.043767+00:00"
   },
   "APPN": {
    "ticker": "APPN",
@@ -721,7 +537,7 @@
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-04T10:42:09.369609+00:00"
+   "updated": "2026-12-05T02:56:21.043767+00:00"
   },
   "ARDT": {
    "ticker": "ARDT",
@@ -905,7 +721,514 @@
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-04T10:42:09.369609+00:00"
+   "updated": "2026-12-05T02:56:21.043767+00:00"
+  },
+  "ARQ": {
+   "ticker": "ARQ",
+   "name": "",
+   "sector": "",
+   "industry": "",
+   "market_cap": null,
+   "description": "",
+   "price": null,
+   "analyst": {
+    "recommendation": "정보 없음",
+    "count": null,
+    "target_mean": null,
+    "target_low": null,
+    "target_high": null,
+    "upside_pct": null
+   },
+   "short": {
+    "pct_of_float": null,
+    "days_to_cover": null,
+    "level": null,
+    "institutions_pct": null,
+    "insiders_pct": null
+   },
+   "health": {
+    "overall": null,
+    "overall_word": null,
+    "items": [
+     {
+      "key": "debt",
+      "name": "부채비율",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "liquidity",
+      "name": "유동비율",
+      "value": null,
+      "unit": "x",
+      "grade": null,
+      "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
+      "word": "정보 없음"
+     },
+     {
+      "key": "fcf",
+      "name": "잉여현금흐름/매출",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
+      "word": "정보 없음"
+     },
+     {
+      "key": "op_margin",
+      "name": "영업이익률",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "growth",
+      "name": "매출 성장(yoy)",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "최근 분기 매출의 전년 대비 성장",
+      "word": "정보 없음"
+     },
+     {
+      "key": "roe",
+      "name": "ROE",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "net_margin",
+      "name": "순이익률",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "매출에서 최종적으로 남는 비율",
+      "word": "정보 없음"
+     }
+    ],
+    "piotroski": {
+     "score": 2,
+     "points": {
+      "순이익 흑자": false,
+      "영업현금흐름 흑자": false,
+      "ROA 개선": false,
+      "현금흐름 > 순이익": true,
+      "장기부채 감소": false,
+      "유동비율 개선": false,
+      "신주 발행 없음": false,
+      "매출총이익률 개선": false,
+      "자산회전율 개선": true
+     }
+    },
+    "altman": null,
+    "summary": "피오트로스키 F점수 2/9 (취약)",
+    "cash": null,
+    "debt": null,
+    "years": [
+     {
+      "year": "2025",
+      "revenue": 120336000.0,
+      "operating_income": -8106000.0,
+      "net_income": -52610000.0,
+      "eps": -1.27,
+      "operating_cash_flow": -2730000.0,
+      "free_cash_flow": -11306000.0,
+      "total_debt": 37393000.0,
+      "cash": 6573000.0,
+      "equity": 167963000.0
+     },
+     {
+      "year": "2024",
+      "revenue": 108959000.0,
+      "operating_income": -1895000.0,
+      "net_income": -5109000.0,
+      "eps": -0.14,
+      "operating_cash_flow": 10477000.0,
+      "free_cash_flow": -74693000.0,
+      "total_debt": 34363000.0,
+      "cash": 13516000.0,
+      "equity": 217276000.0
+     },
+     {
+      "year": "2023",
+      "revenue": 99183000.0,
+      "operating_income": -16066000.0,
+      "net_income": -12249000.0,
+      "eps": -0.42,
+      "operating_cash_flow": -16653000.0,
+      "free_cash_flow": -44169000.0,
+      "total_debt": 31741000.0,
+      "cash": 45361000.0,
+      "equity": 178400000.0
+     },
+     {
+      "year": "2022",
+      "revenue": 102987000.0,
+      "operating_income": -12068000.0,
+      "net_income": -8917000.0,
+      "eps": -0.48,
+      "operating_cash_flow": -6061000.0,
+      "free_cash_flow": -14975000.0,
+      "total_debt": 12438000.0,
+      "cash": 66432000.0,
+      "equity": 139979000.0
+     }
+    ]
+   },
+   "valuation": {
+    "trailing_pe": null,
+    "forward_pe": null,
+    "price_to_book": null,
+    "peg": null
+   },
+   "news": [],
+   "updated": "2026-12-05T02:56:21.043767+00:00"
+  },
+  "ASH": {
+   "ticker": "ASH",
+   "name": "",
+   "sector": "",
+   "industry": "",
+   "market_cap": null,
+   "description": "",
+   "price": null,
+   "analyst": {
+    "recommendation": "정보 없음",
+    "count": null,
+    "target_mean": null,
+    "target_low": null,
+    "target_high": null,
+    "upside_pct": null
+   },
+   "short": {
+    "pct_of_float": null,
+    "days_to_cover": null,
+    "level": null,
+    "institutions_pct": null,
+    "insiders_pct": null
+   },
+   "health": {
+    "overall": null,
+    "overall_word": null,
+    "items": [
+     {
+      "key": "debt",
+      "name": "부채비율",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "liquidity",
+      "name": "유동비율",
+      "value": null,
+      "unit": "x",
+      "grade": null,
+      "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
+      "word": "정보 없음"
+     },
+     {
+      "key": "fcf",
+      "name": "잉여현금흐름/매출",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
+      "word": "정보 없음"
+     },
+     {
+      "key": "op_margin",
+      "name": "영업이익률",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "growth",
+      "name": "매출 성장(yoy)",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "최근 분기 매출의 전년 대비 성장",
+      "word": "정보 없음"
+     },
+     {
+      "key": "roe",
+      "name": "ROE",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "net_margin",
+      "name": "순이익률",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "매출에서 최종적으로 남는 비율",
+      "word": "정보 없음"
+     }
+    ],
+    "piotroski": {
+     "score": 8,
+     "points": {
+      "순이익 흑자": true,
+      "영업현금흐름 흑자": true,
+      "ROA 개선": true,
+      "현금흐름 > 순이익": true,
+      "장기부채 감소": false,
+      "유동비율 개선": true,
+      "신주 발행 없음": true,
+      "매출총이익률 개선": true,
+      "자산회전율 개선": true
+     }
+    },
+    "altman": null,
+    "summary": "피오트로스키 F점수 8/9 (우량)",
+    "cash": null,
+    "debt": null,
+    "years": [
+     {
+      "year": "2026",
+      "revenue": 1863000000.0,
+      "operating_income": 109000000.0,
+      "net_income": 4000000.0,
+      "eps": 0.09,
+      "operating_cash_flow": 339000000.0,
+      "free_cash_flow": 251000000.0,
+      "total_debt": 1472000000.0,
+      "cash": 480000000.0,
+      "equity": 1848000000.0
+     },
+     {
+      "year": "2025",
+      "revenue": 1824000000.0,
+      "operating_income": 88000000.0,
+      "net_income": -845000000.0,
+      "eps": -18.23,
+      "operating_cash_flow": 94000000.0,
+      "free_cash_flow": -4000000.0,
+      "total_debt": 1490000000.0,
+      "cash": 215000000.0,
+      "equity": 1904000000.0
+     },
+     {
+      "year": "2024",
+      "revenue": 2113000000.0,
+      "operating_income": 83000000.0,
+      "net_income": 169000000.0,
+      "eps": 3.36,
+      "operating_cash_flow": 411000000.0,
+      "free_cash_flow": 274000000.0,
+      "total_debt": 1468000000.0,
+      "cash": 300000000.0,
+      "equity": 2868000000.0
+     },
+     {
+      "year": "2023",
+      "revenue": 2191000000.0,
+      "operating_income": 159000000.0,
+      "net_income": 178000000.0,
+      "eps": 3.31,
+      "operating_cash_flow": 243000000.0,
+      "free_cash_flow": 73000000.0,
+      "total_debt": 1458000000.0,
+      "cash": 417000000.0,
+      "equity": 3097000000.0
+     }
+    ]
+   },
+   "valuation": {
+    "trailing_pe": null,
+    "forward_pe": null,
+    "price_to_book": null,
+    "peg": null
+   },
+   "news": [],
+   "updated": "2026-12-05T02:56:21.043767+00:00"
+  },
+  "ATEN": {
+   "ticker": "ATEN",
+   "name": "",
+   "sector": "",
+   "industry": "",
+   "market_cap": null,
+   "description": "",
+   "price": null,
+   "analyst": {
+    "recommendation": "정보 없음",
+    "count": null,
+    "target_mean": null,
+    "target_low": null,
+    "target_high": null,
+    "upside_pct": null
+   },
+   "short": {
+    "pct_of_float": null,
+    "days_to_cover": null,
+    "level": null,
+    "institutions_pct": null,
+    "insiders_pct": null
+   },
+   "health": {
+    "overall": null,
+    "overall_word": null,
+    "items": [
+     {
+      "key": "debt",
+      "name": "부채비율",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "liquidity",
+      "name": "유동비율",
+      "value": null,
+      "unit": "x",
+      "grade": null,
+      "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
+      "word": "정보 없음"
+     },
+     {
+      "key": "fcf",
+      "name": "잉여현금흐름/매출",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
+      "word": "정보 없음"
+     },
+     {
+      "key": "op_margin",
+      "name": "영업이익률",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "growth",
+      "name": "매출 성장(yoy)",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "최근 분기 매출의 전년 대비 성장",
+      "word": "정보 없음"
+     },
+     {
+      "key": "roe",
+      "name": "ROE",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "net_margin",
+      "name": "순이익률",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "매출에서 최종적으로 남는 비율",
+      "word": "정보 없음"
+     }
+    ],
+    "piotroski": {
+     "score": 5,
+     "points": {
+      "순이익 흑자": true,
+      "영업현금흐름 흑자": true,
+      "ROA 개선": false,
+      "현금흐름 > 순이익": true,
+      "장기부채 감소": false,
+      "유동비율 개선": true,
+      "신주 발행 없음": true,
+      "매출총이익률 개선": false,
+      "자산회전율 개선": false
+     }
+    },
+    "altman": null,
+    "summary": "피오트로스키 F점수 5/9 (보통)",
+    "cash": null,
+    "debt": null,
+    "years": [
+     {
+      "year": "2025",
+      "revenue": 290557000.0,
+      "operating_income": 47142000.0,
+      "net_income": 42137000.0,
+      "eps": 0.57,
+      "operating_cash_flow": 84894000.0,
+      "free_cash_flow": 64766000.0,
+      "total_debt": 227758000.0,
+      "cash": 71139000.0,
+      "equity": 211546000.0
+     },
+     {
+      "year": "2024",
+      "revenue": 261696000.0,
+      "operating_income": 43968000.0,
+      "net_income": 50140000.0,
+      "eps": 0.67,
+      "operating_cash_flow": 90492000.0,
+      "free_cash_flow": 78224000.0,
+      "total_debt": 11938000.0,
+      "cash": 95129000.0,
+      "equity": 231829000.0
+     },
+     {
+      "year": "2023",
+      "revenue": 251700000.0,
+      "operating_income": 38648000.0,
+      "net_income": 39970000.0,
+      "eps": 0.24,
+      "operating_cash_flow": 44514000.0,
+      "free_cash_flow": 33618000.0,
+      "total_debt": 16820000.0,
+      "cash": 97244000.0,
+      "equity": 207876000.0
+     },
+     {
+      "year": "2022",
+      "revenue": 280338000.0,
+      "operating_income": 53079000.0,
+      "net_income": 46908000.0,
+      "eps": 0.6,
+      "operating_cash_flow": 66100000.0,
+      "free_cash_flow": 55301000.0,
+      "total_debt": 21638000.0,
+      "cash": 67971000.0,
+      "equity": 181012000.0
+     }
+    ]
+   },
+   "valuation": {
+    "trailing_pe": null,
+    "forward_pe": null,
+    "price_to_book": null,
+    "peg": null
+   },
+   "news": [],
+   "updated": "2026-12-05T02:56:21.043767+00:00"
   },
   "AZTA": {
    "ticker": "AZTA",
@@ -1089,7 +1412,514 @@
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-04T10:42:09.369609+00:00"
+   "updated": "2026-12-05T02:56:21.043767+00:00"
+  },
+  "BRBR": {
+   "ticker": "BRBR",
+   "name": "",
+   "sector": "",
+   "industry": "",
+   "market_cap": null,
+   "description": "",
+   "price": null,
+   "analyst": {
+    "recommendation": "정보 없음",
+    "count": null,
+    "target_mean": null,
+    "target_low": null,
+    "target_high": null,
+    "upside_pct": null
+   },
+   "short": {
+    "pct_of_float": null,
+    "days_to_cover": null,
+    "level": null,
+    "institutions_pct": null,
+    "insiders_pct": null
+   },
+   "health": {
+    "overall": null,
+    "overall_word": null,
+    "items": [
+     {
+      "key": "debt",
+      "name": "부채비율",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "liquidity",
+      "name": "유동비율",
+      "value": null,
+      "unit": "x",
+      "grade": null,
+      "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
+      "word": "정보 없음"
+     },
+     {
+      "key": "fcf",
+      "name": "잉여현금흐름/매출",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
+      "word": "정보 없음"
+     },
+     {
+      "key": "op_margin",
+      "name": "영업이익률",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "growth",
+      "name": "매출 성장(yoy)",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "최근 분기 매출의 전년 대비 성장",
+      "word": "정보 없음"
+     },
+     {
+      "key": "roe",
+      "name": "ROE",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "net_margin",
+      "name": "순이익률",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "매출에서 최종적으로 남는 비율",
+      "word": "정보 없음"
+     }
+    ],
+    "piotroski": {
+     "score": 4,
+     "points": {
+      "순이익 흑자": true,
+      "영업현금흐름 흑자": true,
+      "ROA 개선": false,
+      "현금흐름 > 순이익": false,
+      "장기부채 감소": false,
+      "유동비율 개선": true,
+      "신주 발행 없음": false,
+      "매출총이익률 개선": false,
+      "자산회전율 개선": true
+     }
+    },
+    "altman": null,
+    "summary": "피오트로스키 F점수 4/9 (보통)",
+    "cash": null,
+    "debt": null,
+    "years": [
+     {
+      "year": "2026",
+      "revenue": 2398400000.0,
+      "operating_income": 277700000.0,
+      "net_income": 147400000.0,
+      "eps": null,
+      "operating_cash_flow": 126000000.0,
+      "free_cash_flow": 116600000.0,
+      "total_debt": 1045600000.0,
+      "cash": 20100000.0,
+      "equity": -425500000.0
+     },
+     {
+      "year": "2025",
+      "revenue": 2316600000.0,
+      "operating_income": 357400000.0,
+      "net_income": 216200000.0,
+      "eps": 1.68,
+      "operating_cash_flow": 260600000.0,
+      "free_cash_flow": 255900000.0,
+      "total_debt": 1084300000.0,
+      "cash": 71800000.0,
+      "equity": -453900000.0
+     },
+     {
+      "year": "2024",
+      "revenue": 1996200000.0,
+      "operating_income": 387700000.0,
+      "net_income": 246500000.0,
+      "eps": 1.86,
+      "operating_cash_flow": 199600000.0,
+      "free_cash_flow": 197800000.0,
+      "total_debt": 833100000.0,
+      "cash": 70800000.0,
+      "equity": -205900000.0
+     },
+     {
+      "year": "2023",
+      "revenue": 1666800000.0,
+      "operating_income": 287300000.0,
+      "net_income": 165500000.0,
+      "eps": 1.23,
+      "operating_cash_flow": 215600000.0,
+      "free_cash_flow": 213800000.0,
+      "total_debt": 856800000.0,
+      "cash": 48400000.0,
+      "equity": -323500000.0
+     }
+    ]
+   },
+   "valuation": {
+    "trailing_pe": null,
+    "forward_pe": null,
+    "price_to_book": null,
+    "peg": null
+   },
+   "news": [],
+   "updated": "2026-12-05T02:56:21.043767+00:00"
+  },
+  "CAH": {
+   "ticker": "CAH",
+   "name": "",
+   "sector": "",
+   "industry": "",
+   "market_cap": null,
+   "description": "",
+   "price": null,
+   "analyst": {
+    "recommendation": "정보 없음",
+    "count": null,
+    "target_mean": null,
+    "target_low": null,
+    "target_high": null,
+    "upside_pct": null
+   },
+   "short": {
+    "pct_of_float": null,
+    "days_to_cover": null,
+    "level": null,
+    "institutions_pct": null,
+    "insiders_pct": null
+   },
+   "health": {
+    "overall": null,
+    "overall_word": null,
+    "items": [
+     {
+      "key": "debt",
+      "name": "부채비율",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "liquidity",
+      "name": "유동비율",
+      "value": null,
+      "unit": "x",
+      "grade": null,
+      "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
+      "word": "정보 없음"
+     },
+     {
+      "key": "fcf",
+      "name": "잉여현금흐름/매출",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
+      "word": "정보 없음"
+     },
+     {
+      "key": "op_margin",
+      "name": "영업이익률",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "growth",
+      "name": "매출 성장(yoy)",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "최근 분기 매출의 전년 대비 성장",
+      "word": "정보 없음"
+     },
+     {
+      "key": "roe",
+      "name": "ROE",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "net_margin",
+      "name": "순이익률",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "매출에서 최종적으로 남는 비율",
+      "word": "정보 없음"
+     }
+    ],
+    "piotroski": {
+     "score": 8,
+     "points": {
+      "순이익 흑자": true,
+      "영업현금흐름 흑자": true,
+      "ROA 개선": true,
+      "현금흐름 > 순이익": true,
+      "장기부채 감소": true,
+      "유동비율 개선": false,
+      "신주 발행 없음": true,
+      "매출총이익률 개선": true,
+      "자산회전율 개선": true
+     }
+    },
+    "altman": null,
+    "summary": "피오트로스키 F점수 8/9 (우량)",
+    "cash": null,
+    "debt": null,
+    "years": [
+     {
+      "year": "2026",
+      "revenue": 254248000000.0,
+      "operating_income": 3173000000.0,
+      "net_income": 1714000000.0,
+      "eps": 7.23,
+      "operating_cash_flow": 5174000000.0,
+      "free_cash_flow": 4525000000.0,
+      "total_debt": 8886000000.0,
+      "cash": 4856000000.0,
+      "equity": -2883000000.0
+     },
+     {
+      "year": "2025",
+      "revenue": 222578000000.0,
+      "operating_income": 2322000000.0,
+      "net_income": 1561000000.0,
+      "eps": 6.45,
+      "operating_cash_flow": 2397000000.0,
+      "free_cash_flow": 1850000000.0,
+      "total_debt": 8527000000.0,
+      "cash": 3874000000.0,
+      "equity": -2781000000.0
+     },
+     {
+      "year": "2024",
+      "revenue": 226827000000.0,
+      "operating_income": 2130000000.0,
+      "net_income": 852000000.0,
+      "eps": 3.45,
+      "operating_cash_flow": 3762000000.0,
+      "free_cash_flow": 3251000000.0,
+      "total_debt": 5092000000.0,
+      "cash": 5133000000.0,
+      "equity": -3213000000.0
+     },
+     {
+      "year": "2023",
+      "revenue": 204979000000.0,
+      "operating_income": 1789000000.0,
+      "net_income": 330000000.0,
+      "eps": 1.0,
+      "operating_cash_flow": 2844000000.0,
+      "free_cash_flow": 2363000000.0,
+      "total_debt": 4701000000.0,
+      "cash": 4076000000.0,
+      "equity": -2958000000.0
+     }
+    ]
+   },
+   "valuation": {
+    "trailing_pe": null,
+    "forward_pe": null,
+    "price_to_book": null,
+    "peg": 1.2874
+   },
+   "news": [],
+   "updated": "2026-12-05T02:56:21.043767+00:00"
+  },
+  "CARS": {
+   "ticker": "CARS",
+   "name": "",
+   "sector": "",
+   "industry": "",
+   "market_cap": null,
+   "description": "",
+   "price": null,
+   "analyst": {
+    "recommendation": "정보 없음",
+    "count": null,
+    "target_mean": null,
+    "target_low": null,
+    "target_high": null,
+    "upside_pct": null
+   },
+   "short": {
+    "pct_of_float": null,
+    "days_to_cover": null,
+    "level": null,
+    "institutions_pct": null,
+    "insiders_pct": null
+   },
+   "health": {
+    "overall": null,
+    "overall_word": null,
+    "items": [
+     {
+      "key": "debt",
+      "name": "부채비율",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "liquidity",
+      "name": "유동비율",
+      "value": null,
+      "unit": "x",
+      "grade": null,
+      "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
+      "word": "정보 없음"
+     },
+     {
+      "key": "fcf",
+      "name": "잉여현금흐름/매출",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
+      "word": "정보 없음"
+     },
+     {
+      "key": "op_margin",
+      "name": "영업이익률",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "growth",
+      "name": "매출 성장(yoy)",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "최근 분기 매출의 전년 대비 성장",
+      "word": "정보 없음"
+     },
+     {
+      "key": "roe",
+      "name": "ROE",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "net_margin",
+      "name": "순이익률",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "매출에서 최종적으로 남는 비율",
+      "word": "정보 없음"
+     }
+    ],
+    "piotroski": {
+     "score": 7,
+     "points": {
+      "순이익 흑자": true,
+      "영업현금흐름 흑자": true,
+      "ROA 개선": false,
+      "현금흐름 > 순이익": true,
+      "장기부채 감소": false,
+      "유동비율 개선": true,
+      "신주 발행 없음": true,
+      "매출총이익률 개선": true,
+      "자산회전율 개선": true
+     }
+    },
+    "altman": null,
+    "summary": "피오트로스키 F점수 7/9 (우량)",
+    "cash": null,
+    "debt": null,
+    "years": [
+     {
+      "year": "2025",
+      "revenue": 723239000.0,
+      "operating_income": 60250000.0,
+      "net_income": 20052000.0,
+      "eps": 0.32,
+      "operating_cash_flow": 151639000.0,
+      "free_cash_flow": 125734000.0,
+      "total_debt": 451516000.0,
+      "cash": 56236000.0,
+      "equity": 472530000.0
+     },
+     {
+      "year": "2024",
+      "revenue": 719152000.0,
+      "operating_income": 53498000.0,
+      "net_income": 48188000.0,
+      "eps": 0.72,
+      "operating_cash_flow": 152524000.0,
+      "free_cash_flow": 128143000.0,
+      "total_debt": 455288000.0,
+      "cash": 50673000.0,
+      "equity": 511485000.0
+     },
+     {
+      "year": "2023",
+      "revenue": 689183000.0,
+      "operating_income": 54116000.0,
+      "net_income": 118442000.0,
+      "eps": 1.74,
+      "operating_cash_flow": 136720000.0,
+      "free_cash_flow": 115838000.0,
+      "total_debt": 483248000.0,
+      "cash": 39198000.0,
+      "equity": 492108000.0
+     },
+     {
+      "year": "2022",
+      "revenue": 653876000.0,
+      "operating_income": 66036000.0,
+      "net_income": 17206000.0,
+      "eps": 0.25,
+      "operating_cash_flow": 128511000.0,
+      "free_cash_flow": 108797000.0,
+      "total_debt": 472383000.0,
+      "cash": 31715000.0,
+      "equity": 384430000.0
+     }
+    ]
+   },
+   "valuation": {
+    "trailing_pe": null,
+    "forward_pe": null,
+    "price_to_book": null,
+    "peg": null
+   },
+   "news": [],
+   "updated": "2026-12-05T02:56:21.043767+00:00"
   },
   "CBIO": {
    "ticker": "CBIO",
@@ -1219,7 +2049,7 @@
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-04T10:42:09.369609+00:00"
+   "updated": "2026-12-05T02:56:21.043767+00:00"
   },
   "CLMB": {
    "ticker": "CLMB",
@@ -1403,293 +2233,97 @@
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-04T10:42:09.369609+00:00"
+   "updated": "2026-12-05T02:56:21.043767+00:00"
   },
-  "COTY": {
-   "ticker": "COTY",
-   "name": "Coty Inc.",
-   "sector": "Consumer Defensive",
-   "industry": "Household & Personal Products",
-   "market_cap": 3921976576,
-   "description": "Coty Inc., together with its subsidiaries, manufactures, markets, distributes, and sells branded beauty products in the United States and internationally. It operates through two segments: Prestige and Consumer Beauty. The company provides fragrances, color cosmetics, and skin and body care products. It offers prestige products through prestige retailers, including perfumeries, department stores, e-retailers, direct-to-consumer websites, and duty-free shops under Burberry, Calvin Klein, Chloe, Davidoff, Escada, Etro, Gucci, Hugo Boss, Infiniment Coty Paris, Jil Sander, Joop!, Kylie Cosmetics b",
-   "price": 4.45,
+  "DCTH": {
+   "ticker": "DCTH",
+   "name": "",
+   "sector": "",
+   "industry": "",
+   "market_cap": null,
+   "description": "",
+   "price": null,
    "analyst": {
-    "recommendation": "의견 없음",
-    "count": 14,
-    "target_mean": 3.41,
-    "target_low": 1.5,
-    "target_high": 4.5,
-    "upside_pct": -23.4,
-    "breakdown": {
-     "strong_buy": 0,
-     "buy": 0,
-     "hold": 15,
-     "sell": 0,
-     "strong_sell": 2
-    }
-   },
-   "next_earnings": "2027-02-04",
-   "earnings_est": {
-    "eps_avg": 0.16519,
-    "revenue_avg": 1632704070
+    "recommendation": "정보 없음",
+    "count": null,
+    "target_mean": null,
+    "target_low": null,
+    "target_high": null,
+    "upside_pct": null
    },
    "short": {
-    "pct_of_float": 8.1,
-    "days_to_cover": 5.3,
-    "level": "보통",
-    "institutions_pct": 42.4,
-    "insiders_pct": 54.7
+    "pct_of_float": null,
+    "days_to_cover": null,
+    "level": null,
+    "institutions_pct": null,
+    "insiders_pct": null
    },
    "health": {
-    "overall": "D",
-    "overall_word": "주의",
+    "overall": null,
+    "overall_word": null,
     "items": [
      {
       "key": "debt",
       "name": "부채비율",
-      "value": 86.168,
+      "value": null,
       "unit": "%",
-      "grade": "B",
+      "grade": null,
       "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
-      "word": "좋음"
+      "word": "정보 없음"
      },
      {
       "key": "liquidity",
       "name": "유동비율",
-      "value": 0.753,
+      "value": null,
       "unit": "x",
-      "grade": "F",
+      "grade": null,
       "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
-      "word": "위험"
+      "word": "정보 없음"
      },
      {
       "key": "fcf",
       "name": "잉여현금흐름/매출",
-      "value": 12.1,
+      "value": null,
       "unit": "%",
-      "grade": "A",
+      "grade": null,
       "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
-      "word": "매우 좋음"
+      "word": "정보 없음"
      },
      {
       "key": "op_margin",
       "name": "영업이익률",
-      "value": 5.2,
+      "value": null,
       "unit": "%",
-      "grade": "C",
+      "grade": null,
       "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
-      "word": "보통"
+      "word": "정보 없음"
      },
      {
       "key": "growth",
       "name": "매출 성장(yoy)",
-      "value": -1.4,
+      "value": null,
       "unit": "%",
-      "grade": "F",
+      "grade": null,
       "note": "최근 분기 매출의 전년 대비 성장",
-      "word": "위험"
+      "word": "정보 없음"
      },
      {
       "key": "roe",
       "name": "ROE",
-      "value": -14.6,
+      "value": null,
       "unit": "%",
-      "grade": "F",
+      "grade": null,
       "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
-      "word": "위험"
+      "word": "정보 없음"
      },
      {
       "key": "net_margin",
       "name": "순이익률",
-      "value": -9.7,
+      "value": null,
       "unit": "%",
-      "grade": "D",
+      "grade": null,
       "note": "매출에서 최종적으로 남는 비율",
-      "word": "주의"
-     }
-    ],
-    "piotroski": {
-     "score": 4,
-     "points": {
-      "순이익 흑자": false,
-      "영업현금흐름 흑자": true,
-      "ROA 개선": false,
-      "현금흐름 > 순이익": true,
-      "장기부채 감소": true,
-      "유동비율 개선": false,
-      "신주 발행 없음": false,
-      "매출총이익률 개선": false,
-      "자산회전율 개선": true
-     }
-    },
-    "altman": {
-     "z": -0.1,
-     "zone": "위험"
-    },
-    "summary": "재무건전성 종합 D (주의) · 부채가 현금보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 4/9 (보통) · 알트만 Z -0.1 (위험)",
-    "cash": 210600000,
-    "debt": 3000100096,
-    "years": [
-     {
-      "year": "2026",
-      "revenue": 5806600000.0,
-      "operating_income": 282100000.0,
-      "net_income": -604800000.0,
-      "eps": null,
-      "operating_cash_flow": 537800000.0,
-      "free_cash_flow": 348200000.0,
-      "total_debt": 3295900000.0,
-      "cash": 176100000.0,
-      "equity": 3132100000.0
-     },
-     {
-      "year": "2025",
-      "revenue": 5892900000.0,
-      "operating_income": 530600000.0,
-      "net_income": -367900000.0,
-      "eps": null,
-      "operating_cash_flow": 492600000.0,
-      "free_cash_flow": 277600000.0,
-      "total_debt": 4245200000.0,
-      "cash": 257100000.0,
-      "equity": 3685100000.0
-     },
-     {
-      "year": "2024",
-      "revenue": 6118000000.0,
-      "operating_income": 583400000.0,
-      "net_income": 89400000.0,
-      "eps": null,
-      "operating_cash_flow": 614600000.0,
-      "free_cash_flow": 369400000.0,
-      "total_debt": 4121300000.0,
-      "cash": 300800000.0,
-      "equity": 3969500000.0
-     },
-     {
-      "year": "2023",
-      "revenue": 5554100000.0,
-      "operating_income": 537200000.0,
-      "net_income": 508200000.0,
-      "eps": null,
-      "operating_cash_flow": 625700000.0,
-      "free_cash_flow": 402900000.0,
-      "total_debt": 4549200000.0,
-      "cash": 246900000.0,
-      "equity": 3953500000.0
-     }
-    ]
-   },
-   "valuation": {
-    "trailing_pe": null,
-    "forward_pe": 16.188883,
-    "price_to_book": 1.2613378,
-    "peg": null
-   },
-   "news": [],
-   "updated": "2026-12-04T10:42:09.369609+00:00"
-  },
-  "CRCT": {
-   "ticker": "CRCT",
-   "name": "Cricut, Inc.",
-   "sector": "Technology",
-   "industry": "Computer Hardware",
-   "market_cap": 1876749312,
-   "description": "Cricut, Inc. engages in the design, marketing, and distribution of a creativity platform that enables users to turn ideas into professional-looking handmade goods in the United States, Canada, the United Kingdom, Ireland, Australia, New Zealand, Western Europe, the Middle East, Latin America, South Africa, and Asia. It operates through Platform and Products segments. The company offers connected machines, accessories, and materials for users to create personalized birthday cards, mugs, T-shirts, and large-scale interior decorations. Its connected machines, which are used to cut, write, score, ",
-   "price": 9.01,
-   "analyst": {
-    "recommendation": "의견 없음",
-    "count": 3,
-    "target_mean": 4.73333,
-    "target_low": 3.7,
-    "target_high": 6.0,
-    "upside_pct": -47.5,
-    "breakdown": {
-     "strong_buy": 0,
-     "buy": 0,
-     "hold": 0,
-     "sell": 2,
-     "strong_sell": 1
-    }
-   },
-   "next_earnings": "2027-03-02",
-   "earnings_est": {
-    "eps_avg": 0.0435,
-    "revenue_avg": 209623000
-   },
-   "short": {
-    "pct_of_float": 10.6,
-    "days_to_cover": 4.3,
-    "level": "보통",
-    "institutions_pct": 56.8,
-    "insiders_pct": 9.0
-   },
-   "health": {
-    "overall": "B",
-    "overall_word": "좋음",
-    "items": [
-     {
-      "key": "debt",
-      "name": "부채비율",
-      "value": 2.363,
-      "unit": "%",
-      "grade": "A",
-      "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
-      "word": "매우 좋음"
-     },
-     {
-      "key": "liquidity",
-      "name": "유동비율",
-      "value": 2.395,
-      "unit": "x",
-      "grade": "A",
-      "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
-      "word": "매우 좋음"
-     },
-     {
-      "key": "fcf",
-      "name": "잉여현금흐름/매출",
-      "value": 9.8,
-      "unit": "%",
-      "grade": "B",
-      "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
-      "word": "좋음"
-     },
-     {
-      "key": "op_margin",
-      "name": "영업이익률",
-      "value": 14.1,
-      "unit": "%",
-      "grade": "B",
-      "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
-      "word": "좋음"
-     },
-     {
-      "key": "growth",
-      "name": "매출 성장(yoy)",
-      "value": 10.7,
-      "unit": "%",
-      "grade": "C",
-      "note": "최근 분기 매출의 전년 대비 성장",
-      "word": "보통"
-     },
-     {
-      "key": "roe",
-      "name": "ROE",
-      "value": 25.1,
-      "unit": "%",
-      "grade": "A",
-      "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
-      "word": "매우 좋음"
-     },
-     {
-      "key": "net_margin",
-      "name": "순이익률",
-      "value": 13.4,
-      "unit": "%",
-      "grade": "B",
-      "note": "매출에서 최종적으로 남는 비율",
-      "word": "좋음"
+      "word": "정보 없음"
      }
     ],
     "piotroski": {
@@ -1706,256 +2340,238 @@
       "자산회전율 개선": true
      }
     },
-    "altman": {
-     "z": 7.17,
-     "zone": "안전"
-    },
-    "summary": "재무건전성 종합 B (좋음) · 현금이 부채보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 6/9 (보통) · 알트만 Z 7.17 (안전)",
-    "cash": 272702016,
-    "debt": 9439000,
+    "altman": null,
+    "summary": "피오트로스키 F점수 6/9 (보통)",
+    "cash": null,
+    "debt": null,
     "years": [
      {
       "year": "2025",
-      "revenue": 708780000.0,
-      "operating_income": 96033000.0,
-      "net_income": 76705000.0,
-      "eps": null,
-      "operating_cash_flow": 200230000.0,
-      "free_cash_flow": 175813000.0,
-      "total_debt": 11624000.0,
-      "cash": 256216000.0,
-      "equity": 343561000.0
+      "revenue": 85231000.0,
+      "operating_income": 660000.0,
+      "net_income": 2700000.0,
+      "eps": 0.07,
+      "operating_cash_flow": 22516000.0,
+      "free_cash_flow": 20969000.0,
+      "total_debt": 936000.0,
+      "cash": 43454000.0,
+      "equity": 111219000.0
      },
      {
       "year": "2024",
-      "revenue": 712538000.0,
-      "operating_income": 76110000.0,
-      "net_income": 62830000.0,
-      "eps": null,
-      "operating_cash_flow": 264968000.0,
-      "free_cash_flow": 246634000.0,
-      "total_debt": 15209000.0,
-      "cash": 232140000.0,
-      "equity": 466761000.0
+      "revenue": 37205000.0,
+      "operating_income": -12410000.0,
+      "net_income": -26386000.0,
+      "eps": -0.93,
+      "operating_cash_flow": -18681000.0,
+      "free_cash_flow": -19240000.0,
+      "total_debt": 1038000.0,
+      "cash": 32412000.0,
+      "equity": 68746000.0
      },
      {
       "year": "2023",
-      "revenue": 765147000.0,
-      "operating_income": 69985000.0,
-      "net_income": 53636000.0,
-      "eps": null,
-      "operating_cash_flow": 288097000.0,
-      "free_cash_flow": 264380000.0,
-      "total_debt": 14168000.0,
-      "cash": 142187000.0,
-      "equity": 534873000.0
+      "revenue": 2065000.0,
+      "operating_income": -38182000.0,
+      "net_income": -47678000.0,
+      "eps": -2.94,
+      "operating_cash_flow": -31251000.0,
+      "free_cash_flow": -31309000.0,
+      "total_debt": 10187000.0,
+      "cash": 12646000.0,
+      "equity": 15777000.0
      },
      {
       "year": "2022",
-      "revenue": 886296000.0,
-      "operating_income": 79953000.0,
-      "net_income": 60666000.0,
-      "eps": null,
-      "operating_cash_flow": 117683000.0,
-      "free_cash_flow": 83912000.0,
-      "total_debt": 19371000.0,
-      "cash": 224943000.0,
-      "equity": 672735000.0
+      "revenue": 2719000.0,
+      "operating_income": -33853000.0,
+      "net_income": -36508000.0,
+      "eps": -4.12,
+      "operating_cash_flow": -24950000.0,
+      "free_cash_flow": -25159000.0,
+      "total_debt": 15874000.0,
+      "cash": 7671000.0,
+      "equity": -5859000.0
      }
     ]
    },
    "valuation": {
-    "trailing_pe": 20.477274,
-    "forward_pe": 31.467188,
-    "price_to_book": 4.697602,
+    "trailing_pe": null,
+    "forward_pe": null,
+    "price_to_book": null,
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-04T10:42:09.369609+00:00"
+   "updated": "2026-12-05T02:56:21.043767+00:00"
   },
-  "CXT": {
-   "ticker": "CXT",
-   "name": "Crane NXT, Co.",
-   "sector": "Industrials",
-   "industry": "Business Equipment & Supplies",
-   "market_cap": 3330875904,
-   "description": "Crane NXT, Co. operates as an industrial technology company that provides technology solutions to secure, detect, and authenticate customers' important assets. The company operates through Crane Payment Innovations; and Security and Authentication Technologies segments. The Crane Payment Innovations segment offers electronic equipment and associated software, as well as advanced automation solutions, processing systems, field service solutions, remote diagnostics, and productivity software solutions. The Security and Authentication Technologies segment provides advanced security solutions base",
-   "price": 57.86,
+  "DUOL": {
+   "ticker": "DUOL",
+   "name": "",
+   "sector": "",
+   "industry": "",
+   "market_cap": null,
+   "description": "",
+   "price": null,
    "analyst": {
-    "recommendation": "의견 없음",
-    "count": 7,
-    "target_mean": 72.71429,
-    "target_low": 62.0,
-    "target_high": 85.0,
-    "upside_pct": 25.7,
-    "breakdown": {
-     "strong_buy": 1,
-     "buy": 5,
-     "hold": 1,
-     "sell": 0,
-     "strong_sell": 0
-    }
-   },
-   "next_earnings": "2027-02-10",
-   "earnings_est": {
-    "eps_avg": 1.37611,
-    "revenue_avg": 513248780
+    "recommendation": "정보 없음",
+    "count": null,
+    "target_mean": null,
+    "target_low": null,
+    "target_high": null,
+    "upside_pct": null
    },
    "short": {
-    "pct_of_float": 18.9,
-    "days_to_cover": 10.86,
-    "level": "높음",
-    "institutions_pct": 107.6,
-    "insiders_pct": 13.8
+    "pct_of_float": null,
+    "days_to_cover": null,
+    "level": null,
+    "institutions_pct": null,
+    "insiders_pct": null
    },
    "health": {
-    "overall": "B",
-    "overall_word": "좋음",
+    "overall": null,
+    "overall_word": null,
     "items": [
      {
       "key": "debt",
       "name": "부채비율",
-      "value": 106.373,
+      "value": null,
       "unit": "%",
-      "grade": "C",
+      "grade": null,
       "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
-      "word": "보통"
+      "word": "정보 없음"
      },
      {
       "key": "liquidity",
       "name": "유동비율",
-      "value": 1.307,
+      "value": null,
       "unit": "x",
-      "grade": "C",
+      "grade": null,
       "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
-      "word": "보통"
+      "word": "정보 없음"
      },
      {
       "key": "fcf",
       "name": "잉여현금흐름/매출",
-      "value": 13.9,
+      "value": null,
       "unit": "%",
-      "grade": "A",
+      "grade": null,
       "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
-      "word": "매우 좋음"
+      "word": "정보 없음"
      },
      {
       "key": "op_margin",
       "name": "영업이익률",
-      "value": 15.5,
+      "value": null,
       "unit": "%",
-      "grade": "B",
+      "grade": null,
       "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
-      "word": "좋음"
+      "word": "정보 없음"
      },
      {
       "key": "growth",
       "name": "매출 성장(yoy)",
-      "value": 11.7,
+      "value": null,
       "unit": "%",
-      "grade": "C",
+      "grade": null,
       "note": "최근 분기 매출의 전년 대비 성장",
-      "word": "보통"
+      "word": "정보 없음"
      },
      {
       "key": "roe",
       "name": "ROE",
-      "value": 10.3,
+      "value": null,
       "unit": "%",
-      "grade": "C",
+      "grade": null,
       "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
-      "word": "보통"
+      "word": "정보 없음"
      },
      {
       "key": "net_margin",
       "name": "순이익률",
-      "value": 6.9,
+      "value": null,
       "unit": "%",
-      "grade": "B",
+      "grade": null,
       "note": "매출에서 최종적으로 남는 비율",
-      "word": "좋음"
+      "word": "정보 없음"
      }
     ],
     "piotroski": {
-     "score": 4,
+     "score": 3,
      "points": {
       "순이익 흑자": true,
       "영업현금흐름 흑자": true,
-      "ROA 개선": false,
-      "현금흐름 > 순이익": true,
+      "ROA 개선": true,
+      "현금흐름 > 순이익": false,
       "장기부채 감소": false,
-      "유동비율 개선": true,
+      "유동비율 개선": false,
       "신주 발행 없음": false,
       "매출총이익률 개선": false,
       "자산회전율 개선": false
      }
     },
-    "altman": {
-     "z": 2.14,
-     "zone": "회색지대"
-    },
-    "summary": "재무건전성 종합 B (좋음) · 부채가 현금보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 4/9 (보통) · 알트만 Z 2.14 (회색지대)",
-    "cash": 251100000,
-    "debt": 1396999936,
+    "altman": null,
+    "summary": "피오트로스키 F점수 3/9 (취약)",
+    "cash": null,
+    "debt": null,
     "years": [
      {
       "year": "2025",
-      "revenue": 1656700000.0,
-      "operating_income": 263500000.0,
-      "net_income": 145100000.0,
-      "eps": null,
-      "operating_cash_flow": 241500000.0,
-      "free_cash_flow": 198300000.0,
-      "total_debt": 1209700000.0,
-      "cash": 233800000.0,
-      "equity": 1253000000.0
+      "revenue": 1037589000.0,
+      "operating_income": 135570000.0,
+      "net_income": 414065000.0,
+      "eps": 8.880179,
+      "operating_cash_flow": 387823000.0,
+      "free_cash_flow": 360424000.0,
+      "total_debt": 93779000.0,
+      "cash": 1036389000.0,
+      "equity": 1347006000.0
      },
      {
       "year": "2024",
-      "revenue": 1486800000.0,
-      "operating_income": 278900000.0,
-      "net_income": 184100000.0,
-      "eps": null,
-      "operating_cash_flow": 214100000.0,
-      "free_cash_flow": 168700000.0,
-      "total_debt": 813900000.0,
-      "cash": 165800000.0,
-      "equity": 1064900000.0
+      "revenue": 748024000.0,
+      "operating_income": 62595000.0,
+      "net_income": 88574000.0,
+      "eps": 1.971114,
+      "operating_cash_flow": 285513000.0,
+      "free_cash_flow": 264373000.0,
+      "total_debt": 54656000.0,
+      "cash": 785791000.0,
+      "equity": 824550000.0
      },
      {
       "year": "2023",
-      "revenue": 1391300000.0,
-      "operating_income": 287300000.0,
-      "net_income": 188300000.0,
-      "eps": null,
-      "operating_cash_flow": 276300000.0,
-      "free_cash_flow": 245200000.0,
-      "total_debt": 694700000.0,
-      "cash": 227200000.0,
-      "equity": 964000000.0
+      "revenue": 531109000.0,
+      "operating_income": -13259000.0,
+      "net_income": 16067000.0,
+      "eps": 0.35,
+      "operating_cash_flow": 153614000.0,
+      "free_cash_flow": 139930000.0,
+      "total_debt": 21094000.0,
+      "cash": 747610000.0,
+      "equity": 655501000.0
      },
      {
       "year": "2022",
-      "revenue": 1339900000.0,
-      "operating_income": 307500000.0,
-      "net_income": 204900000.0,
-      "eps": null,
-      "operating_cash_flow": 306000000.0,
-      "free_cash_flow": 284700000.0,
-      "total_debt": 881200000.0,
-      "cash": 230700000.0,
-      "equity": 783800000.0
+      "revenue": 369495000.0,
+      "operating_income": -65195000.0,
+      "net_income": -59574000.0,
+      "eps": -1.51,
+      "operating_cash_flow": 53656000.0,
+      "free_cash_flow": 43532000.0,
+      "total_debt": 28406000.0,
+      "cash": 608180000.0,
+      "equity": 542078000.0
      }
     ]
    },
    "valuation": {
-    "trailing_pe": 26.3,
-    "forward_pe": 12.290947,
-    "price_to_book": 2.577283,
+    "trailing_pe": null,
+    "forward_pe": null,
+    "price_to_book": null,
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-04T10:42:09.369609+00:00"
+   "updated": "2026-12-05T02:56:21.043767+00:00"
   },
   "EOG": {
    "ticker": "EOG",
@@ -2139,481 +2755,270 @@
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-04T10:42:09.369609+00:00"
+   "updated": "2026-12-05T02:56:21.043767+00:00"
   },
-  "ETON": {
-   "ticker": "ETON",
-   "name": "Eton Pharmaceuticals, Inc.",
-   "sector": "Healthcare",
-   "industry": "Drug Manufacturers - Specialty & Generic",
-   "market_cap": 1886425088,
-   "description": "Eton Pharmaceuticals, Inc., a pharmaceutical company, focuses on developing and commercializing treatments for rare diseases. Its commercial rare disease products include Increlex for the treatment of severe primary igf-1 deficiency; Alkindi Sprinkle for adrenal insufficiency; Khindivi for adrenocortical insufficiency; Galzin for Wilson disease; PKU Golike for phenylketonuria; Carglumic Acid for N-acetylglutamate synthase deficiency; Betaine Anhydrous for homocystinuria; and Nitisinone for tyrosinemia type 1. The company is also developing various product candidates, which are in late-stage de",
-   "price": 65.405,
+  "HIPO": {
+   "ticker": "HIPO",
+   "name": "",
+   "sector": "",
+   "industry": "",
+   "market_cap": null,
+   "description": "",
+   "price": null,
    "analyst": {
-    "recommendation": "적극 매수",
-    "count": 4,
-    "target_mean": 80.75,
-    "target_low": 80.0,
-    "target_high": 82.0,
-    "upside_pct": 23.5,
-    "breakdown": {
-     "strong_buy": 0,
-     "buy": 4,
-     "hold": 0,
-     "sell": 0,
-     "strong_sell": 0
-    }
-   },
-   "next_earnings": "2027-03-25",
-   "earnings_est": {
-    "eps_avg": 0.68,
-    "revenue_avg": 60145750
+    "recommendation": "정보 없음",
+    "count": null,
+    "target_mean": null,
+    "target_low": null,
+    "target_high": null,
+    "upside_pct": null
    },
    "short": {
-    "pct_of_float": 10.0,
-    "days_to_cover": 3.63,
-    "level": "보통",
-    "institutions_pct": 78.7,
-    "insiders_pct": 4.8
+    "pct_of_float": null,
+    "days_to_cover": null,
+    "level": null,
+    "institutions_pct": null,
+    "insiders_pct": null
    },
    "health": {
-    "overall": "A",
-    "overall_word": "매우 좋음",
+    "overall": null,
+    "overall_word": null,
     "items": [
      {
       "key": "debt",
       "name": "부채비율",
-      "value": 27.995,
+      "value": null,
       "unit": "%",
-      "grade": "A",
+      "grade": null,
       "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
-      "word": "매우 좋음"
+      "word": "정보 없음"
      },
      {
       "key": "liquidity",
       "name": "유동비율",
-      "value": 1.789,
+      "value": null,
       "unit": "x",
-      "grade": "B",
+      "grade": null,
       "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
-      "word": "좋음"
+      "word": "정보 없음"
      },
      {
       "key": "fcf",
       "name": "잉여현금흐름/매출",
-      "value": 9.9,
+      "value": null,
       "unit": "%",
-      "grade": "B",
+      "grade": null,
       "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
-      "word": "좋음"
+      "word": "정보 없음"
      },
      {
       "key": "op_margin",
       "name": "영업이익률",
-      "value": 31.3,
+      "value": null,
       "unit": "%",
-      "grade": "A",
+      "grade": null,
       "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
-      "word": "매우 좋음"
+      "word": "정보 없음"
      },
      {
       "key": "growth",
       "name": "매출 성장(yoy)",
-      "value": 157.9,
+      "value": null,
       "unit": "%",
-      "grade": "A",
+      "grade": null,
       "note": "최근 분기 매출의 전년 대비 성장",
-      "word": "매우 좋음"
+      "word": "정보 없음"
      },
      {
       "key": "roe",
       "name": "ROE",
-      "value": 90.6,
+      "value": null,
       "unit": "%",
-      "grade": "A",
+      "grade": null,
       "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
-      "word": "매우 좋음"
+      "word": "정보 없음"
      },
      {
       "key": "net_margin",
       "name": "순이익률",
-      "value": 35.3,
+      "value": null,
       "unit": "%",
-      "grade": "A",
+      "grade": null,
       "note": "매출에서 최종적으로 남는 비율",
-      "word": "매우 좋음"
+      "word": "정보 없음"
      }
     ],
     "piotroski": {
-     "score": 5,
-     "points": {
-      "순이익 흑자": false,
-      "영업현금흐름 흑자": true,
-      "ROA 개선": true,
-      "현금흐름 > 순이익": true,
-      "장기부채 감소": true,
-      "유동비율 개선": false,
-      "신주 발행 없음": false,
-      "매출총이익률 개선": false,
-      "자산회전율 개선": true
-     }
-    },
-    "altman": {
-     "z": 16.58,
-     "zone": "안전"
-    },
-    "summary": "재무건전성 종합 A (매우 좋음) · 현금이 부채보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 5/9 (보통) · 알트만 Z 16.58 (안전)",
-    "cash": 55628000,
-    "debt": 24334000,
-    "years": [
-     {
-      "year": "2025",
-      "revenue": 79950000.0,
-      "operating_income": -844000.0,
-      "net_income": -4601000.0,
-      "eps": null,
-      "operating_cash_flow": 10524000.0,
-      "free_cash_flow": 10191000.0,
-      "total_debt": 31018000.0,
-      "cash": 25942000.0,
-      "equity": 26154000.0
-     },
-     {
-      "year": "2024",
-      "revenue": 39011000.0,
-      "operating_income": -2597000.0,
-      "net_income": -3823000.0,
-      "eps": null,
-      "operating_cash_flow": 969000.0,
-      "free_cash_flow": -9045000.0,
-      "total_debt": 29918000.0,
-      "cash": 14936000.0,
-      "equity": 24428000.0
-     },
-     {
-      "year": "2023",
-      "revenue": 31642000.0,
-      "operating_income": -1192000.0,
-      "net_income": -936000.0,
-      "eps": null,
-      "operating_cash_flow": 6815000.0,
-      "free_cash_flow": 6040000.0,
-      "total_debt": 5402000.0,
-      "cash": 21388000.0,
-      "equity": 15477000.0
-     },
-     {
-      "year": "2022",
-      "revenue": 21251000.0,
-      "operating_income": -8260000.0,
-      "net_income": -9021000.0,
-      "eps": null,
-      "operating_cash_flow": 4821000.0,
-      "free_cash_flow": 2033000.0,
-      "total_debt": 6524000.0,
-      "cash": 16305000.0,
-      "equity": 13078000.0
-     }
-    ]
-   },
-   "valuation": {
-    "trailing_pe": 41.13522,
-    "forward_pe": 19.789711,
-    "price_to_book": 21.6932,
-    "peg": null
-   },
-   "news": [],
-   "updated": "2026-12-04T10:42:09.369609+00:00"
-  },
-  "EVER": {
-   "ticker": "EVER",
-   "name": "EverQuote, Inc.",
-   "sector": "Communication Services",
-   "industry": "Internet Content & Information",
-   "market_cap": 1015921856,
-   "description": "EverQuote, Inc. operates an online marketplace for insurance shopping in the United States. The company provides automotive, and home and renters insurance, as well as campaign management tools. The company serves insurance carriers and agents, and indirect distributors. The company was formerly known as AdHarmonics, Inc., and changed its name to EverQuote, Inc. in November 2014. EverQuote, Inc. was incorporated in 2008 and is based in Cambridge, Massachusetts.",
-   "price": 28.64,
-   "analyst": {
-    "recommendation": "의견 없음",
-    "count": 6,
-    "target_mean": 32.33333,
-    "target_low": 30.0,
-    "target_high": 35.0,
-    "upside_pct": 12.9,
-    "breakdown": {
-     "strong_buy": 3,
-     "buy": 3,
-     "hold": 2,
-     "sell": 0,
-     "strong_sell": 0
-    }
-   },
-   "next_earnings": "2027-02-22",
-   "earnings_est": {
-    "eps_avg": 0.65333,
-    "revenue_avg": 218423380
-   },
-   "short": {
-    "pct_of_float": 25.2,
-    "days_to_cover": 8.93,
-    "level": "매우 높음",
-    "institutions_pct": 110.6,
-    "insiders_pct": 12.9
-   },
-   "health": {
-    "overall": "A",
-    "overall_word": "매우 좋음",
-    "items": [
-     {
-      "key": "debt",
-      "name": "부채비율",
-      "value": 0.579,
-      "unit": "%",
-      "grade": "A",
-      "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
-      "word": "매우 좋음"
-     },
-     {
-      "key": "liquidity",
-      "name": "유동비율",
-      "value": 3.276,
-      "unit": "x",
-      "grade": "A",
-      "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
-      "word": "매우 좋음"
-     },
-     {
-      "key": "fcf",
-      "name": "잉여현금흐름/매출",
-      "value": 10.4,
-      "unit": "%",
-      "grade": "A",
-      "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
-      "word": "매우 좋음"
-     },
-     {
-      "key": "op_margin",
-      "name": "영업이익률",
-      "value": 11.2,
-      "unit": "%",
-      "grade": "B",
-      "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
-      "word": "좋음"
-     },
-     {
-      "key": "growth",
-      "name": "매출 성장(yoy)",
-      "value": 25.4,
-      "unit": "%",
-      "grade": "B",
-      "note": "최근 분기 매출의 전년 대비 성장",
-      "word": "좋음"
-     },
-     {
-      "key": "roe",
-      "name": "ROE",
-      "value": 49.9,
-      "unit": "%",
-      "grade": "A",
-      "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
-      "word": "매우 좋음"
-     },
-     {
-      "key": "net_margin",
-      "name": "순이익률",
-      "value": 14.2,
-      "unit": "%",
-      "grade": "B",
-      "note": "매출에서 최종적으로 남는 비율",
-      "word": "좋음"
-     }
-    ],
-    "piotroski": {
-     "score": 5,
+     "score": 4,
      "points": {
       "순이익 흑자": true,
       "영업현금흐름 흑자": true,
       "ROA 개선": true,
       "현금흐름 > 순이익": false,
       "장기부채 감소": false,
-      "유동비율 개선": true,
+      "유동비율 개선": false,
       "신주 발행 없음": false,
-      "매출총이익률 개선": true,
-      "자산회전율 개선": false
+      "매출총이익률 개선": false,
+      "자산회전율 개선": true
      }
     },
-    "altman": {
-     "z": 9.92,
-     "zone": "안전"
-    },
-    "summary": "재무건전성 종합 A (매우 좋음) · 현금이 부채보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 5/9 (보통) · 알트만 Z 9.92 (안전)",
-    "cash": 229070000,
-    "debt": 1625000,
+    "altman": null,
+    "summary": "피오트로스키 F점수 4/9 (보통)",
+    "cash": null,
+    "debt": null,
     "years": [
      {
       "year": "2025",
-      "revenue": 692521000.0,
-      "operating_income": 66568000.0,
-      "net_income": 99311000.0,
-      "eps": null,
-      "operating_cash_flow": 95381000.0,
-      "free_cash_flow": 90324000.0,
-      "total_debt": 2567000.0,
-      "cash": 171379000.0,
-      "equity": 238040000.0
+      "revenue": 468600000.0,
+      "operating_income": null,
+      "net_income": 57700000.0,
+      "eps": 2.22,
+      "operating_cash_flow": 9200000.0,
+      "free_cash_flow": -4100000.0,
+      "total_debt": 52400000.0,
+      "cash": 218300000.0,
+      "equity": 436100000.0
      },
      {
       "year": "2024",
-      "revenue": 500190000.0,
-      "operating_income": 31751000.0,
-      "net_income": 32169000.0,
-      "eps": null,
-      "operating_cash_flow": 66566000.0,
-      "free_cash_flow": 62452000.0,
-      "total_debt": 3628000.0,
-      "cash": 102116000.0,
-      "equity": 135368000.0
+      "revenue": 372100000.0,
+      "operating_income": null,
+      "net_income": -40500000.0,
+      "eps": -1.64,
+      "operating_cash_flow": 47500000.0,
+      "free_cash_flow": 35500000.0,
+      "total_debt": 10000000.0,
+      "cash": 197600000.0,
+      "equity": 362100000.0
      },
      {
       "year": "2023",
-      "revenue": 287921000.0,
-      "operating_income": -28557000.0,
-      "net_income": -51287000.0,
-      "eps": null,
-      "operating_cash_flow": -2828000.0,
-      "free_cash_flow": -6668000.0,
-      "total_debt": 2160000.0,
-      "cash": 37956000.0,
-      "equity": 80907000.0
+      "revenue": 209700000.0,
+      "operating_income": null,
+      "net_income": -273100000.0,
+      "eps": -11.58,
+      "operating_cash_flow": -92400000.0,
+      "free_cash_flow": -139100000.0,
+      "total_debt": 14800000.0,
+      "cash": 142100000.0,
+      "equity": 377900000.0
      },
      {
       "year": "2022",
-      "revenue": 404127000.0,
-      "operating_income": -28923000.0,
-      "net_income": -24416000.0,
-      "eps": null,
-      "operating_cash_flow": -15791000.0,
-      "free_cash_flow": -20081000.0,
-      "total_debt": 6437000.0,
-      "cash": 30835000.0,
-      "equity": 107486000.0
+      "revenue": 119700000.0,
+      "operating_income": null,
+      "net_income": -333400000.0,
+      "eps": -14.66,
+      "operating_cash_flow": -161500000.0,
+      "free_cash_flow": -181200000.0,
+      "total_debt": 28900000.0,
+      "cash": 194500000.0,
+      "equity": 589900000.0
      }
     ]
    },
    "valuation": {
-    "trailing_pe": 9.359477,
-    "forward_pe": 10.132064,
-    "price_to_book": 3.6170747,
+    "trailing_pe": null,
+    "forward_pe": null,
+    "price_to_book": null,
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-04T10:42:09.369609+00:00"
+   "updated": "2026-12-05T02:56:21.043767+00:00"
   },
-  "IBEX": {
-   "ticker": "IBEX",
-   "name": "IBEX Limited",
-   "sector": "Technology",
-   "industry": "Information Technology Services",
-   "market_cap": 790429952,
-   "description": "IBEX Limited provides end-to-end technology-enabled customer lifecycle experience solutions in the United States and internationally. The company's products and services portfolio includes ibex Connect that offers customer service, technical support, revenue generation, and other value-added outsourced back-office services through the CX model, which integrates voice, email, chat, SMS, social media, and other communication applications; ibex Digital, a customer acquisition solution that comprises digital marketing, e-commerce technology, and platform solutions; and Wave iX, an AI customer expe",
-   "price": 59.28,
+  "HRB": {
+   "ticker": "HRB",
+   "name": "",
+   "sector": "",
+   "industry": "",
+   "market_cap": null,
+   "description": "",
+   "price": null,
    "analyst": {
-    "recommendation": "의견 없음",
-    "count": 2,
-    "target_mean": 46.5,
-    "target_low": 45.0,
-    "target_high": 48.0,
-    "upside_pct": -21.6,
-    "breakdown": {
-     "strong_buy": 0,
-     "buy": 0,
-     "hold": 2,
-     "sell": 0,
-     "strong_sell": 0
-    }
-   },
-   "next_earnings": "2027-02-04",
-   "earnings_est": {
-    "eps_avg": 0.985,
-    "revenue_avg": 185564000
+    "recommendation": "정보 없음",
+    "count": null,
+    "target_mean": null,
+    "target_low": null,
+    "target_high": null,
+    "upside_pct": null
    },
    "short": {
-    "pct_of_float": 1.2,
-    "days_to_cover": 1.01,
-    "level": "낮음",
-    "institutions_pct": 102.5,
-    "insiders_pct": 4.0
+    "pct_of_float": null,
+    "days_to_cover": null,
+    "level": null,
+    "institutions_pct": null,
+    "insiders_pct": null
    },
    "health": {
-    "overall": "B",
-    "overall_word": "좋음",
+    "overall": null,
+    "overall_word": null,
     "items": [
      {
       "key": "debt",
       "name": "부채비율",
-      "value": 35.157,
+      "value": null,
       "unit": "%",
-      "grade": "A",
+      "grade": null,
       "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
-      "word": "매우 좋음"
+      "word": "정보 없음"
      },
      {
       "key": "liquidity",
       "name": "유동비율",
-      "value": 2.028,
+      "value": null,
       "unit": "x",
-      "grade": "A",
+      "grade": null,
       "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
-      "word": "매우 좋음"
+      "word": "정보 없음"
      },
      {
       "key": "fcf",
       "name": "잉여현금흐름/매출",
-      "value": 3.3,
+      "value": null,
       "unit": "%",
-      "grade": "B",
+      "grade": null,
       "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
-      "word": "좋음"
+      "word": "정보 없음"
      },
      {
       "key": "op_margin",
       "name": "영업이익률",
-      "value": 9.3,
+      "value": null,
       "unit": "%",
-      "grade": "C",
+      "grade": null,
       "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
-      "word": "보통"
+      "word": "정보 없음"
      },
      {
       "key": "growth",
       "name": "매출 성장(yoy)",
-      "value": 15.9,
+      "value": null,
       "unit": "%",
-      "grade": "B",
+      "grade": null,
       "note": "최근 분기 매출의 전년 대비 성장",
-      "word": "좋음"
+      "word": "정보 없음"
      },
      {
       "key": "roe",
       "name": "ROE",
-      "value": 30.2,
+      "value": null,
       "unit": "%",
-      "grade": "A",
+      "grade": null,
       "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
-      "word": "매우 좋음"
+      "word": "정보 없음"
      },
      {
       "key": "net_margin",
       "name": "순이익률",
-      "value": 7.3,
+      "value": null,
       "unit": "%",
-      "grade": "B",
+      "grade": null,
       "note": "매출에서 최종적으로 남는 비율",
-      "word": "좋음"
+      "word": "정보 없음"
      }
     ],
     "piotroski": {
-     "score": 6,
+     "score": 7,
      "points": {
       "순이익 흑자": true,
       "영업현금흐름 흑자": true,
@@ -2621,77 +3026,243 @@
       "현금흐름 > 순이익": true,
       "장기부채 감소": false,
       "유동비율 개선": true,
-      "신주 발행 없음": false,
+      "신주 발행 없음": true,
       "매출총이익률 개선": false,
       "자산회전율 개선": true
      }
     },
-    "altman": {
-     "z": 6.78,
-     "zone": "안전"
-    },
-    "summary": "재무건전성 종합 B (좋음) · 부채가 현금보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 6/9 (보통) · 알트만 Z 6.78 (안전)",
-    "cash": 36698000,
-    "debt": 63828000,
+    "altman": null,
+    "summary": "피오트로스키 F점수 7/9 (우량)",
+    "cash": null,
+    "debt": null,
     "years": [
      {
       "year": "2026",
-      "revenue": 644076000.0,
-      "operating_income": 54964000.0,
-      "net_income": 46331000.0,
-      "eps": null,
-      "operating_cash_flow": 59001000.0,
-      "free_cash_flow": 31194000.0,
-      "total_debt": 62444000.0,
-      "cash": 32566000.0,
-      "equity": 170230000.0
+      "revenue": 3945392000.0,
+      "operating_income": 907686000.0,
+      "net_income": 733596000.0,
+      "eps": 5.66,
+      "operating_cash_flow": 838695000.0,
+      "free_cash_flow": 756081000.0,
+      "total_debt": 2102353000.0,
+      "cash": 958706000.0,
+      "equity": 117488000.0
      },
      {
       "year": "2025",
-      "revenue": 558273000.0,
-      "operating_income": 46611000.0,
-      "net_income": 36864000.0,
-      "eps": null,
-      "operating_cash_flow": 45668000.0,
-      "free_cash_flow": 27293000.0,
-      "total_debt": 69755000.0,
-      "cash": 15350000.0,
-      "equity": 134309000.0
+      "revenue": 3760995000.0,
+      "operating_income": 827970000.0,
+      "net_income": 605773000.0,
+      "eps": 4.39,
+      "operating_cash_flow": 680883000.0,
+      "free_cash_flow": 598849000.0,
+      "total_debt": 2025248000.0,
+      "cash": 983277000.0,
+      "equity": 88896000.0
      },
      {
       "year": "2024",
-      "revenue": 508569000.0,
-      "operating_income": 39429000.0,
-      "net_income": 33655000.0,
-      "eps": null,
-      "operating_cash_flow": 35900000.0,
-      "free_cash_flow": 27045000.0,
-      "total_debt": 67019000.0,
-      "cash": 62720000.0,
-      "equity": 165799000.0
+      "revenue": 3610347000.0,
+      "operating_income": 805277000.0,
+      "net_income": 595317000.0,
+      "eps": 4.12,
+      "operating_cash_flow": 720860000.0,
+      "free_cash_flow": 657182000.0,
+      "total_debt": 1962538000.0,
+      "cash": 1053326000.0,
+      "equity": 90594000.0
      },
      {
       "year": "2023",
-      "revenue": 523118000.0,
-      "operating_income": 40478000.0,
-      "net_income": 31582000.0,
-      "eps": null,
-      "operating_cash_flow": 41859000.0,
-      "free_cash_flow": 22907000.0,
-      "total_debt": 78903000.0,
-      "cash": 57429000.0,
-      "equity": 149964000.0
+      "revenue": 3472185000.0,
+      "operating_income": 748698000.0,
+      "net_income": 553700000.0,
+      "eps": 3.51,
+      "operating_cash_flow": 821841000.0,
+      "free_cash_flow": 752143000.0,
+      "total_debt": 1934908000.0,
+      "cash": 986975000.0,
+      "equity": 32064000.0
      }
     ]
    },
    "valuation": {
-    "trailing_pe": 17.963636,
-    "forward_pe": 13.5342455,
-    "price_to_book": 4.345722,
-    "peg": null
+    "trailing_pe": null,
+    "forward_pe": null,
+    "price_to_book": null,
+    "peg": 0.5847
    },
    "news": [],
-   "updated": "2026-12-04T10:42:09.369609+00:00"
+   "updated": "2026-12-05T02:56:21.043767+00:00"
+  },
+  "IQV": {
+   "ticker": "IQV",
+   "name": "",
+   "sector": "",
+   "industry": "",
+   "market_cap": null,
+   "description": "",
+   "price": null,
+   "analyst": {
+    "recommendation": "정보 없음",
+    "count": null,
+    "target_mean": null,
+    "target_low": null,
+    "target_high": null,
+    "upside_pct": null
+   },
+   "short": {
+    "pct_of_float": null,
+    "days_to_cover": null,
+    "level": null,
+    "institutions_pct": null,
+    "insiders_pct": null
+   },
+   "health": {
+    "overall": null,
+    "overall_word": null,
+    "items": [
+     {
+      "key": "debt",
+      "name": "부채비율",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "liquidity",
+      "name": "유동비율",
+      "value": null,
+      "unit": "x",
+      "grade": null,
+      "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
+      "word": "정보 없음"
+     },
+     {
+      "key": "fcf",
+      "name": "잉여현금흐름/매출",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
+      "word": "정보 없음"
+     },
+     {
+      "key": "op_margin",
+      "name": "영업이익률",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "growth",
+      "name": "매출 성장(yoy)",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "최근 분기 매출의 전년 대비 성장",
+      "word": "정보 없음"
+     },
+     {
+      "key": "roe",
+      "name": "ROE",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "net_margin",
+      "name": "순이익률",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "매출에서 최종적으로 남는 비율",
+      "word": "정보 없음"
+     }
+    ],
+    "piotroski": {
+     "score": 5,
+     "points": {
+      "순이익 흑자": true,
+      "영업현금흐름 흑자": true,
+      "ROA 개선": false,
+      "현금흐름 > 순이익": true,
+      "장기부채 감소": true,
+      "유동비율 개선": false,
+      "신주 발행 없음": true,
+      "매출총이익률 개선": false,
+      "자산회전율 개선": false
+     }
+    },
+    "altman": null,
+    "summary": "피오트로스키 F점수 5/9 (보통)",
+    "cash": null,
+    "debt": null,
+    "years": [
+     {
+      "year": "2025",
+      "revenue": 16310000000.0,
+      "operating_income": 2287000000.0,
+      "net_income": 1360000000.0,
+      "eps": 7.84,
+      "operating_cash_flow": 2654000000.0,
+      "free_cash_flow": 2051000000.0,
+      "total_debt": 15949000000.0,
+      "cash": 1980000000.0,
+      "equity": 6503000000.0
+     },
+     {
+      "year": "2024",
+      "revenue": 15405000000.0,
+      "operating_income": 2269000000.0,
+      "net_income": 1373000000.0,
+      "eps": 7.49,
+      "operating_cash_flow": 2716000000.0,
+      "free_cash_flow": 2114000000.0,
+      "total_debt": 14156000000.0,
+      "cash": 1702000000.0,
+      "equity": 6067000000.0
+     },
+     {
+      "year": "2023",
+      "revenue": 14984000000.0,
+      "operating_income": 2061000000.0,
+      "net_income": 1358000000.0,
+      "eps": 7.29,
+      "operating_cash_flow": 2149000000.0,
+      "free_cash_flow": 1500000000.0,
+      "total_debt": 13896000000.0,
+      "cash": 1376000000.0,
+      "equity": 6112000000.0
+     },
+     {
+      "year": "2022",
+      "revenue": 14410000000.0,
+      "operating_income": 1827000000.0,
+      "net_income": 1091000000.0,
+      "eps": 5.72,
+      "operating_cash_flow": 2260000000.0,
+      "free_cash_flow": 1586000000.0,
+      "total_debt": 13011000000.0,
+      "cash": 1216000000.0,
+      "equity": 5765000000.0
+     }
+    ]
+   },
+   "valuation": {
+    "trailing_pe": null,
+    "forward_pe": null,
+    "price_to_book": null,
+    "peg": 0.9157
+   },
+   "news": [],
+   "updated": "2026-12-05T02:56:21.043767+00:00"
   },
   "LLY": {
    "ticker": "LLY",
@@ -2875,7 +3446,7 @@
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-04T10:42:09.369609+00:00"
+   "updated": "2026-12-05T02:56:21.043767+00:00"
   },
   "LSCC": {
    "ticker": "LSCC",
@@ -3059,7 +3630,7 @@
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-04T10:42:09.369609+00:00"
+   "updated": "2026-12-05T02:56:21.043767+00:00"
   },
   "MAX": {
    "ticker": "MAX",
@@ -3243,7 +3814,176 @@
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-04T10:42:09.369609+00:00"
+   "updated": "2026-12-05T02:56:21.043767+00:00"
+  },
+  "MEDP": {
+   "ticker": "MEDP",
+   "name": "",
+   "sector": "",
+   "industry": "",
+   "market_cap": null,
+   "description": "",
+   "price": null,
+   "analyst": {
+    "recommendation": "정보 없음",
+    "count": null,
+    "target_mean": null,
+    "target_low": null,
+    "target_high": null,
+    "upside_pct": null
+   },
+   "short": {
+    "pct_of_float": null,
+    "days_to_cover": null,
+    "level": null,
+    "institutions_pct": null,
+    "insiders_pct": null
+   },
+   "health": {
+    "overall": null,
+    "overall_word": null,
+    "items": [
+     {
+      "key": "debt",
+      "name": "부채비율",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "liquidity",
+      "name": "유동비율",
+      "value": null,
+      "unit": "x",
+      "grade": null,
+      "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
+      "word": "정보 없음"
+     },
+     {
+      "key": "fcf",
+      "name": "잉여현금흐름/매출",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
+      "word": "정보 없음"
+     },
+     {
+      "key": "op_margin",
+      "name": "영업이익률",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "growth",
+      "name": "매출 성장(yoy)",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "최근 분기 매출의 전년 대비 성장",
+      "word": "정보 없음"
+     },
+     {
+      "key": "roe",
+      "name": "ROE",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "net_margin",
+      "name": "순이익률",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "매출에서 최종적으로 남는 비율",
+      "word": "정보 없음"
+     }
+    ],
+    "piotroski": {
+     "score": 6,
+     "points": {
+      "순이익 흑자": true,
+      "영업현금흐름 흑자": true,
+      "ROA 개선": true,
+      "현금흐름 > 순이익": true,
+      "장기부채 감소": false,
+      "유동비율 개선": false,
+      "신주 발행 없음": true,
+      "매출총이익률 개선": false,
+      "자산회전율 개선": true
+     }
+    },
+    "altman": null,
+    "summary": "피오트로스키 F점수 6/9 (보통)",
+    "cash": null,
+    "debt": null,
+    "years": [
+     {
+      "year": "2025",
+      "revenue": 2530234000.0,
+      "operating_income": 534935000.0,
+      "net_income": 451123000.0,
+      "eps": 15.28,
+      "operating_cash_flow": 713223000.0,
+      "free_cash_flow": 681867000.0,
+      "total_debt": 113643000.0,
+      "cash": 497049000.0,
+      "equity": 459071000.0
+     },
+     {
+      "year": "2024",
+      "revenue": 2109054000.0,
+      "operating_income": 446870000.0,
+      "net_income": 404386000.0,
+      "eps": 12.63,
+      "operating_cash_flow": 608815000.0,
+      "free_cash_flow": 572267000.0,
+      "total_debt": 126234000.0,
+      "cash": 669436000.0,
+      "equity": 825545000.0
+     },
+     {
+      "year": "2023",
+      "revenue": 1885842000.0,
+      "operating_income": 336825000.0,
+      "net_income": 282810000.0,
+      "eps": 8.88,
+      "operating_cash_flow": 433374000.0,
+      "free_cash_flow": 396726000.0,
+      "total_debt": 142122000.0,
+      "cash": 245449000.0,
+      "equity": 558950000.0
+     },
+     {
+      "year": "2022",
+      "revenue": 1459996000.0,
+      "operating_income": 278697000.0,
+      "net_income": 245368000.0,
+      "eps": 7.28,
+      "operating_cash_flow": 388050000.0,
+      "free_cash_flow": 351171000.0,
+      "total_debt": 188867000.0,
+      "cash": 28265000.0,
+      "equity": 386387000.0
+     }
+    ]
+   },
+   "valuation": {
+    "trailing_pe": null,
+    "forward_pe": null,
+    "price_to_book": null,
+    "peg": 3.26
+   },
+   "news": [],
+   "updated": "2026-12-05T02:56:21.043767+00:00"
   },
   "MPC": {
    "ticker": "MPC",
@@ -3427,375 +4167,345 @@
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-04T10:42:09.369609+00:00"
+   "updated": "2026-12-05T02:56:21.043767+00:00"
   },
-  "NSIT": {
-   "ticker": "NSIT",
-   "name": "Insight Enterprises, Inc.",
-   "sector": "Technology",
-   "industry": "Electronics & Computer Distribution",
-   "market_cap": 4758911488,
-   "description": "Insight Enterprises, Inc., together with its subsidiaries, provides information technology, hardware, software, and services in the United States, rest of North America, Europe, Middle East, Africa, and the Asia-Pacific. It offers multicloud solutions that manages and supports cloud and data center platforms, modern networks, and edge technologies; cybersecurity solutions automates and securely connects modern platforms, including networks, security systems, and automation tools; data and artificial intelligence solutions; digital workplace and device solutions; and intelligent application sol",
-   "price": 165.18,
+  "MTD": {
+   "ticker": "MTD",
+   "name": "",
+   "sector": "",
+   "industry": "",
+   "market_cap": null,
+   "description": "",
+   "price": null,
    "analyst": {
-    "recommendation": "매수",
-    "count": 4,
-    "target_mean": 177.5,
-    "target_low": 170.0,
-    "target_high": 185.0,
-    "upside_pct": 7.5,
-    "breakdown": {
-     "strong_buy": 2,
-     "buy": 0,
-     "hold": 2,
-     "sell": 0,
-     "strong_sell": 0
-    }
-   },
-   "next_earnings": "2027-02-04",
-   "earnings_est": {
-    "eps_avg": 3.33891,
-    "revenue_avg": 2286102500
+    "recommendation": "정보 없음",
+    "count": null,
+    "target_mean": null,
+    "target_low": null,
+    "target_high": null,
+    "upside_pct": null
    },
    "short": {
-    "pct_of_float": 5.1,
-    "days_to_cover": 2.19,
-    "level": "보통",
-    "institutions_pct": 101.8,
-    "insiders_pct": 1.3
+    "pct_of_float": null,
+    "days_to_cover": null,
+    "level": null,
+    "institutions_pct": null,
+    "insiders_pct": null
    },
    "health": {
-    "overall": "C",
-    "overall_word": "보통",
+    "overall": null,
+    "overall_word": null,
     "items": [
      {
       "key": "debt",
       "name": "부채비율",
-      "value": 111.105,
+      "value": null,
       "unit": "%",
-      "grade": "C",
+      "grade": null,
       "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
-      "word": "보통"
+      "word": "정보 없음"
      },
      {
       "key": "liquidity",
       "name": "유동비율",
-      "value": 1.195,
+      "value": null,
       "unit": "x",
-      "grade": "C",
+      "grade": null,
       "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
-      "word": "보통"
+      "word": "정보 없음"
      },
      {
       "key": "fcf",
       "name": "잉여현금흐름/매출",
-      "value": 4.1,
+      "value": null,
       "unit": "%",
-      "grade": "B",
+      "grade": null,
       "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
-      "word": "좋음"
+      "word": "정보 없음"
      },
      {
       "key": "op_margin",
       "name": "영업이익률",
-      "value": 6.0,
+      "value": null,
       "unit": "%",
-      "grade": "C",
+      "grade": null,
       "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
-      "word": "보통"
+      "word": "정보 없음"
      },
      {
       "key": "growth",
       "name": "매출 성장(yoy)",
-      "value": 21.8,
+      "value": null,
       "unit": "%",
-      "grade": "B",
+      "grade": null,
       "note": "최근 분기 매출의 전년 대비 성장",
-      "word": "좋음"
+      "word": "정보 없음"
      },
      {
       "key": "roe",
       "name": "ROE",
-      "value": 11.5,
+      "value": null,
       "unit": "%",
-      "grade": "C",
+      "grade": null,
       "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
-      "word": "보통"
+      "word": "정보 없음"
      },
      {
       "key": "net_margin",
       "name": "순이익률",
-      "value": 2.0,
+      "value": null,
       "unit": "%",
-      "grade": "C",
+      "grade": null,
       "note": "매출에서 최종적으로 남는 비율",
-      "word": "보통"
-     }
-    ],
-    "piotroski": {
-     "score": 5,
-     "points": {
-      "순이익 흑자": true,
-      "영업현금흐름 흑자": true,
-      "ROA 개선": false,
-      "현금흐름 > 순이익": true,
-      "장기부채 감소": false,
-      "유동비율 개선": true,
-      "신주 발행 없음": false,
-      "매출총이익률 개선": true,
-      "자산회전율 개선": false
-     }
-    },
-    "altman": {
-     "z": 1.8,
-     "zone": "위험"
-    },
-    "summary": "재무건전성 종합 C (보통) · 부채가 현금보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 5/9 (보통) · 알트만 Z 1.8 (위험)",
-    "cash": 397711008,
-    "debt": 1742156032,
-    "years": [
-     {
-      "year": "2025",
-      "revenue": 8247180000.0,
-      "operating_income": 375621000.0,
-      "net_income": 157347000.0,
-      "eps": null,
-      "operating_cash_flow": 303827000.0,
-      "free_cash_flow": 279307000.0,
-      "total_debt": 1586370000.0,
-      "cash": 358020000.0,
-      "equity": 1648874000.0
-     },
-     {
-      "year": "2024",
-      "revenue": 8701698000.0,
-      "operating_income": 422865000.0,
-      "net_income": 249691000.0,
-      "eps": null,
-      "operating_cash_flow": 632845000.0,
-      "free_cash_flow": 586063000.0,
-      "total_debt": 1081716000.0,
-      "cash": 259234000.0,
-      "equity": 1770611000.0
-     },
-     {
-      "year": "2023",
-      "revenue": 9175840000.0,
-      "operating_income": 433282000.0,
-      "net_income": 281309000.0,
-      "eps": null,
-      "operating_cash_flow": 619531000.0,
-      "free_cash_flow": 580279000.0,
-      "total_debt": 1172371000.0,
-      "cash": 268730000.0,
-      "equity": 1735733000.0
-     },
-     {
-      "year": "2022",
-      "revenue": 10431191000.0,
-      "operating_income": 419907000.0,
-      "net_income": 280608000.0,
-      "eps": null,
-      "operating_cash_flow": 98106000.0,
-      "free_cash_flow": 27167000.0,
-      "total_debt": 939214000.0,
-      "cash": 163637000.0,
-      "equity": 1638068000.0
-     }
-    ]
-   },
-   "valuation": {
-    "trailing_pe": 27.347681,
-    "forward_pe": 11.085787,
-    "price_to_book": 3.0549288,
-    "peg": null
-   },
-   "news": [],
-   "updated": "2026-12-04T10:42:09.369609+00:00"
-  },
-  "OBIO": {
-   "ticker": "OBIO",
-   "name": "Orchestra BioMed Holdings, Inc.",
-   "sector": "Healthcare",
-   "industry": "Biotechnology",
-   "market_cap": 622556224,
-   "description": "Orchestra BioMed Holdings, Inc. operates as a biomedical company in the United States. The company's flagship product candidates include Atrioventricular Interval Modulation, a bioelectronic therapy candidate designed to immediately, substantially, and persistently lower blood pressure; and Virtue Sirolimus AngioInfusion Balloon for the treatment of atherosclerotic artery disease. It also develops Cardiac Neuromodulation Therapy for heart failure, or potential treatment of clinical indications, such as urology or osteoarthritis; and CNT-HF, a bioelectronic product candidate that aims to reduce",
-   "price": 7.91,
-   "analyst": {
-    "recommendation": "적극 매수",
-    "count": 6,
-    "target_mean": 13.5,
-    "target_low": 10.0,
-    "target_high": 20.0,
-    "upside_pct": 70.7,
-    "breakdown": {
-     "strong_buy": 1,
-     "buy": 5,
-     "hold": 0,
-     "sell": 0,
-     "strong_sell": 0
-    }
-   },
-   "next_earnings": "2027-03-11",
-   "earnings_est": {
-    "eps_avg": -0.34,
-    "revenue_avg": 106830
-   },
-   "short": {
-    "pct_of_float": 4.8,
-    "days_to_cover": 5.37,
-    "level": "낮음",
-    "institutions_pct": 44.8,
-    "insiders_pct": 18.7
-   },
-   "health": {
-    "overall": "F",
-    "overall_word": "위험",
-    "items": [
-     {
-      "key": "debt",
-      "name": "부채비율",
-      "value": 392.318,
-      "unit": "%",
-      "grade": "F",
-      "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
-      "word": "위험"
-     },
-     {
-      "key": "liquidity",
-      "name": "유동비율",
-      "value": 7.251,
-      "unit": "x",
-      "grade": "A",
-      "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
-      "word": "매우 좋음"
-     },
-     {
-      "key": "fcf",
-      "name": "잉여현금흐름/매출",
-      "value": -121.6,
-      "unit": "%",
-      "grade": "F",
-      "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
-      "word": "위험"
-     },
-     {
-      "key": "op_margin",
-      "name": "영업이익률",
-      "value": -195.4,
-      "unit": "%",
-      "grade": "F",
-      "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
-      "word": "위험"
-     },
-     {
-      "key": "growth",
-      "name": "매출 성장(yoy)",
-      "value": -89.4,
-      "unit": "%",
-      "grade": "F",
-      "note": "최근 분기 매출의 전년 대비 성장",
-      "word": "위험"
-     },
-     {
-      "key": "roe",
-      "name": "ROE",
-      "value": -182.3,
-      "unit": "%",
-      "grade": "F",
-      "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
-      "word": "위험"
-     },
-     {
-      "key": "net_margin",
-      "name": "순이익률",
-      "value": -182.5,
-      "unit": "%",
-      "grade": "F",
-      "note": "매출에서 최종적으로 남는 비율",
-      "word": "위험"
+      "word": "정보 없음"
      }
     ],
     "piotroski": {
      "score": 6,
      "points": {
-      "순이익 흑자": false,
-      "영업현금흐름 흑자": false,
-      "ROA 개선": true,
+      "순이익 흑자": true,
+      "영업현금흐름 흑자": true,
+      "ROA 개선": false,
       "현금흐름 > 순이익": true,
       "장기부채 감소": true,
       "유동비율 개선": true,
-      "신주 발행 없음": false,
-      "매출총이익률 개선": true,
-      "자산회전율 개선": true
+      "신주 발행 없음": true,
+      "매출총이익률 개선": false,
+      "자산회전율 개선": false
      }
     },
-    "altman": {
-     "z": 1.44,
-     "zone": "위험"
-    },
-    "summary": "재무건전성 종합 F (위험) · 현금이 부채보다 많음 · 현금을 태우는 중(적자 현금흐름) · 피오트로스키 F점수 6/9 (보통) · 알트만 Z 1.44 (위험)",
-    "cash": 101907000,
-    "debt": 73544000,
+    "altman": null,
+    "summary": "피오트로스키 F점수 6/9 (보통)",
+    "cash": null,
+    "debt": null,
     "years": [
      {
       "year": "2025",
-      "revenue": 33482000.0,
-      "operating_income": -51807000.0,
-      "net_income": -52701000.0,
-      "eps": null,
-      "operating_cash_flow": -48963000.0,
-      "free_cash_flow": -49452000.0,
-      "total_debt": 15955000.0,
-      "cash": 34690000.0,
-      "equity": 53570000.0
+      "revenue": 4026399000.0,
+      "operating_income": 1118490000.0,
+      "net_income": 869193000.0,
+      "eps": 42.05,
+      "operating_cash_flow": 955772000.0,
+      "free_cash_flow": 848648000.0,
+      "total_debt": 2152172000.0,
+      "cash": 66888000.0,
+      "equity": -23636000.0
      },
      {
       "year": "2024",
-      "revenue": 2638000.0,
-      "operating_income": -64301000.0,
-      "net_income": -61024000.0,
-      "eps": null,
-      "operating_cash_flow": -50558000.0,
-      "free_cash_flow": -50847000.0,
-      "total_debt": 16529000.0,
-      "cash": 22261000.0,
-      "equity": 32958000.0
+      "revenue": 3872361000.0,
+      "operating_income": 1127054000.0,
+      "net_income": 863140000.0,
+      "eps": 40.48,
+      "operating_cash_flow": 968346000.0,
+      "free_cash_flow": 864448000.0,
+      "total_debt": 2013888000.0,
+      "cash": 59362000.0,
+      "equity": -126890000.0
      },
      {
       "year": "2023",
-      "revenue": 2760000.0,
-      "operating_income": -51506000.0,
-      "net_income": -49120000.0,
-      "eps": null,
-      "operating_cash_flow": -46127000.0,
-      "free_cash_flow": -46205000.0,
-      "total_debt": 1687000.0,
-      "cash": 30559000.0,
-      "equity": 68043000.0
+      "revenue": 3788309000.0,
+      "operating_income": 1079683000.0,
+      "net_income": 788778000.0,
+      "eps": 35.9,
+      "operating_cash_flow": 965874000.0,
+      "free_cash_flow": 860551000.0,
+      "total_debt": 2080839000.0,
+      "cash": 69807000.0,
+      "equity": -149938000.0
      },
      {
       "year": "2022",
-      "revenue": 3533000.0,
-      "operating_income": -32657000.0,
-      "net_income": -33608000.0,
-      "eps": null,
-      "operating_cash_flow": -29289000.0,
-      "free_cash_flow": -29880000.0,
-      "total_debt": 11870000.0,
-      "cash": 19784000.0,
-      "equity": 52534000.0
+      "revenue": 3919709000.0,
+      "operating_income": 1126220000.0,
+      "net_income": 872502000.0,
+      "eps": 38.41,
+      "operating_cash_flow": 859067000.0,
+      "free_cash_flow": 737826000.0,
+      "total_debt": 2014534000.0,
+      "cash": 95966000.0,
+      "equity": 24793000.0
      }
     ]
    },
    "valuation": {
     "trailing_pe": null,
-    "forward_pe": -6.2977705,
-    "price_to_book": 62.283463,
+    "forward_pe": null,
+    "price_to_book": null,
+    "peg": 3.0952
+   },
+   "news": [],
+   "updated": "2026-12-05T02:56:21.043767+00:00"
+  },
+  "OABI": {
+   "ticker": "OABI",
+   "name": "",
+   "sector": "",
+   "industry": "",
+   "market_cap": null,
+   "description": "",
+   "price": null,
+   "analyst": {
+    "recommendation": "정보 없음",
+    "count": null,
+    "target_mean": null,
+    "target_low": null,
+    "target_high": null,
+    "upside_pct": null
+   },
+   "short": {
+    "pct_of_float": null,
+    "days_to_cover": null,
+    "level": null,
+    "institutions_pct": null,
+    "insiders_pct": null
+   },
+   "health": {
+    "overall": null,
+    "overall_word": null,
+    "items": [
+     {
+      "key": "debt",
+      "name": "부채비율",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "liquidity",
+      "name": "유동비율",
+      "value": null,
+      "unit": "x",
+      "grade": null,
+      "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
+      "word": "정보 없음"
+     },
+     {
+      "key": "fcf",
+      "name": "잉여현금흐름/매출",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
+      "word": "정보 없음"
+     },
+     {
+      "key": "op_margin",
+      "name": "영업이익률",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "growth",
+      "name": "매출 성장(yoy)",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "최근 분기 매출의 전년 대비 성장",
+      "word": "정보 없음"
+     },
+     {
+      "key": "roe",
+      "name": "ROE",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "net_margin",
+      "name": "순이익률",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "매출에서 최종적으로 남는 비율",
+      "word": "정보 없음"
+     }
+    ],
+    "piotroski": {
+     "score": 1,
+     "points": {
+      "순이익 흑자": false,
+      "영업현금흐름 흑자": false,
+      "ROA 개선": false,
+      "현금흐름 > 순이익": true,
+      "장기부채 감소": false,
+      "유동비율 개선": false,
+      "신주 발행 없음": false,
+      "매출총이익률 개선": false,
+      "자산회전율 개선": false
+     }
+    },
+    "altman": null,
+    "summary": "피오트로스키 F점수 1/9 (취약)",
+    "cash": null,
+    "debt": null,
+    "years": [
+     {
+      "year": "2025",
+      "revenue": 18666000.0,
+      "operating_income": -68969000.0,
+      "net_income": -64779000.0,
+      "eps": -0.57,
+      "operating_cash_flow": -36455000.0,
+      "free_cash_flow": -37020000.0,
+      "total_debt": 20334000.0,
+      "cash": 25524000.0,
+      "equity": 267027000.0
+     },
+     {
+      "year": "2024",
+      "revenue": 26391000.0,
+      "operating_income": -74502000.0,
+      "net_income": -62033000.0,
+      "eps": -0.61,
+      "operating_cash_flow": -39664000.0,
+      "free_cash_flow": -41539000.0,
+      "total_debt": 23164000.0,
+      "cash": 27598000.0,
+      "equity": 287618000.0
+     },
+     {
+      "year": "2023",
+      "revenue": 34164000.0,
+      "operating_income": -69419000.0,
+      "net_income": -50619000.0,
+      "eps": -0.51,
+      "operating_cash_flow": 2347000.0,
+      "free_cash_flow": 703000.0,
+      "total_debt": 25561000.0,
+      "cash": 16358000.0,
+      "equity": 314585000.0
+     },
+     {
+      "year": "2022",
+      "revenue": 59077000.0,
+      "operating_income": -26648000.0,
+      "net_income": -22334000.0,
+      "eps": -0.26,
+      "operating_cash_flow": -3587000.0,
+      "free_cash_flow": -20755000.0,
+      "total_debt": 25796000.0,
+      "cash": 33390000.0,
+      "equity": 341373000.0
+     }
+    ]
+   },
+   "valuation": {
+    "trailing_pe": null,
+    "forward_pe": null,
+    "price_to_book": null,
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-04T10:42:09.369609+00:00"
+   "updated": "2026-12-05T02:56:21.043767+00:00"
   },
   "ONT": {
    "ticker": "ONT",
@@ -3979,188 +4689,332 @@
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-04T10:42:09.369609+00:00"
+   "updated": "2026-12-05T02:56:21.043767+00:00"
   },
-  "PRCH": {
-   "ticker": "PRCH",
-   "name": "Porch Group, Inc.",
-   "sector": "Financial Services",
-   "industry": "Insurance - Property & Casualty",
-   "market_cap": 2516444672,
-   "description": "Porch Group, Inc. develops and sells software and data solutions, manages insurance services, and provides consumer services related to homeownership in the United States. It operates through four segments: Insurance Services, Software & Data, Consumer Services, and the Reciprocal Segment. The Insurance Services segment manages and operates Porch Reciprocal Exchange, providing services including underwriting, policy renewal, risk management, portfolio management, financial oversight, and investment guideline setting. The Software & Data segment offers subscription and transactional software fo",
-   "price": 22.01,
+  "PLSE": {
+   "ticker": "PLSE",
+   "name": "",
+   "sector": "",
+   "industry": "",
+   "market_cap": null,
+   "description": "",
+   "price": null,
    "analyst": {
-    "recommendation": "의견 없음",
-    "count": 7,
-    "target_mean": 25.42857,
-    "target_low": 21.0,
-    "target_high": 31.0,
-    "upside_pct": 15.5,
-    "breakdown": {
-     "strong_buy": 0,
-     "buy": 6,
-     "hold": 1,
-     "sell": 0,
-     "strong_sell": 0
-    }
-   },
-   "next_earnings": "2027-02-10",
-   "earnings_est": {
-    "eps_avg": null,
-    "revenue_avg": 140669800
+    "recommendation": "정보 없음",
+    "count": null,
+    "target_mean": null,
+    "target_low": null,
+    "target_high": null,
+    "upside_pct": null
    },
    "short": {
-    "pct_of_float": 22.3,
-    "days_to_cover": 7.84,
-    "level": "높음",
-    "institutions_pct": 80.9,
-    "insiders_pct": 21.5
+    "pct_of_float": null,
+    "days_to_cover": null,
+    "level": null,
+    "institutions_pct": null,
+    "insiders_pct": null
    },
    "health": {
-    "overall": "C",
-    "overall_word": "보통",
+    "overall": null,
+    "overall_word": null,
     "items": [
      {
       "key": "debt",
       "name": "부채비율",
-      "value": 1361.999,
+      "value": null,
       "unit": "%",
-      "grade": "F",
+      "grade": null,
       "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
-      "word": "위험"
+      "word": "정보 없음"
      },
      {
       "key": "liquidity",
       "name": "유동비율",
-      "value": 2.565,
+      "value": null,
       "unit": "x",
-      "grade": "A",
+      "grade": null,
       "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
-      "word": "매우 좋음"
+      "word": "정보 없음"
      },
      {
       "key": "fcf",
       "name": "잉여현금흐름/매출",
-      "value": 0.8,
+      "value": null,
       "unit": "%",
-      "grade": "B",
+      "grade": null,
       "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
-      "word": "좋음"
+      "word": "정보 없음"
      },
      {
       "key": "op_margin",
       "name": "영업이익률",
-      "value": 8.0,
+      "value": null,
       "unit": "%",
-      "grade": "C",
+      "grade": null,
       "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
-      "word": "보통"
+      "word": "정보 없음"
      },
      {
       "key": "growth",
       "name": "매출 성장(yoy)",
-      "value": 13.0,
+      "value": null,
       "unit": "%",
-      "grade": "C",
+      "grade": null,
       "note": "최근 분기 매출의 전년 대비 성장",
-      "word": "보통"
+      "word": "정보 없음"
      },
      {
       "key": "roe",
       "name": "ROE",
-      "value": 5.6,
+      "value": null,
       "unit": "%",
-      "grade": "C",
+      "grade": null,
       "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
-      "word": "보통"
+      "word": "정보 없음"
      },
      {
       "key": "net_margin",
       "name": "순이익률",
-      "value": 1.8,
+      "value": null,
       "unit": "%",
-      "grade": "C",
+      "grade": null,
       "note": "매출에서 최종적으로 남는 비율",
-      "word": "보통"
+      "word": "정보 없음"
      }
     ],
-    "piotroski": {
-     "score": 5,
-     "points": {
-      "순이익 흑자": false,
-      "영업현금흐름 흑자": true,
-      "ROA 개선": true,
-      "현금흐름 > 순이익": true,
-      "장기부채 감소": true,
-      "유동비율 개선": false,
-      "신주 발행 없음": false,
-      "매출총이익률 개선": false,
-      "자산회전율 개선": true
-     }
-    },
+    "piotroski": null,
     "altman": null,
-    "summary": "재무건전성 종합 C (보통) · 부채가 현금보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 5/9 (보통)",
-    "cash": 248179008,
-    "debt": 404255008,
+    "summary": "",
+    "cash": null,
+    "debt": null,
     "years": [
      {
       "year": "2025",
-      "revenue": 509707000.0,
-      "operating_income": null,
-      "net_income": -3361000.0,
-      "eps": null,
-      "operating_cash_flow": 66419000.0,
-      "free_cash_flow": 52058000.0,
-      "total_debt": 392832000.0,
-      "cash": 160608000.0,
-      "equity": -24619000.0
+      "revenue": 350000.0,
+      "operating_income": -76939000.0,
+      "net_income": -72781000.0,
+      "eps": -1.08,
+      "operating_cash_flow": -54122000.0,
+      "free_cash_flow": -54457000.0,
+      "total_debt": 7530000.0,
+      "cash": 80735000.0,
+      "equity": 80656000.0
      },
      {
       "year": "2024",
-      "revenue": 458105000.0,
-      "operating_income": -64571000.0,
-      "net_income": -32829000.0,
-      "eps": null,
-      "operating_cash_flow": -31682000.0,
-      "free_cash_flow": -44477000.0,
-      "total_debt": 403938000.0,
-      "cash": 167643000.0,
-      "equity": -43225000.0
+      "revenue": 0.0,
+      "operating_income": -56257000.0,
+      "net_income": -53585000.0,
+      "eps": -0.92,
+      "operating_cash_flow": -36343000.0,
+      "free_cash_flow": -36468000.0,
+      "total_debt": 8898000.0,
+      "cash": 118038000.0,
+      "equity": 114862000.0
      },
      {
       "year": "2023",
-      "revenue": 433882000.0,
-      "operating_income": -133122000.0,
-      "net_income": -133933000.0,
-      "eps": null,
-      "operating_cash_flow": 33929000.0,
-      "free_cash_flow": 23833000.0,
-      "total_debt": 435739000.0,
-      "cash": 258418000.0,
-      "equity": -35683000.0
+      "revenue": 0.0,
+      "operating_income": -43574000.0,
+      "net_income": -42210000.0,
+      "eps": -0.85,
+      "operating_cash_flow": -33041000.0,
+      "free_cash_flow": -33162000.0,
+      "total_debt": 9144000.0,
+      "cash": 44365000.0,
+      "equity": 44360000.0
      },
      {
       "year": "2022",
-      "revenue": 275948000.0,
-      "operating_income": -115661000.0,
-      "net_income": -156559000.0,
-      "eps": null,
-      "operating_cash_flow": -17736000.0,
-      "free_cash_flow": -28186000.0,
-      "total_debt": 441765000.0,
-      "cash": 215060000.0,
-      "equity": 79353000.0
+      "revenue": 700000.0,
+      "operating_income": -58057000.0,
+      "net_income": -58505000.0,
+      "eps": -1.691325,
+      "operating_cash_flow": -47013000.0,
+      "free_cash_flow": -47414000.0,
+      "total_debt": 75957000.0,
+      "cash": 61139000.0,
+      "equity": -2248000.0
      }
     ]
    },
    "valuation": {
-    "trailing_pe": 275.125,
-    "forward_pe": 59.486485,
-    "price_to_book": 333.48486,
+    "trailing_pe": null,
+    "forward_pe": null,
+    "price_to_book": null,
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-04T10:42:09.369609+00:00"
+   "updated": "2026-12-05T02:56:21.043767+00:00"
+  },
+  "QNST": {
+   "ticker": "QNST",
+   "name": "",
+   "sector": "",
+   "industry": "",
+   "market_cap": null,
+   "description": "",
+   "price": null,
+   "analyst": {
+    "recommendation": "정보 없음",
+    "count": null,
+    "target_mean": null,
+    "target_low": null,
+    "target_high": null,
+    "upside_pct": null
+   },
+   "short": {
+    "pct_of_float": null,
+    "days_to_cover": null,
+    "level": null,
+    "institutions_pct": null,
+    "insiders_pct": null
+   },
+   "health": {
+    "overall": null,
+    "overall_word": null,
+    "items": [
+     {
+      "key": "debt",
+      "name": "부채비율",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "liquidity",
+      "name": "유동비율",
+      "value": null,
+      "unit": "x",
+      "grade": null,
+      "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
+      "word": "정보 없음"
+     },
+     {
+      "key": "fcf",
+      "name": "잉여현금흐름/매출",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
+      "word": "정보 없음"
+     },
+     {
+      "key": "op_margin",
+      "name": "영업이익률",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "growth",
+      "name": "매출 성장(yoy)",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "최근 분기 매출의 전년 대비 성장",
+      "word": "정보 없음"
+     },
+     {
+      "key": "roe",
+      "name": "ROE",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "net_margin",
+      "name": "순이익률",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "매출에서 최종적으로 남는 비율",
+      "word": "정보 없음"
+     }
+    ],
+    "piotroski": {
+     "score": 6,
+     "points": {
+      "순이익 흑자": true,
+      "영업현금흐름 흑자": true,
+      "ROA 개선": true,
+      "현금흐름 > 순이익": true,
+      "장기부채 감소": false,
+      "유동비율 개선": false,
+      "신주 발행 없음": true,
+      "매출총이익률 개선": true,
+      "자산회전율 개선": false
+     }
+    },
+    "altman": null,
+    "summary": "피오트로스키 F점수 6/9 (보통)",
+    "cash": null,
+    "debt": null,
+    "years": [
+     {
+      "year": "2026",
+      "revenue": 1293712000.0,
+      "operating_income": 35426000.0,
+      "net_income": 81235000.0,
+      "eps": 1.4,
+      "operating_cash_flow": 131303000.0,
+      "free_cash_flow": 116983000.0,
+      "total_debt": 77659000.0,
+      "cash": 128315000.0,
+      "equity": 323092000.0
+     },
+     {
+      "year": "2025",
+      "revenue": 1093711000.0,
+      "operating_income": 6193000.0,
+      "net_income": 4707000.0,
+      "eps": 0.08,
+      "operating_cash_flow": 84980000.0,
+      "free_cash_flow": 73538000.0,
+      "total_debt": 10196000.0,
+      "cash": 101078000.0,
+      "equity": 244044000.0
+     },
+     {
+      "year": "2024",
+      "revenue": 613514000.0,
+      "operating_income": -28065000.0,
+      "net_income": -31331000.0,
+      "eps": -0.57,
+      "operating_cash_flow": 12039000.0,
+      "free_cash_flow": -4686000.0,
+      "total_debt": 10969000.0,
+      "cash": 50488000.0,
+      "equity": 216825000.0
+     },
+     {
+      "year": "2023",
+      "revenue": 580624000.0,
+      "operating_income": -20816000.0,
+      "net_income": -68866000.0,
+      "eps": -1.28,
+      "operating_cash_flow": 11838000.0,
+      "free_cash_flow": -3166000.0,
+      "total_debt": 4578000.0,
+      "cash": 73677000.0,
+      "equity": 229801000.0
+     }
+    ]
+   },
+   "valuation": {
+    "trailing_pe": null,
+    "forward_pe": null,
+    "price_to_book": null,
+    "peg": null
+   },
+   "news": [],
+   "updated": "2026-12-05T02:56:21.043767+00:00"
   },
   "QNT": {
    "ticker": "QNT",
@@ -4320,7 +5174,7 @@
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-04T10:42:09.369609+00:00"
+   "updated": "2026-12-05T02:56:21.043767+00:00"
   },
   "RCEL": {
    "ticker": "RCEL",
@@ -4504,372 +5358,345 @@
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-04T10:42:09.369609+00:00"
+   "updated": "2026-12-05T02:56:21.043767+00:00"
   },
-  "SLDE": {
-   "ticker": "SLDE",
-   "name": "Slide Insurance Holdings, Inc.",
-   "sector": "Financial Services",
-   "industry": "Insurance - Property & Casualty",
-   "market_cap": 2896041984,
-   "description": "Slide Insurance Holdings, Inc. provides property and casualty insurance services in the United States. The company writes coastal specialty personal lines insurance, including homeowners, condominium unit owners, commercial residential, and other products, as well as offers reinsurance and insurance agency services. Slide Insurance Holdings, Inc. was incorporated in 2021 and is headquartered in Tampa, Florida.",
-   "price": 24.7,
+  "RDNT": {
+   "ticker": "RDNT",
+   "name": "",
+   "sector": "",
+   "industry": "",
+   "market_cap": null,
+   "description": "",
+   "price": null,
    "analyst": {
-    "recommendation": "매수",
-    "count": 5,
-    "target_mean": 30.6,
-    "target_low": 27.0,
-    "target_high": 33.0,
-    "upside_pct": 23.9,
-    "breakdown": {
-     "strong_buy": 4,
-     "buy": 0,
-     "hold": 1,
-     "sell": 0,
-     "strong_sell": 0
-    }
-   },
-   "next_earnings": "2027-02-23",
-   "earnings_est": {
-    "eps_avg": 0.836,
-    "revenue_avg": 365279000
+    "recommendation": "정보 없음",
+    "count": null,
+    "target_mean": null,
+    "target_low": null,
+    "target_high": null,
+    "upside_pct": null
    },
    "short": {
-    "pct_of_float": 11.3,
-    "days_to_cover": 5.97,
-    "level": "보통",
-    "institutions_pct": 57.9,
-    "insiders_pct": 39.4
+    "pct_of_float": null,
+    "days_to_cover": null,
+    "level": null,
+    "institutions_pct": null,
+    "insiders_pct": null
    },
    "health": {
-    "overall": "A",
-    "overall_word": "매우 좋음",
+    "overall": null,
+    "overall_word": null,
     "items": [
      {
       "key": "debt",
       "name": "부채비율",
-      "value": 2.769,
+      "value": null,
       "unit": "%",
-      "grade": "A",
+      "grade": null,
       "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
-      "word": "매우 좋음"
+      "word": "정보 없음"
      },
      {
       "key": "liquidity",
       "name": "유동비율",
-      "value": 1.626,
+      "value": null,
       "unit": "x",
-      "grade": "B",
+      "grade": null,
       "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
-      "word": "좋음"
+      "word": "정보 없음"
      },
      {
       "key": "fcf",
       "name": "잉여현금흐름/매출",
-      "value": 25.3,
+      "value": null,
       "unit": "%",
-      "grade": "A",
+      "grade": null,
       "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
-      "word": "매우 좋음"
+      "word": "정보 없음"
      },
      {
       "key": "op_margin",
       "name": "영업이익률",
-      "value": 50.7,
+      "value": null,
       "unit": "%",
-      "grade": "A",
+      "grade": null,
       "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
-      "word": "매우 좋음"
+      "word": "정보 없음"
      },
      {
       "key": "growth",
       "name": "매출 성장(yoy)",
-      "value": 35.9,
+      "value": null,
       "unit": "%",
-      "grade": "A",
+      "grade": null,
       "note": "최근 분기 매출의 전년 대비 성장",
-      "word": "매우 좋음"
+      "word": "정보 없음"
      },
      {
       "key": "roe",
       "name": "ROE",
-      "value": 51.4,
+      "value": null,
       "unit": "%",
-      "grade": "A",
+      "grade": null,
       "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
-      "word": "매우 좋음"
+      "word": "정보 없음"
      },
      {
       "key": "net_margin",
       "name": "순이익률",
-      "value": 39.3,
+      "value": null,
       "unit": "%",
-      "grade": "A",
+      "grade": null,
       "note": "매출에서 최종적으로 남는 비율",
-      "word": "매우 좋음"
+      "word": "정보 없음"
      }
     ],
     "piotroski": {
-     "score": 5,
+     "score": 4,
+     "points": {
+      "순이익 흑자": false,
+      "영업현금흐름 흑자": true,
+      "ROA 개선": false,
+      "현금흐름 > 순이익": true,
+      "장기부채 감소": true,
+      "유동비율 개선": false,
+      "신주 발행 없음": true,
+      "매출총이익률 개선": false,
+      "자산회전율 개선": false
+     }
+    },
+    "altman": null,
+    "summary": "피오트로스키 F점수 4/9 (보통)",
+    "cash": null,
+    "debt": null,
+    "years": [
+     {
+      "year": "2025",
+      "revenue": 2040210000.0,
+      "operating_income": 83358000.0,
+      "net_income": -18652000.0,
+      "eps": -0.25,
+      "operating_cash_flow": 298820000.0,
+      "free_cash_flow": 85569000.0,
+      "total_debt": 1858854000.0,
+      "cash": 767215000.0,
+      "equity": 1089890000.0
+     },
+     {
+      "year": "2024",
+      "revenue": 1829664000.0,
+      "operating_income": 111277000.0,
+      "net_income": 2793000.0,
+      "eps": 0.04,
+      "operating_cash_flow": 233023000.0,
+      "free_cash_flow": 44953000.0,
+      "total_debt": 1728863000.0,
+      "cash": 740020000.0,
+      "equity": 902308000.0
+     },
+     {
+      "year": "2023",
+      "revenue": 1616630000.0,
+      "operating_income": 93000000.0,
+      "net_income": 3044000.0,
+      "eps": 0.05,
+      "operating_cash_flow": 220863000.0,
+      "free_cash_flow": 44263000.0,
+      "total_debt": 1491120000.0,
+      "cash": 342570000.0,
+      "equity": 630695000.0
+     },
+     {
+      "year": "2022",
+      "revenue": 1430061000.0,
+      "operating_income": 49838000.0,
+      "net_income": 10650000.0,
+      "eps": 0.17,
+      "operating_cash_flow": 146417000.0,
+      "free_cash_flow": 26966000.0,
+      "total_debt": 1513468000.0,
+      "cash": 127834000.0,
+      "equity": 332995000.0
+     }
+    ]
+   },
+   "valuation": {
+    "trailing_pe": null,
+    "forward_pe": null,
+    "price_to_book": null,
+    "peg": null
+   },
+   "news": [],
+   "updated": "2026-12-05T02:56:21.043767+00:00"
+  },
+  "SBH": {
+   "ticker": "SBH",
+   "name": "",
+   "sector": "",
+   "industry": "",
+   "market_cap": null,
+   "description": "",
+   "price": null,
+   "analyst": {
+    "recommendation": "정보 없음",
+    "count": null,
+    "target_mean": null,
+    "target_low": null,
+    "target_high": null,
+    "upside_pct": null
+   },
+   "short": {
+    "pct_of_float": null,
+    "days_to_cover": null,
+    "level": null,
+    "institutions_pct": null,
+    "insiders_pct": null
+   },
+   "health": {
+    "overall": null,
+    "overall_word": null,
+    "items": [
+     {
+      "key": "debt",
+      "name": "부채비율",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "liquidity",
+      "name": "유동비율",
+      "value": null,
+      "unit": "x",
+      "grade": null,
+      "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
+      "word": "정보 없음"
+     },
+     {
+      "key": "fcf",
+      "name": "잉여현금흐름/매출",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
+      "word": "정보 없음"
+     },
+     {
+      "key": "op_margin",
+      "name": "영업이익률",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "growth",
+      "name": "매출 성장(yoy)",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "최근 분기 매출의 전년 대비 성장",
+      "word": "정보 없음"
+     },
+     {
+      "key": "roe",
+      "name": "ROE",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "net_margin",
+      "name": "순이익률",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "매출에서 최종적으로 남는 비율",
+      "word": "정보 없음"
+     }
+    ],
+    "piotroski": {
+     "score": 8,
      "points": {
       "순이익 흑자": true,
       "영업현금흐름 흑자": true,
       "ROA 개선": true,
       "현금흐름 > 순이익": true,
       "장기부채 감소": true,
-      "유동비율 개선": false,
-      "신주 발행 없음": false,
-      "매출총이익률 개선": false,
+      "유동비율 개선": true,
+      "신주 발행 없음": true,
+      "매출총이익률 개선": true,
       "자산회전율 개선": false
      }
     },
     "altman": null,
-    "summary": "재무건전성 종합 A (매우 좋음) · 현금이 부채보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 5/9 (보통)",
-    "cash": 700574976,
-    "debt": 36076000,
+    "summary": "피오트로스키 F점수 8/9 (우량)",
+    "cash": null,
+    "debt": null,
     "years": [
      {
+      "year": "2026",
+      "revenue": 3734567000.0,
+      "operating_income": 326453000.0,
+      "net_income": 200078000.0,
+      "eps": 2.02,
+      "operating_cash_flow": 322556000.0,
+      "free_cash_flow": 210114000.0,
+      "total_debt": 1514657000.0,
+      "cash": 158163000.0,
+      "equity": 889011000.0
+     },
+     {
       "year": "2025",
-      "revenue": 1155901000.0,
-      "operating_income": null,
-      "net_income": 443958000.0,
-      "eps": null,
-      "operating_cash_flow": 797432000.0,
-      "free_cash_flow": 794575000.0,
-      "total_debt": 43336000.0,
-      "cash": 1201210000.0,
-      "equity": 1113241000.0
+      "revenue": 3701424000.0,
+      "operating_income": 327810000.0,
+      "net_income": 195878000.0,
+      "eps": 1.89,
+      "operating_cash_flow": 274831000.0,
+      "free_cash_flow": 172686000.0,
+      "total_debt": 1562966000.0,
+      "cash": 149162000.0,
+      "equity": 794207000.0
      },
      {
       "year": "2024",
-      "revenue": 846814000.0,
-      "operating_income": null,
-      "net_income": 201125000.0,
-      "eps": null,
-      "operating_cash_flow": 553886000.0,
-      "free_cash_flow": 543798000.0,
-      "total_debt": 48253000.0,
-      "cash": 493409000.0,
-      "equity": 433159000.0
+      "revenue": 3717031000.0,
+      "operating_income": 282733000.0,
+      "net_income": 153414000.0,
+      "eps": 1.43,
+      "operating_cash_flow": 246528000.0,
+      "free_cash_flow": 145363000.0,
+      "total_debt": 1598066000.0,
+      "cash": 107961000.0,
+      "equity": 628535000.0
      },
      {
       "year": "2023",
-      "revenue": 468530000.0,
-      "operating_income": null,
-      "net_income": 87371000.0,
-      "eps": null,
-      "operating_cash_flow": 442999000.0,
-      "free_cash_flow": 434322000.0,
-      "total_debt": 42310000.0,
-      "cash": 334546000.0,
-      "equity": 237598000.0
-     },
-     {
-      "year": "2022",
-      "revenue": 242432000.0,
-      "operating_income": null,
-      "net_income": 22299000.0,
-      "eps": null,
-      "operating_cash_flow": 157115000.0,
-      "free_cash_flow": 136938000.0,
-      "total_debt": 32132000.0,
-      "cash": 176649000.0,
-      "equity": 135343000.0
+      "revenue": 3728131000.0,
+      "operating_income": 342234000.0,
+      "net_income": 184600000.0,
+      "eps": 1.69,
+      "operating_cash_flow": 249311000.0,
+      "free_cash_flow": 158569000.0,
+      "total_debt": 1675534000.0,
+      "cash": 123001000.0,
+      "equity": 508748000.0
      }
     ]
    },
    "valuation": {
-    "trailing_pe": 5.5882354,
-    "forward_pe": 6.5538106,
-    "price_to_book": 2.2246242,
-    "peg": null
+    "trailing_pe": null,
+    "forward_pe": null,
+    "price_to_book": null,
+    "peg": 0.756
    },
    "news": [],
-   "updated": "2026-12-04T10:42:09.369609+00:00"
-  },
-  "THC": {
-   "ticker": "THC",
-   "name": "Tenet Healthcare Corporation",
-   "sector": "Healthcare",
-   "industry": "Medical Care Facilities",
-   "market_cap": 21811089408,
-   "description": "Tenet Healthcare Corporation operates as a diversified healthcare services company in the United States. The company operates through two segments: Hospital Operations and Services, and Ambulatory Care. Its general hospitals offer acute care services, operating and recovery rooms, radiology and respiratory therapy services, clinical laboratories, and pharmacies. The company also provides intensive and critical care, and/or coronary care units; cardiovascular, digestive disease, neurosciences, musculoskeletal, and obstetrics services; outpatient services, including physical therapy; tertiary ca",
-   "price": 274.05,
-   "analyst": {
-    "recommendation": "의견 없음",
-    "count": 22,
-    "target_mean": 309.36365,
-    "target_low": 265.0,
-    "target_high": 342.0,
-    "upside_pct": 12.9,
-    "breakdown": {
-     "strong_buy": 5,
-     "buy": 14,
-     "hold": 4,
-     "sell": 0,
-     "strong_sell": 0
-    }
-   },
-   "next_earnings": "2027-02-10",
-   "earnings_est": {
-    "eps_avg": 5.22229,
-    "revenue_avg": 5673640330
-   },
-   "short": {
-    "pct_of_float": 2.6,
-    "days_to_cover": 2.0,
-    "level": "낮음",
-    "institutions_pct": 96.5,
-    "insiders_pct": 1.0
-   },
-   "health": {
-    "overall": "B",
-    "overall_word": "좋음",
-    "items": [
-     {
-      "key": "debt",
-      "name": "부채비율",
-      "value": 138.034,
-      "unit": "%",
-      "grade": "C",
-      "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
-      "word": "보통"
-     },
-     {
-      "key": "liquidity",
-      "name": "유동비율",
-      "value": 1.585,
-      "unit": "x",
-      "grade": "B",
-      "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
-      "word": "좋음"
-     },
-     {
-      "key": "fcf",
-      "name": "잉여현금흐름/매출",
-      "value": 9.2,
-      "unit": "%",
-      "grade": "B",
-      "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
-      "word": "좋음"
-     },
-     {
-      "key": "op_margin",
-      "name": "영업이익률",
-      "value": 19.1,
-      "unit": "%",
-      "grade": "B",
-      "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
-      "word": "좋음"
-     },
-     {
-      "key": "growth",
-      "name": "매출 성장(yoy)",
-      "value": 6.5,
-      "unit": "%",
-      "grade": "C",
-      "note": "최근 분기 매출의 전년 대비 성장",
-      "word": "보통"
-     },
-     {
-      "key": "roe",
-      "name": "ROE",
-      "value": 41.7,
-      "unit": "%",
-      "grade": "A",
-      "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
-      "word": "매우 좋음"
-     },
-     {
-      "key": "net_margin",
-      "name": "순이익률",
-      "value": 13.1,
-      "unit": "%",
-      "grade": "B",
-      "note": "매출에서 최종적으로 남는 비율",
-      "word": "좋음"
-     }
-    ],
-    "piotroski": {
-     "score": 5,
-     "points": {
-      "순이익 흑자": true,
-      "영업현금흐름 흑자": true,
-      "ROA 개선": false,
-      "현금흐름 > 순이익": true,
-      "장기부채 감소": true,
-      "유동비율 개선": false,
-      "신주 발행 없음": false,
-      "매출총이익률 개선": false,
-      "자산회전율 개선": true
-     }
-    },
-    "altman": {
-     "z": 2.1,
-     "zone": "회색지대"
-    },
-    "summary": "재무건전성 종합 B (좋음) · 부채가 현금보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 5/9 (보통) · 알트만 Z 2.1 (회색지대)",
-    "cash": 2673999872,
-    "debt": 13242999808,
-    "years": [
-     {
-      "year": "2025",
-      "revenue": 21310000000.0,
-      "operating_income": 3439000000.0,
-      "net_income": 1407000000.0,
-      "eps": null,
-      "operating_cash_flow": 3540000000.0,
-      "free_cash_flow": 2530000000.0,
-      "total_debt": 13171000000.0,
-      "cash": 2883000000.0,
-      "equity": 4220000000.0
-     },
-     {
-      "year": "2024",
-      "revenue": 20675000000.0,
-      "operating_income": 2917000000.0,
-      "net_income": 3200000000.0,
-      "eps": null,
-      "operating_cash_flow": 2047000000.0,
-      "free_cash_flow": 1116000000.0,
-      "total_debt": 13173000000.0,
-      "cash": 3019000000.0,
-      "equity": 4171000000.0
-     },
-     {
-      "year": "2023",
-      "revenue": 20564000000.0,
-      "operating_income": 2443000000.0,
-      "net_income": 611000000.0,
-      "eps": null,
-      "operating_cash_flow": 2374000000.0,
-      "free_cash_flow": 1623000000.0,
-      "total_debt": 15002000000.0,
-      "cash": 1228000000.0,
-      "equity": 1608000000.0
-     },
-     {
-      "year": "2022",
-      "revenue": 19174000000.0,
-      "operating_income": 2412000000.0,
-      "net_income": 411000000.0,
-      "eps": null,
-      "operating_cash_flow": 1083000000.0,
-      "free_cash_flow": 321000000.0,
-      "total_debt": 15079000000.0,
-      "cash": 858000000.0,
-      "equity": 1142000000.0
-     }
-    ]
-   },
-   "valuation": {
-    "trailing_pe": 7.9921255,
-    "forward_pe": 13.498263,
-    "price_to_book": 4.0062275,
-    "peg": null
-   },
-   "news": [],
-   "updated": "2026-12-04T10:42:09.369609+00:00"
+   "updated": "2026-12-05T02:56:21.043767+00:00"
   },
   "TTEK": {
    "ticker": "TTEK",
@@ -5053,7 +5880,7 @@
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-04T10:42:09.369609+00:00"
+   "updated": "2026-12-05T02:56:21.043767+00:00"
   },
   "TXN": {
    "ticker": "TXN",
@@ -5237,7 +6064,164 @@
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-04T10:42:09.369609+00:00"
+   "updated": "2026-12-05T02:56:21.043767+00:00"
+  },
+  "VIA": {
+   "ticker": "VIA",
+   "name": "",
+   "sector": "",
+   "industry": "",
+   "market_cap": null,
+   "description": "",
+   "price": null,
+   "analyst": {
+    "recommendation": "정보 없음",
+    "count": null,
+    "target_mean": null,
+    "target_low": null,
+    "target_high": null,
+    "upside_pct": null
+   },
+   "short": {
+    "pct_of_float": null,
+    "days_to_cover": null,
+    "level": null,
+    "institutions_pct": null,
+    "insiders_pct": null
+   },
+   "health": {
+    "overall": null,
+    "overall_word": null,
+    "items": [
+     {
+      "key": "debt",
+      "name": "부채비율",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "liquidity",
+      "name": "유동비율",
+      "value": null,
+      "unit": "x",
+      "grade": null,
+      "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
+      "word": "정보 없음"
+     },
+     {
+      "key": "fcf",
+      "name": "잉여현금흐름/매출",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
+      "word": "정보 없음"
+     },
+     {
+      "key": "op_margin",
+      "name": "영업이익률",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "growth",
+      "name": "매출 성장(yoy)",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "최근 분기 매출의 전년 대비 성장",
+      "word": "정보 없음"
+     },
+     {
+      "key": "roe",
+      "name": "ROE",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
+      "word": "정보 없음"
+     },
+     {
+      "key": "net_margin",
+      "name": "순이익률",
+      "value": null,
+      "unit": "%",
+      "grade": null,
+      "note": "매출에서 최종적으로 남는 비율",
+      "word": "정보 없음"
+     }
+    ],
+    "piotroski": {
+     "score": 6,
+     "points": {
+      "순이익 흑자": false,
+      "영업현금흐름 흑자": false,
+      "ROA 개선": true,
+      "현금흐름 > 순이익": true,
+      "장기부채 감소": true,
+      "유동비율 개선": true,
+      "신주 발행 없음": true,
+      "매출총이익률 개선": true,
+      "자산회전율 개선": false
+     }
+    },
+    "altman": null,
+    "summary": "피오트로스키 F점수 6/9 (보통)",
+    "cash": null,
+    "debt": null,
+    "years": [
+     {
+      "year": "2025",
+      "revenue": 434337000.0,
+      "operating_income": -76616000.0,
+      "net_income": -96361000.0,
+      "eps": -2.92,
+      "operating_cash_flow": -30869000.0,
+      "free_cash_flow": -36783000.0,
+      "total_debt": 19127000.0,
+      "cash": 370914000.0,
+      "equity": 627736000.0
+     },
+     {
+      "year": "2024",
+      "revenue": 337630000.0,
+      "operating_income": -83896000.0,
+      "net_income": -90281000.0,
+      "eps": -1.252653,
+      "operating_cash_flow": -69962000.0,
+      "free_cash_flow": -74413000.0,
+      "total_debt": 82606000.0,
+      "cash": 77905000.0,
+      "equity": -987092000.0
+     },
+     {
+      "year": "2023",
+      "revenue": 248854000.0,
+      "operating_income": -114455000.0,
+      "net_income": -116686000.0,
+      "eps": -1.619023,
+      "operating_cash_flow": -92618000.0,
+      "free_cash_flow": -97420000.0,
+      "total_debt": 17829000.0,
+      "cash": 71737000.0,
+      "equity": -918076000.0
+     }
+    ]
+   },
+   "valuation": {
+    "trailing_pe": null,
+    "forward_pe": null,
+    "price_to_book": null,
+    "peg": null
+   },
+   "news": [],
+   "updated": "2026-12-05T02:56:21.043767+00:00"
   }
  },
  "market": "us"
