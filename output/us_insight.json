@@ -1,158 +1,141 @@
 {
- "date": "2026-11-30",
- "generated_at": "2026-12-01T10:02:25Z",
+ "date": "2026-12-07",
+ "generated_at": "2026-12-08T07:09:46Z",
  "temperature": {
   "index": "SPY",
-  "close": 732.92,
-  "sma200": 732.28,
-  "above_sma200": true,
-  "pct_vs_sma200": 0.1,
-  "breadth_pct": 60.0,
+  "close": 721.14,
+  "sma200": 733.58,
+  "above_sma200": false,
+  "pct_vs_sma200": -1.7,
+  "breadth_pct": 59.2,
   "breadth_n": 500,
-  "signal": "지금 투입"
+  "signal": "3개월 분할 투입"
  },
  "sectors": [
   {
-   "etf": "XLP",
-   "name": "필수소비재",
-   "r1m": 3.4,
-   "r3m": 8.0,
-   "r6m": 12.0,
-   "close": 91.21,
+   "etf": "XLV",
+   "name": "헬스케어",
+   "r1m": 0.2,
+   "r3m": 11.3,
+   "r6m": 22.0,
+   "close": 185.34,
    "rank": 1
   },
   {
-   "etf": "XLV",
-   "name": "헬스케어",
-   "r1m": -0.4,
-   "r3m": 7.9,
-   "r6m": 24.5,
-   "close": 183.3,
+   "etf": "XLP",
+   "name": "필수소비재",
+   "r1m": 1.3,
+   "r3m": 10.8,
+   "r6m": 12.1,
+   "close": 92.45,
    "rank": 2
-  },
-  {
-   "etf": "XLU",
-   "name": "유틸리티",
-   "r1m": 1.0,
-   "r3m": 3.9,
-   "r6m": 1.7,
-   "close": 43.56,
-   "rank": 3
   },
   {
    "etf": "XLY",
    "name": "임의소비재",
-   "r1m": 3.5,
-   "r3m": 3.4,
-   "r6m": 2.0,
-   "close": 120.29,
+   "r1m": -0.3,
+   "r3m": 3.2,
+   "r6m": 1.9,
+   "close": 117.33,
+   "rank": 3
+  },
+  {
+   "etf": "XLU",
+   "name": "유틸리티",
+   "r1m": 2.0,
+   "r3m": 2.4,
+   "r6m": 2.1,
+   "close": 44.16,
    "rank": 4
   },
   {
    "etf": "XLRE",
    "name": "부동산",
-   "r1m": 1.5,
-   "r3m": -0.1,
-   "r6m": 1.9,
-   "close": 43.69,
+   "r1m": -0.2,
+   "r3m": 1.5,
+   "r6m": 1.2,
+   "close": 44.19,
    "rank": 5
-  },
-  {
-   "etf": "XLF",
-   "name": "금융",
-   "r1m": -0.1,
-   "r3m": -1.1,
-   "r6m": 11.0,
-   "close": 56.87,
-   "rank": 6
   },
   {
    "etf": "XLB",
    "name": "소재",
-   "r1m": -1.3,
-   "r3m": -1.2,
-   "r6m": 2.2,
-   "close": 51.84,
-   "rank": 7
+   "r1m": -1.2,
+   "r3m": 0.0,
+   "r6m": 3.9,
+   "close": 51.72,
+   "rank": 6
   },
   {
    "etf": "XLC",
    "name": "커뮤니케이션",
-   "r1m": 8.0,
-   "r3m": -1.7,
-   "r6m": -5.2,
-   "close": 109.26,
+   "r1m": 5.3,
+   "r3m": -1.1,
+   "r6m": -0.8,
+   "close": 109.91,
+   "rank": 7
+  },
+  {
+   "etf": "XLF",
+   "name": "금융",
+   "r1m": -2.2,
+   "r3m": -1.5,
+   "r6m": 8.6,
+   "close": 56.25,
    "rank": 8
   },
   {
    "etf": "XLE",
    "name": "에너지",
-   "r1m": -9.4,
-   "r3m": -2.1,
-   "r6m": 9.4,
-   "close": 62.22,
+   "r1m": 1.4,
+   "r3m": -2.9,
+   "r6m": 7.9,
+   "close": 62.49,
    "rank": 9
   },
   {
    "etf": "XLI",
    "name": "산업재",
-   "r1m": -1.9,
-   "r3m": -4.4,
-   "r6m": -2.9,
-   "close": 166.95,
+   "r1m": 2.7,
+   "r3m": -4.0,
+   "r6m": -3.6,
+   "close": 166.91,
    "rank": 10
   },
   {
    "etf": "XLK",
    "name": "기술",
-   "r1m": -14.2,
-   "r3m": -13.1,
-   "r6m": -17.2,
-   "close": 161.85,
+   "r1m": -3.2,
+   "r3m": -16.2,
+   "r6m": -14.5,
+   "close": 157.23,
    "rank": 11
   }
  ],
  "changes": {
   "entered": [
-   "COP",
-   "GWW",
-   "XOM",
+   "TXN",
+   "LLY",
+   "CF",
+   "VLO",
+   "NXPI",
+   "MPWR",
+   "CBOE"
+  ],
+  "exited": [
+   "ZBRA",
+   "DXCM",
    "PFG",
    "DGX",
    "PKG",
    "AIZ"
   ],
-  "exited": [
-   "TXN",
-   "CF",
-   "INCY",
-   "APH",
-   "MNST",
-   "STLD",
-   "ROST",
-   "OKE"
-  ],
   "upcoming_earnings": [],
-  "replace": [
-   {
-    "ticker": "TXN",
-    "rank": null,
-    "days_below_sma200": 0,
-    "replace": true,
-    "reason": "순위 10위 밖"
-   },
-   {
-    "ticker": "CF",
-    "rank": null,
-    "days_below_sma200": 0,
-    "replace": true,
-    "reason": "순위 10위 밖"
-   }
-  ],
-  "long_date": "2026-11-30"
+  "replace": [],
+  "long_date": "2026-12-01"
  },
  "summary_ko": null,
- "previous_signal": "3개월 분할 투입",
+ "previous_signal": "지금 투입",
  "signal_changed": true,
  "market": "us"
 }
