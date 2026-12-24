@@ -1,68 +1,68 @@
 {
- "generated_at": "2026-12-23T01:27:31Z",
- "count": 20,
+ "generated_at": "2026-12-24T01:31:20Z",
+ "count": 27,
  "items": {
-  "ALEC": {
-   "ticker": "ALEC",
-   "name": "Alector, Inc.",
+  "ACHC": {
+   "ticker": "ACHC",
+   "name": "Acadia Healthcare Company, Inc.",
    "sector": "Healthcare",
-   "industry": "Biotechnology",
-   "market_cap": 498738176,
-   "description": "Alector, Inc., a clinical stage biotechnology company, develops therapies to counteract the progression of neurodegeneration in the United States. Its pipeline includes Nivisnebart, an investigational human recombinant monoclonal antibody for treating prevalent neurodegenerative diseases; AL137, an anti-amyloid beta antibody paired in preclinical development for the potential treatment of Alzheimer's disease; and AL050, a GCase enzyme replacement therapy in preclinical development for the potential treatment of Parkinson's disease and Lewy body dementia in patients having GBA1 gene mutations. ",
-   "price": 3.35,
+   "industry": "Medical Care Facilities",
+   "market_cap": 3380268800,
+   "description": "Acadia Healthcare Company, Inc. provides behavioral healthcare services in the United States and Puerto Rico. The company owns and operates acute inpatient psychiatric facilities; specialty treatment facilities comprising residential recovery facilities and eating disorder facilities; comprehensive treatment centers; and residential treatment centers, as well as facilities providing outpatient behavioral healthcare services for the behavioral healthcare and recovery needs of communities. Acadia Healthcare Company, Inc. was founded in 2005 and is headquartered in Franklin, Tennessee.",
+   "price": 36.36,
    "analyst": {
     "recommendation": "매수",
-    "count": 6,
-    "target_mean": 4.41667,
-    "target_low": 1.0,
-    "target_high": 8.0,
-    "upside_pct": 31.8,
+    "count": 14,
+    "target_mean": 39.07143,
+    "target_low": 19.0,
+    "target_high": 46.0,
+    "upside_pct": 7.5,
     "breakdown": {
-     "strong_buy": 0,
-     "buy": 4,
-     "hold": 2,
-     "sell": 1,
+     "strong_buy": 2,
+     "buy": 6,
+     "hold": 5,
+     "sell": 0,
      "strong_sell": 1
     }
    },
-   "next_earnings": "2027-02-25",
+   "next_earnings": "2027-02-24",
    "earnings_est": {
-    "eps_avg": 0.21333,
-    "revenue_avg": 53766860
+    "eps_avg": 0.39196,
+    "revenue_avg": 861051700
    },
    "short": {
-    "pct_of_float": 6.0,
-    "days_to_cover": 4.19,
-    "level": "보통",
-    "institutions_pct": 79.3,
-    "insiders_pct": 7.3
+    "pct_of_float": 19.6,
+    "days_to_cover": 4.6,
+    "level": "높음",
+    "institutions_pct": 135.8,
+    "insiders_pct": 1.5
    },
    "health": {
-    "overall": "A",
-    "overall_word": "매우 좋음",
+    "overall": "C",
+    "overall_word": "보통",
     "items": [
      {
       "key": "debt",
       "name": "부채비율",
-      "value": 18.015,
+      "value": 112.185,
       "unit": "%",
-      "grade": "A",
+      "grade": "C",
       "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
-      "word": "매우 좋음"
+      "word": "보통"
      },
      {
       "key": "liquidity",
       "name": "유동비율",
-      "value": 4.104,
+      "value": 1.597,
       "unit": "x",
-      "grade": "A",
+      "grade": "B",
       "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
-      "word": "매우 좋음"
+      "word": "좋음"
      },
      {
       "key": "fcf",
       "name": "잉여현금흐름/매출",
-      "value": 1.3,
+      "value": 1.0,
       "unit": "%",
       "grade": "B",
       "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
@@ -71,136 +71,320 @@
      {
       "key": "op_margin",
       "name": "영업이익률",
-      "value": 21.8,
+      "value": 9.8,
       "unit": "%",
-      "grade": "A",
+      "grade": "C",
       "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
-      "word": "매우 좋음"
+      "word": "보통"
      },
      {
       "key": "growth",
       "name": "매출 성장(yoy)",
-      "value": 4895.9,
+      "value": 5.1,
       "unit": "%",
-      "grade": "A",
+      "grade": "C",
       "note": "최근 분기 매출의 전년 대비 성장",
-      "word": "매우 좋음"
+      "word": "보통"
      },
      {
       "key": "roe",
       "name": "ROE",
-      "value": 47.5,
+      "value": -40.5,
       "unit": "%",
-      "grade": "A",
+      "grade": "F",
       "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
-      "word": "매우 좋음"
+      "word": "위험"
      },
      {
       "key": "net_margin",
       "name": "순이익률",
-      "value": 23.9,
+      "value": -33.1,
       "unit": "%",
-      "grade": "A",
+      "grade": "F",
       "note": "매출에서 최종적으로 남는 비율",
-      "word": "매우 좋음"
+      "word": "위험"
      }
     ],
     "piotroski": {
-     "score": 1,
+     "score": 6,
      "points": {
       "순이익 흑자": false,
-      "영업현금흐름 흑자": false,
+      "영업현금흐름 흑자": true,
       "ROA 개선": false,
-      "현금흐름 > 순이익": false,
+      "현금흐름 > 순이익": true,
       "장기부채 감소": false,
       "유동비율 개선": true,
-      "신주 발행 없음": false,
-      "매출총이익률 개선": false,
-      "자산회전율 개선": false
+      "신주 발행 없음": true,
+      "매출총이익률 개선": true,
+      "자산회전율 개선": true
      }
     },
     "altman": {
-     "z": -4.38,
+     "z": 0.51,
      "zone": "위험"
     },
-    "summary": "재무건전성 종합 A (매우 좋음) · 현금이 부채보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 1/9 (취약) · 알트만 Z -4.38 (위험)",
-    "cash": 138696992,
-    "debt": 21000000,
+    "summary": "재무건전성 종합 C (보통) · 부채가 현금보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 6/9 (보통) · 알트만 Z 0.51 (위험)",
+    "cash": 163307008,
+    "debt": 2526828032,
     "years": [
      {
       "year": "2025",
-      "revenue": 21045000.0,
-      "operating_income": -156007000.0,
-      "net_income": -142929000.0,
-      "eps": -1.39,
-      "operating_cash_flow": -184031000.0,
-      "free_cash_flow": -184072000.0,
-      "total_debt": 36233000.0,
-      "cash": 65802000.0,
-      "equity": 30649000.0
+      "revenue": 3312769000.0,
+      "operating_income": 387965000.0,
+      "net_income": -1102772000.0,
+      "eps": -12.16,
+      "operating_cash_flow": 131898000.0,
+      "free_cash_flow": -439909000.0,
+      "total_debt": 2644177000.0,
+      "cash": 133242000.0,
+      "equity": 1948960000.0
      },
      {
       "year": "2024",
-      "revenue": 100558000.0,
-      "operating_income": -144997000.0,
-      "net_income": -119049000.0,
-      "eps": -1.23,
-      "operating_cash_flow": -229905000.0,
-      "free_cash_flow": -231160000.0,
-      "total_debt": 42519000.0,
-      "cash": 33021000.0,
-      "equity": 126800000.0
+      "revenue": 3153963000.0,
+      "operating_income": 522276000.0,
+      "net_income": 255612000.0,
+      "eps": 2.78,
+      "operating_cash_flow": 129693000.0,
+      "free_cash_flow": -560692000.0,
+      "total_debt": 2085288000.0,
+      "cash": 76305000.0,
+      "equity": 3073715000.0
      },
      {
       "year": "2023",
-      "revenue": 97062000.0,
-      "operating_income": -151740000.0,
-      "net_income": -130391000.0,
-      "eps": -1.56,
-      "operating_cash_flow": -184162000.0,
-      "free_cash_flow": -186543000.0,
-      "total_debt": 38918000.0,
-      "cash": 74555000.0,
-      "equity": 134158000.0
+      "revenue": 2928738000.0,
+      "operating_income": 513015000.0,
+      "net_income": -21667000.0,
+      "eps": -0.24,
+      "operating_cash_flow": 462340000.0,
+      "free_cash_flow": 38207000.0,
+      "total_debt": 1499833000.0,
+      "cash": 100073000.0,
+      "equity": 2781974000.0
      },
      {
       "year": "2022",
-      "revenue": 133617000.0,
-      "operating_income": -137834000.0,
-      "net_income": -133310000.0,
-      "eps": -1.62,
-      "operating_cash_flow": -20329000.0,
-      "free_cash_flow": -24446000.0,
-      "total_debt": 43327000.0,
-      "cash": 154323000.0,
-      "equity": 214442000.0
+      "revenue": 2610399000.0,
+      "operating_income": 467695000.0,
+      "net_income": 273139000.0,
+      "eps": 2.98,
+      "operating_cash_flow": 380569000.0,
+      "free_cash_flow": 84420000.0,
+      "total_debt": 1529673000.0,
+      "cash": 97649000.0,
+      "equity": 2812727000.0
      }
     ]
    },
    "valuation": {
-    "trailing_pe": 9.054053,
-    "forward_pe": -5.0502763,
-    "price_to_book": 3.2273602,
+    "trailing_pe": null,
+    "forward_pe": 17.935097,
+    "price_to_book": 1.6343777,
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-23T01:27:31.265200+00:00"
+   "updated": "2026-12-24T01:31:20.083650+00:00"
+  },
+  "AOUT": {
+   "ticker": "AOUT",
+   "name": "American Outdoor Brands, Inc.",
+   "sector": "Consumer Cyclical",
+   "industry": "Leisure",
+   "market_cap": 230427616,
+   "description": "American Outdoor Brands, Inc. provides outdoor products and accessories for rugged outdoor enthusiasts in the United States and internationally. It provides shooting sports accessories products, including rests, vaults, and other related accessories; outdoor lifestyle products, such as premium sportsman knives and tools for fishing and hunting; land management tools for hunting preparedness and for use in the backyard; and outdoor cooking products. The company also offers c-optical devices, including hunting optics, firearm aiming devices, flashlights, and laser grips; and reloading, gunsmithi",
+   "price": 18.18,
+   "analyst": {
+    "recommendation": "의견 없음",
+    "count": 3,
+    "target_mean": 21.0,
+    "target_low": 20.0,
+    "target_high": 22.0,
+    "upside_pct": 15.5,
+    "breakdown": {
+     "strong_buy": 0,
+     "buy": 3,
+     "hold": 0,
+     "sell": 0,
+     "strong_sell": 0
+    }
+   },
+   "next_earnings": "2027-03-11",
+   "earnings_est": {
+    "eps_avg": 0.22667,
+    "revenue_avg": 58325000
+   },
+   "short": {
+    "pct_of_float": 1.8,
+    "days_to_cover": 1.11,
+    "level": "낮음",
+    "institutions_pct": 79.2,
+    "insiders_pct": 6.4
+   },
+   "health": {
+    "overall": "B",
+    "overall_word": "좋음",
+    "items": [
+     {
+      "key": "debt",
+      "name": "부채비율",
+      "value": 18.387,
+      "unit": "%",
+      "grade": "A",
+      "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
+      "word": "매우 좋음"
+     },
+     {
+      "key": "liquidity",
+      "name": "유동비율",
+      "value": 4.405,
+      "unit": "x",
+      "grade": "A",
+      "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
+      "word": "매우 좋음"
+     },
+     {
+      "key": "fcf",
+      "name": "잉여현금흐름/매출",
+      "value": 15.9,
+      "unit": "%",
+      "grade": "A",
+      "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
+      "word": "매우 좋음"
+     },
+     {
+      "key": "op_margin",
+      "name": "영업이익률",
+      "value": 2.3,
+      "unit": "%",
+      "grade": "C",
+      "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
+      "word": "보통"
+     },
+     {
+      "key": "growth",
+      "name": "매출 성장(yoy)",
+      "value": 8.3,
+      "unit": "%",
+      "grade": "C",
+      "note": "최근 분기 매출의 전년 대비 성장",
+      "word": "보통"
+     },
+     {
+      "key": "roe",
+      "name": "ROE",
+      "value": 0.2,
+      "unit": "%",
+      "grade": "D",
+      "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
+      "word": "주의"
+     },
+     {
+      "key": "net_margin",
+      "name": "순이익률",
+      "value": 0.2,
+      "unit": "%",
+      "grade": "C",
+      "note": "매출에서 최종적으로 남는 비율",
+      "word": "보통"
+     }
+    ],
+    "piotroski": {
+     "score": 5,
+     "points": {
+      "순이익 흑자": false,
+      "영업현금흐름 흑자": true,
+      "ROA 개선": false,
+      "현금흐름 > 순이익": true,
+      "장기부채 감소": false,
+      "유동비율 개선": true,
+      "신주 발행 없음": true,
+      "매출총이익률 개선": true,
+      "자산회전율 개선": false
+     }
+    },
+    "altman": {
+     "z": 3.22,
+     "zone": "안전"
+    },
+    "summary": "재무건전성 종합 B (좋음) · 부채가 현금보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 5/9 (보통) · 알트만 Z 3.22 (안전)",
+    "cash": 31147000,
+    "debt": 31626000,
+    "years": [
+     {
+      "year": "2026",
+      "revenue": 190536000.0,
+      "operating_income": -5567000.0,
+      "net_income": -9208000.0,
+      "eps": -0.73,
+      "operating_cash_flow": 6315000.0,
+      "free_cash_flow": 3851000.0,
+      "total_debt": 32383000.0,
+      "cash": 21436000.0,
+      "equity": 165893000.0
+     },
+     {
+      "year": "2025",
+      "revenue": 222322000.0,
+      "operating_income": -154000.0,
+      "net_income": -77000.0,
+      "eps": -0.01,
+      "operating_cash_flow": 1359000.0,
+      "free_cash_flow": -2537000.0,
+      "total_debt": 33285000.0,
+      "cash": 23423000.0,
+      "equity": 177610000.0
+     },
+     {
+      "year": "2024",
+      "revenue": 201099000.0,
+      "operating_income": -12497000.0,
+      "net_income": -12248000.0,
+      "eps": -0.94,
+      "operating_cash_flow": 24491000.0,
+      "free_cash_flow": 18384000.0,
+      "total_debt": 34620000.0,
+      "cash": 29698000.0,
+      "equity": 177925000.0
+     },
+     {
+      "year": "2023",
+      "revenue": 191209000.0,
+      "operating_income": -12700000.0,
+      "net_income": -12024000.0,
+      "eps": -0.9,
+      "operating_cash_flow": 30706000.0,
+      "free_cash_flow": 25850000.0,
+      "total_debt": 29591000.0,
+      "cash": 21950000.0,
+      "equity": 191864000.0
+     }
+    ]
+   },
+   "valuation": {
+    "trailing_pe": 909.00006,
+    "forward_pe": 19.136843,
+    "price_to_book": 1.3393252,
+    "peg": null
+   },
+   "news": [],
+   "updated": "2026-12-24T01:31:20.083650+00:00"
   },
   "APA": {
    "ticker": "APA",
    "name": "APA Corporation",
    "sector": "Energy",
    "industry": "Oil & Gas E&P",
-   "market_cap": 13886868480,
+   "market_cap": 13957377024,
    "description": "APA Corporation, an independent energy company, explores for, develops, and produces natural gas, crude oil, and natural gas liquids. The company has oil and gas operations in the United States, Egypt, and North Sea. It also has exploration and appraisal activities in Suriname, as well as holds interests in projects located in Uruguay and internationally. APA Corporation was incorporated in 1954 and is headquartered in Houston, Texas.",
-   "price": 41.36,
+   "price": 41.57,
    "analyst": {
     "recommendation": "중립",
     "count": 27,
     "target_mean": 49.59259,
     "target_low": 38.0,
     "target_high": 62.0,
-    "upside_pct": 19.9,
+    "upside_pct": 19.3,
     "breakdown": {
      "strong_buy": 2,
      "buy": 8,
@@ -362,29 +546,29 @@
     ]
    },
    "valuation": {
-    "trailing_pe": 6.725203,
-    "forward_pe": 7.3110504,
-    "price_to_book": 1.9579625,
+    "trailing_pe": 6.7593493,
+    "forward_pe": 7.348171,
+    "price_to_book": 1.9679037,
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-23T01:27:31.265200+00:00"
+   "updated": "2026-12-24T01:31:20.083650+00:00"
   },
   "ATRC": {
    "ticker": "ATRC",
    "name": "AtriCure, Inc.",
    "sector": "Healthcare",
    "industry": "Medical Instruments & Supplies",
-   "market_cap": 3103713280,
+   "market_cap": 3051263232,
    "description": "AtriCure, Inc. engages in the development, manufacture, and sale of devices for surgical ablation of cardiac tissue, exclusion of the left atrial appendage, and temporarily blocking pain by ablating peripheral nerves to medical centers in the United States, the Asia-Pacific, and internationally. It offers Isolator Synergy Ablation System clamps, a single-use disposable radio frequency products; multifunctional pens and linear ablation devices, a single-use disposable RF products for the treatment of cardiac arrhythmias; cryoICE Cryoablation System that enables the user to make linear ablations",
-   "price": 60.95,
+   "price": 59.92,
    "analyst": {
     "recommendation": "매수",
     "count": 8,
     "target_mean": 69.0,
     "target_low": 50.0,
     "target_high": 75.0,
-    "upside_pct": 13.2,
+    "upside_pct": 15.2,
     "breakdown": {
      "strong_buy": 4,
      "buy": 4,
@@ -488,10 +672,10 @@
      }
     },
     "altman": {
-     "z": 11.83,
+     "z": 11.64,
      "zone": "안전"
     },
-    "summary": "재무건전성 종합 B (좋음) · 현금이 부채보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 8/9 (우량) · 알트만 Z 11.83 (안전)",
+    "summary": "재무건전성 종합 B (좋음) · 현금이 부채보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 8/9 (우량) · 알트만 Z 11.64 (안전)",
     "cash": 187031008,
     "debt": 96832000,
     "years": [
@@ -546,29 +730,213 @@
     ]
    },
    "valuation": {
-    "trailing_pe": 196.6129,
-    "forward_pe": 138.83827,
-    "price_to_book": 5.8197274,
+    "trailing_pe": 199.73332,
+    "forward_pe": 138.66197,
+    "price_to_book": 5.721379,
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-23T01:27:31.265200+00:00"
+   "updated": "2026-12-24T01:31:20.083650+00:00"
+  },
+  "BLCO": {
+   "ticker": "BLCO",
+   "name": "Bausch + Lomb Corporation",
+   "sector": "Healthcare",
+   "industry": "Medical Instruments & Supplies",
+   "market_cap": 7042698752,
+   "description": "Bausch + Lomb Corporation operates as an eye health company in the United States, Puerto Rico, China, France, Japan, Germany, the United Kingdom, Canada, Russia, Spain, Italy, Mexico, Poland, and internationally. It operates in three segments: Vision Care, Pharmaceuticals, and Surgical. The Vision Care segment provides contact lens that covers the spectrum of wearing modalities, including daily disposable and frequently replaced contact lenses; and contact lenses that are indicated for therapeutic use and provide optical correction during healing. It also offers contact lens care products, eye",
+   "price": 19.7,
+   "analyst": {
+    "recommendation": "중립",
+    "count": 15,
+    "target_mean": 21.93333,
+    "target_low": 18.0,
+    "target_high": 27.0,
+    "upside_pct": 11.3,
+    "breakdown": {
+     "strong_buy": 2,
+     "buy": 3,
+     "hold": 10,
+     "sell": 0,
+     "strong_sell": 1
+    }
+   },
+   "next_earnings": "2027-02-17",
+   "earnings_est": {
+    "eps_avg": 0.37276,
+    "revenue_avg": 1487876570
+   },
+   "short": {
+    "pct_of_float": 6.0,
+    "days_to_cover": 3.76,
+    "level": "보통",
+    "institutions_pct": 10.8,
+    "insiders_pct": 86.8
+   },
+   "health": {
+    "overall": "C",
+    "overall_word": "보통",
+    "items": [
+     {
+      "key": "debt",
+      "name": "부채비율",
+      "value": 78.264,
+      "unit": "%",
+      "grade": "B",
+      "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
+      "word": "좋음"
+     },
+     {
+      "key": "liquidity",
+      "name": "유동비율",
+      "value": 1.559,
+      "unit": "x",
+      "grade": "B",
+      "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
+      "word": "좋음"
+     },
+     {
+      "key": "fcf",
+      "name": "잉여현금흐름/매출",
+      "value": 7.5,
+      "unit": "%",
+      "grade": "B",
+      "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
+      "word": "좋음"
+     },
+     {
+      "key": "op_margin",
+      "name": "영업이익률",
+      "value": 9.4,
+      "unit": "%",
+      "grade": "C",
+      "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
+      "word": "보통"
+     },
+     {
+      "key": "growth",
+      "name": "매출 성장(yoy)",
+      "value": 7.3,
+      "unit": "%",
+      "grade": "C",
+      "note": "최근 분기 매출의 전년 대비 성장",
+      "word": "보통"
+     },
+     {
+      "key": "roe",
+      "name": "ROE",
+      "value": -1.6,
+      "unit": "%",
+      "grade": "F",
+      "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
+      "word": "위험"
+     },
+     {
+      "key": "net_margin",
+      "name": "순이익률",
+      "value": -2.0,
+      "unit": "%",
+      "grade": "D",
+      "note": "매출에서 최종적으로 남는 비율",
+      "word": "주의"
+     }
+    ],
+    "piotroski": {
+     "score": 4,
+     "points": {
+      "순이익 흑자": false,
+      "영업현금흐름 흑자": true,
+      "ROA 개선": false,
+      "현금흐름 > 순이익": true,
+      "장기부채 감소": false,
+      "유동비율 개선": false,
+      "신주 발행 없음": true,
+      "매출총이익률 개선": false,
+      "자산회전율 개선": true
+     }
+    },
+    "altman": {
+     "z": 0.95,
+     "zone": "위험"
+    },
+    "summary": "재무건전성 종합 C (보통) · 부채가 현금보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 4/9 (보통) · 알트만 Z 0.95 (위험)",
+    "cash": 513000000,
+    "debt": 5095000064,
+    "years": [
+     {
+      "year": "2025",
+      "revenue": 5101000000.0,
+      "operating_income": 188000000.0,
+      "net_income": -360000000.0,
+      "eps": -1.02,
+      "operating_cash_flow": 283000000.0,
+      "free_cash_flow": -66000000.0,
+      "total_debt": 5082000000.0,
+      "cash": 383000000.0,
+      "equity": 6448000000.0
+     },
+     {
+      "year": "2024",
+      "revenue": 4791000000.0,
+      "operating_income": 206000000.0,
+      "net_income": -317000000.0,
+      "eps": -0.9,
+      "operating_cash_flow": 232000000.0,
+      "free_cash_flow": -59000000.0,
+      "total_debt": 4784000000.0,
+      "cash": 305000000.0,
+      "equity": 6473000000.0
+     },
+     {
+      "year": "2023",
+      "revenue": 4146000000.0,
+      "operating_income": 204000000.0,
+      "net_income": -260000000.0,
+      "eps": -0.74,
+      "operating_cash_flow": -17000000.0,
+      "free_cash_flow": -198000000.0,
+      "total_debt": 4562000000.0,
+      "cash": 331000000.0,
+      "equity": 6850000000.0
+     },
+     {
+      "year": "2022",
+      "revenue": 3768000000.0,
+      "operating_income": 220000000.0,
+      "net_income": 6000000.0,
+      "eps": 0.02,
+      "operating_cash_flow": 345000000.0,
+      "free_cash_flow": 170000000.0,
+      "total_debt": 2436000000.0,
+      "cash": 354000000.0,
+      "equity": 7033000000.0
+     }
+    ]
+   },
+   "valuation": {
+    "trailing_pe": null,
+    "forward_pe": 16.65483,
+    "price_to_book": 1.0934118,
+    "peg": null
+   },
+   "news": [],
+   "updated": "2026-12-24T01:31:20.083650+00:00"
   },
   "CARL": {
    "ticker": "CARL",
    "name": "Carlsmed, Inc.",
    "sector": "Healthcare",
    "industry": "Health Information Services",
-   "market_cap": 713328448,
+   "market_cap": 731415104,
    "description": "Carlsmed, Inc., a commercial-stage medical technology company, designs, manufactures, and markets AI-enabled personalized spine surgery solutions. The company develops aprevo, a comprehensive technology platform for spine fusion surgery procedures. Its aprevo platform includes proprietary surgical planning software, using outcomes-based algorithms that are aided with artificial intelligence, and resulting custom-built, anatomically designed vertebral interbody implants. The company was incorporated in 2018 and is based in Carlsbad, California.",
-   "price": 26.03,
+   "price": 26.69,
    "analyst": {
     "recommendation": "적극 매수",
     "count": 5,
     "target_mean": 23.8,
     "target_low": 18.0,
     "target_high": 32.0,
-    "upside_pct": -8.6,
+    "upside_pct": -10.8,
     "breakdown": {
      "strong_buy": 2,
      "buy": 3,
@@ -672,10 +1040,10 @@
      }
     },
     "altman": {
-     "z": 13.32,
+     "z": 13.67,
      "zone": "안전"
     },
-    "summary": "재무건전성 종합 C (보통) · 현금이 부채보다 많음 · 현금을 태우는 중(적자 현금흐름) · 피오트로스키 F점수 5/9 (보통) · 알트만 Z 13.32 (안전)",
+    "summary": "재무건전성 종합 C (보통) · 현금이 부채보다 많음 · 현금을 태우는 중(적자 현금흐름) · 피오트로스키 F점수 5/9 (보통) · 알트만 Z 13.67 (안전)",
     "cash": 80207000,
     "debt": 21785000,
     "years": [
@@ -719,28 +1087,28 @@
    },
    "valuation": {
     "trailing_pe": null,
-    "forward_pe": -16.685898,
-    "price_to_book": 9.420919,
+    "forward_pe": -17.108974,
+    "price_to_book": 9.65979,
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-23T01:27:31.265200+00:00"
+   "updated": "2026-12-24T01:31:20.083650+00:00"
   },
   "CBIO": {
    "ticker": "CBIO",
    "name": "Crescent Biopharma, Inc.",
    "sector": "Healthcare",
    "industry": "Biotechnology",
-   "market_cap": 1291802752,
+   "market_cap": 1189775104,
    "description": "Crescent Biopharma, Inc., a biotechnology company, researches and develops cancer therapy candidates in the United States. Its pipeline includes CR-001, which is in Phase 3 clinical trial, a proprietary anti-PD-1/anti-VEGF bispecific antibody to treat solid tumors; and CR-002, and CR-003. The company has a strategic partnership with Sichuan Kelun-Biotech Biopharmaceutical Co., Ltd. for the development and commercialization of oncology therapeutics. The company was formerly known as GlycoMimetics, Inc. The company was founded in 2024 and is headquartered in Waltham, Massachusetts.",
-   "price": 23.55,
+   "price": 21.69,
    "analyst": {
     "recommendation": "적극 매수",
     "count": 6,
     "target_mean": 34.66667,
     "target_low": 28.0,
     "target_high": 45.0,
-    "upside_pct": 47.2,
+    "upside_pct": 59.8,
     "breakdown": {
      "strong_buy": 1,
      "buy": 7,
@@ -826,10 +1194,10 @@
     ],
     "piotroski": null,
     "altman": {
-     "z": 18.78,
+     "z": 17.14,
      "zone": "안전"
     },
-    "summary": "재무건전성 종합 B (좋음) · 현금이 부채보다 많음 · 알트만 Z 18.78 (안전)",
+    "summary": "재무건전성 종합 B (좋음) · 현금이 부채보다 많음 · 알트만 Z 17.14 (안전)",
     "cash": 289356992,
     "debt": 2458000,
     "years": [
@@ -849,28 +1217,396 @@
    },
    "valuation": {
     "trailing_pe": null,
-    "forward_pe": -7.6710095,
-    "price_to_book": 3.403179,
+    "forward_pe": -7.065147,
+    "price_to_book": 3.1343932,
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-23T01:27:31.265200+00:00"
+   "updated": "2026-12-24T01:31:20.083650+00:00"
+  },
+  "CHYM": {
+   "ticker": "CHYM",
+   "name": "Chime Financial, Inc.",
+   "sector": "Technology",
+   "industry": "Software - Application",
+   "market_cap": 13019795456,
+   "description": "Chime Financial, Inc., a financial technology company, provides digital consumer banking and payment solutions in the United States and internationally. The company offers various products, such as spending, including checking accounts, debit cards, ATM and cash deposit networks, paycheck, outbound instant transfer; Chime Plus, a fee-free mobile banking experience; liquidity products, such as SpotMe, MyPay, and Instant Loans; building credit solutions comprising chime card and credit builder credit card, and FICO score tracking; savings and perks products; community focused products, including",
+   "price": 33.925,
+   "analyst": {
+    "recommendation": "적극 매수",
+    "count": 22,
+    "target_mean": 42.31818,
+    "target_low": 27.0,
+    "target_high": 55.0,
+    "upside_pct": 24.7,
+    "breakdown": {
+     "strong_buy": 6,
+     "buy": 16,
+     "hold": 2,
+     "sell": 0,
+     "strong_sell": 0
+    }
+   },
+   "next_earnings": "2027-02-24",
+   "earnings_est": {
+    "eps_avg": null,
+    "revenue_avg": 764477860
+   },
+   "short": {
+    "pct_of_float": 6.8,
+    "days_to_cover": 2.71,
+    "level": "보통",
+    "institutions_pct": 90.8,
+    "insiders_pct": 7.4
+   },
+   "health": {
+    "overall": "B",
+    "overall_word": "좋음",
+    "items": [
+     {
+      "key": "debt",
+      "name": "부채비율",
+      "value": 14.856,
+      "unit": "%",
+      "grade": "A",
+      "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
+      "word": "매우 좋음"
+     },
+     {
+      "key": "liquidity",
+      "name": "유동비율",
+      "value": 4.798,
+      "unit": "x",
+      "grade": "A",
+      "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
+      "word": "매우 좋음"
+     },
+     {
+      "key": "fcf",
+      "name": "잉여현금흐름/매출",
+      "value": 18.4,
+      "unit": "%",
+      "grade": "A",
+      "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
+      "word": "매우 좋음"
+     },
+     {
+      "key": "op_margin",
+      "name": "영업이익률",
+      "value": 19.3,
+      "unit": "%",
+      "grade": "B",
+      "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
+      "word": "좋음"
+     },
+     {
+      "key": "growth",
+      "name": "매출 성장(yoy)",
+      "value": 32.1,
+      "unit": "%",
+      "grade": "A",
+      "note": "최근 분기 매출의 전년 대비 성장",
+      "word": "매우 좋음"
+     },
+     {
+      "key": "roe",
+      "name": "ROE",
+      "value": 5.4,
+      "unit": "%",
+      "grade": "C",
+      "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
+      "word": "보통"
+     },
+     {
+      "key": "net_margin",
+      "name": "순이익률",
+      "value": 3.0,
+      "unit": "%",
+      "grade": "C",
+      "note": "매출에서 최종적으로 남는 비율",
+      "word": "보통"
+     }
+    ],
+    "piotroski": {
+     "score": 5,
+     "points": {
+      "순이익 흑자": false,
+      "영업현금흐름 흑자": true,
+      "ROA 개선": false,
+      "현금흐름 > 순이익": true,
+      "장기부채 감소": false,
+      "유동비율 개선": true,
+      "신주 발행 없음": true,
+      "매출총이익률 개선": true,
+      "자산회전율 개선": false
+     }
+    },
+    "altman": {
+     "z": 11.68,
+     "zone": "안전"
+    },
+    "summary": "재무건전성 종합 B (좋음) · 현금이 부채보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 5/9 (보통) · 알트만 Z 11.68 (안전)",
+    "cash": 1275392000,
+    "debt": 229104000,
+    "years": [
+     {
+      "year": "2025",
+      "revenue": 2186770000.0,
+      "operating_income": -1039979000.0,
+      "net_income": -1009936000.0,
+      "eps": -4.27,
+      "operating_cash_flow": 52780000.0,
+      "free_cash_flow": 24060000.0,
+      "total_debt": 134665000.0,
+      "cash": 466252000.0,
+      "equity": 1401706000.0
+     },
+     {
+      "year": "2024",
+      "revenue": 1673269000.0,
+      "operating_income": -62199000.0,
+      "net_income": -25344000.0,
+      "eps": -2.33,
+      "operating_cash_flow": 64140000.0,
+      "free_cash_flow": 49671000.0,
+      "total_debt": 96336000.0,
+      "cash": 337697000.0,
+      "equity": 959521000.0
+     },
+     {
+      "year": "2023",
+      "revenue": 1278455000.0,
+      "operating_income": -235785000.0,
+      "net_income": -203202000.0,
+      "eps": -0.60405,
+      "operating_cash_flow": -156594000.0,
+      "free_cash_flow": -184409000.0,
+      "total_debt": 104894000.0,
+      "cash": 239745000.0,
+      "equity": 936508000.0
+     },
+     {
+      "year": "2022",
+      "revenue": 1008838000.0,
+      "operating_income": -478702000.0,
+      "net_income": -470254000.0,
+      "eps": -1.412136,
+      "operating_cash_flow": -434133000.0,
+      "free_cash_flow": -507046000.0,
+      "total_debt": 100806000.0,
+      "cash": 203364000.0,
+      "equity": 1101043000.0
+     }
+    ]
+   },
+   "valuation": {
+    "trailing_pe": 29.758772,
+    "forward_pe": 17.133839,
+    "price_to_book": 8.432762,
+    "peg": null
+   },
+   "news": [],
+   "updated": "2026-12-24T01:31:20.083650+00:00"
+  },
+  "CMCO": {
+   "ticker": "CMCO",
+   "name": "Columbus McKinnon Corporation",
+   "sector": "Industrials",
+   "industry": "Farm & Heavy Construction Machinery",
+   "market_cap": 564935872,
+   "description": "Columbus McKinnon Corporation designs, manufactures, and markets motion solutions for moving, lifting, positioning, and securing materials. It offers powered chain hoists, electric wire rope hoists, hand-operated hoists, winches, lever tools, and air-powered hoists, as well as explosion-protected and custom engineered hoists, such as wire rope and manual hoists; precision conveyer products which includes low profile, flexible chain, large scale, sanitary, and vertical elevation conveyor systems, as well as pallet system conveyors and accumulation systems; and power control and delivery systems",
+   "price": 19.53,
+   "analyst": {
+    "recommendation": "매수",
+    "count": 4,
+    "target_mean": 26.75,
+    "target_low": 18.0,
+    "target_high": 30.0,
+    "upside_pct": 37.0,
+    "breakdown": {
+     "strong_buy": 2,
+     "buy": 1,
+     "hold": 1,
+     "sell": 0,
+     "strong_sell": 0
+    }
+   },
+   "next_earnings": "2027-02-09",
+   "earnings_est": {
+    "eps_avg": 0.42214,
+    "revenue_avg": 529812250
+   },
+   "short": {
+    "pct_of_float": 22.6,
+    "days_to_cover": 2.82,
+    "level": "높음",
+    "institutions_pct": 89.9,
+    "insiders_pct": 2.8
+   },
+   "health": {
+    "overall": "C",
+    "overall_word": "보통",
+    "items": [
+     {
+      "key": "debt",
+      "name": "부채비율",
+      "value": 186.604,
+      "unit": "%",
+      "grade": "D",
+      "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
+      "word": "주의"
+     },
+     {
+      "key": "liquidity",
+      "name": "유동비율",
+      "value": 2.136,
+      "unit": "x",
+      "grade": "A",
+      "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
+      "word": "매우 좋음"
+     },
+     {
+      "key": "fcf",
+      "name": "잉여현금흐름/매출",
+      "value": -14.1,
+      "unit": "%",
+      "grade": "D",
+      "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
+      "word": "주의"
+     },
+     {
+      "key": "op_margin",
+      "name": "영업이익률",
+      "value": 10.0,
+      "unit": "%",
+      "grade": "C",
+      "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
+      "word": "보통"
+     },
+     {
+      "key": "growth",
+      "name": "매출 성장(yoy)",
+      "value": 106.6,
+      "unit": "%",
+      "grade": "A",
+      "note": "최근 분기 매출의 전년 대비 성장",
+      "word": "매우 좋음"
+     },
+     {
+      "key": "roe",
+      "name": "ROE",
+      "value": -30.7,
+      "unit": "%",
+      "grade": "F",
+      "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
+      "word": "위험"
+     },
+     {
+      "key": "net_margin",
+      "name": "순이익률",
+      "value": -19.6,
+      "unit": "%",
+      "grade": "D",
+      "note": "매출에서 최종적으로 남는 비율",
+      "word": "주의"
+     }
+    ],
+    "piotroski": {
+     "score": 3,
+     "points": {
+      "순이익 흑자": false,
+      "영업현금흐름 흑자": false,
+      "ROA 개선": false,
+      "현금흐름 > 순이익": true,
+      "장기부채 감소": false,
+      "유동비율 개선": true,
+      "신주 발행 없음": true,
+      "매출총이익률 개선": false,
+      "자산회전율 개선": false
+     }
+    },
+    "altman": {
+     "z": 0.44,
+     "zone": "위험"
+    },
+    "summary": "재무건전성 종합 C (보통) · 부채가 현금보다 많음 · 현금을 태우는 중(적자 현금흐름) · 피오트로스키 F점수 3/9 (취약) · 알트만 Z 0.44 (위험)",
+    "cash": 117928000,
+    "debt": 2496619008,
+    "years": [
+     {
+      "year": "2026",
+      "revenue": 1193451000.0,
+      "operating_income": -22639000.0,
+      "net_income": -229535000.0,
+      "eps": -7.4,
+      "operating_cash_flow": -146211000.0,
+      "free_cash_flow": -164070000.0,
+      "total_debt": 2488725000.0,
+      "cash": 96562000.0,
+      "equity": 1448727000.0
+     },
+     {
+      "year": "2025",
+      "revenue": 963027000.0,
+      "operating_income": 54573000.0,
+      "net_income": -5138000.0,
+      "eps": -0.18,
+      "operating_cash_flow": 45612000.0,
+      "free_cash_flow": 24201000.0,
+      "total_debt": 540671000.0,
+      "cash": 53683000.0,
+      "equity": 882095000.0
+     },
+     {
+      "year": "2024",
+      "revenue": 1013540000.0,
+      "operating_income": 107148000.0,
+      "net_income": 46625000.0,
+      "eps": 1.61,
+      "operating_cash_flow": 67198000.0,
+      "free_cash_flow": 42385000.0,
+      "total_debt": 599625000.0,
+      "cash": 114126000.0,
+      "equity": 882063000.0
+     },
+     {
+      "year": "2023",
+      "revenue": 936240000.0,
+      "operating_income": 97841000.0,
+      "net_income": 48429000.0,
+      "eps": 1.68,
+      "operating_cash_flow": 83636000.0,
+      "free_cash_flow": 71004000.0,
+      "total_debt": 526082000.0,
+      "cash": 133176000.0,
+      "equity": 833797000.0
+     }
+    ]
+   },
+   "valuation": {
+    "trailing_pe": null,
+    "forward_pe": 7.2447104,
+    "price_to_book": 1.0621636,
+    "peg": null
+   },
+   "news": [],
+   "updated": "2026-12-24T01:31:20.083650+00:00"
   },
   "DCBO": {
    "ticker": "DCBO",
    "name": "Docebo Inc.",
    "sector": "Technology",
    "industry": "Software - Application",
-   "market_cap": 966826048,
+   "market_cap": 958833664,
    "description": "Docebo Inc. develops and provides learning management platform for training in Canada, the United States, and internationally. The company's cloud platform consists of a learning suite, which includes Docebo Learn platform, a cloud-based learning platform that allows learning administrators to deliver personalized learning; Docebo Content Marketplace, an access to off-the-shelf learning content and provide predeveloped learning content; Insights module allows organizations to understand the results of learning programs with data visualizations; Learning Evaluation module to incorporate the lea",
-   "price": 38.71,
+   "price": 38.39,
    "analyst": {
     "recommendation": "매수",
     "count": 10,
     "target_mean": 37.95,
     "target_low": 32.0,
     "target_high": 42.0,
-    "upside_pct": -2.0,
+    "upside_pct": -1.1,
     "breakdown": {
      "strong_buy": 4,
      "buy": 6,
@@ -974,10 +1710,10 @@
      }
     },
     "altman": {
-     "z": 4.86,
+     "z": 4.82,
      "zone": "안전"
     },
-    "summary": "재무건전성 종합 B (좋음) · 부채가 현금보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 6/9 (보통) · 알트만 Z 4.86 (안전)",
+    "summary": "재무건전성 종합 B (좋음) · 부채가 현금보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 6/9 (보통) · 알트만 Z 4.82 (안전)",
     "cash": 42488000,
     "debt": 93543000,
     "years": [
@@ -1032,22 +1768,194 @@
     ]
    },
    "valuation": {
-    "trailing_pe": 29.54962,
-    "forward_pe": 18.882927,
-    "price_to_book": -170.52863,
+    "trailing_pe": 29.305344,
+    "forward_pe": 18.72683,
+    "price_to_book": -169.11894,
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-23T01:27:31.265200+00:00"
+   "updated": "2026-12-24T01:31:20.083650+00:00"
+  },
+  "EDHL": {
+   "ticker": "EDHL",
+   "name": "Everbright Digital Holding Limi",
+   "sector": "Communication Services",
+   "industry": "Advertising Agencies",
+   "market_cap": 53693068,
+   "description": "Everbright Digital Holding Limited, together with its subsidiaries, provides marketing solutions in Hong Kong. The company offers a range of digital marketing solutions, including metaverse stimulation, virtual reality and augmented reality design and creation, creative event planning and management, intellectual property character creation, and social media marketing. It serves real estate developers, concert organizers, and public charitable organizations. The company was founded in 2021 and is headquartered in Kwun Tong, Hong Kong. Everbright Digital Holding Limited is a subsidiary of Everb",
+   "price": 9.01,
+   "analyst": {
+    "recommendation": "의견 없음",
+    "count": null,
+    "target_mean": null,
+    "target_low": null,
+    "target_high": null,
+    "upside_pct": null
+   },
+   "short": {
+    "pct_of_float": 2.0,
+    "days_to_cover": 0.09,
+    "level": "낮음",
+    "institutions_pct": 1.0,
+    "insiders_pct": 18.9
+   },
+   "health": {
+    "overall": "C",
+    "overall_word": "보통",
+    "items": [
+     {
+      "key": "debt",
+      "name": "부채비율",
+      "value": 0.09,
+      "unit": "%",
+      "grade": "A",
+      "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
+      "word": "매우 좋음"
+     },
+     {
+      "key": "liquidity",
+      "name": "유동비율",
+      "value": 2.311,
+      "unit": "x",
+      "grade": "A",
+      "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
+      "word": "매우 좋음"
+     },
+     {
+      "key": "fcf",
+      "name": "잉여현금흐름/매출",
+      "value": 187.6,
+      "unit": "%",
+      "grade": "A",
+      "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
+      "word": "매우 좋음"
+     },
+     {
+      "key": "op_margin",
+      "name": "영업이익률",
+      "value": -181.3,
+      "unit": "%",
+      "grade": "F",
+      "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
+      "word": "위험"
+     },
+     {
+      "key": "growth",
+      "name": "매출 성장(yoy)",
+      "value": -31.2,
+      "unit": "%",
+      "grade": "F",
+      "note": "최근 분기 매출의 전년 대비 성장",
+      "word": "위험"
+     },
+     {
+      "key": "roe",
+      "name": "ROE",
+      "value": -52.0,
+      "unit": "%",
+      "grade": "F",
+      "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
+      "word": "위험"
+     },
+     {
+      "key": "net_margin",
+      "name": "순이익률",
+      "value": -140.5,
+      "unit": "%",
+      "grade": "F",
+      "note": "매출에서 최종적으로 남는 비율",
+      "word": "위험"
+     }
+    ],
+    "piotroski": {
+     "score": 2,
+     "points": {
+      "순이익 흑자": false,
+      "영업현금흐름 흑자": false,
+      "ROA 개선": false,
+      "현금흐름 > 순이익": false,
+      "장기부채 감소": false,
+      "유동비율 개선": false,
+      "신주 발행 없음": true,
+      "매출총이익률 개선": true,
+      "자산회전율 개선": false
+     }
+    },
+    "altman": {
+     "z": 63.13,
+     "zone": "안전"
+    },
+    "summary": "재무건전성 종합 C (보통) · 부채가 현금보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 2/9 (취약) · 알트만 Z 63.13 (안전)",
+    "cash": 1981,
+    "debt": 3132,
+    "years": [
+     {
+      "year": "2025",
+      "revenue": 1862231.0,
+      "operating_income": -2661887.0,
+      "net_income": -2246178.0,
+      "eps": -1.37,
+      "operating_cash_flow": -2294971.0,
+      "free_cash_flow": -4805779.0,
+      "total_debt": null,
+      "cash": 3167.0,
+      "equity": 4265480.0
+     },
+     {
+      "year": "2024",
+      "revenue": 2761798.0,
+      "operating_income": 515890.0,
+      "net_income": 379430.0,
+      "eps": 0.22909,
+      "operating_cash_flow": -280109.0,
+      "free_cash_flow": -367705.0,
+      "total_debt": 0.0,
+      "cash": 389651.0,
+      "equity": 2082143.0
+     },
+     {
+      "year": "2023",
+      "revenue": 2825488.0,
+      "operating_income": 1082005.0,
+      "net_income": 925563.0,
+      "eps": 0.55883,
+      "operating_cash_flow": 640917.0,
+      "free_cash_flow": 397543.0,
+      "total_debt": 44822.0,
+      "cash": 399300.0,
+      "equity": 1344657.0
+     },
+     {
+      "year": "2022",
+      "revenue": 815090.0,
+      "operating_income": 471989.0,
+      "net_income": 419478.0,
+      "eps": 0.25327,
+      "operating_cash_flow": 180478.0,
+      "free_cash_flow": -3502.0,
+      "total_debt": 0.0,
+      "cash": 1757.0,
+      "equity": 419094.0
+     }
+    ]
+   },
+   "valuation": {
+    "trailing_pe": null,
+    "forward_pe": null,
+    "price_to_book": 4.3089433,
+    "peg": null
+   },
+   "news": [],
+   "updated": "2026-12-24T01:31:20.083650+00:00"
   },
   "EOG": {
    "ticker": "EOG",
    "name": "EOG Resources, Inc.",
    "sector": "Energy",
    "industry": "Oil & Gas E&P",
-   "market_cap": 75895726080,
+   "market_cap": 75890532352,
    "description": "EOG Resources, Inc., together with its subsidiaries, explores for, develops, produces, and markets crude oil, natural gas liquids, and natural gas in producing basins in the United States, the Republic of Trinidad and Tobago, and internationally. The company also offers crude oil and condensate, and gathering, processing and marketing. The company was formerly known as Enron Oil & Gas Company. EOG Resources, Inc. was incorporated in 1985 and is headquartered in Houston, Texas.",
-   "price": 146.38,
+   "price": 146.37,
    "analyst": {
     "recommendation": "매수",
     "count": 30,
@@ -1200,29 +2108,29 @@
     ]
    },
    "valuation": {
-    "trailing_pe": 9.449968,
-    "forward_pe": 8.7494,
-    "price_to_book": 2.2992587,
+    "trailing_pe": 9.269791,
+    "forward_pe": 8.827595,
+    "price_to_book": 2.2991014,
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-23T01:27:31.265200+00:00"
+   "updated": "2026-12-24T01:31:20.083650+00:00"
   },
   "LLY": {
    "ticker": "LLY",
    "name": "Eli Lilly and Company",
    "sector": "Healthcare",
    "industry": "Drug Manufacturers - General",
-   "market_cap": 1177315442688,
+   "market_cap": 1184004964352,
    "description": "Eli Lilly and Company discovers, develops, manufactures, and markets human pharmaceutical products in the United States, Europe, China, Japan, and internationally. The company offers cardiometabolic health products, including Basaglar, Humalog, Humalog Mix 75/25, Humalog U-100, Humalog U-200, Humalog Mix 50/50, insulin lispro, insulin lispro protamine, insulin lispro mix 75/25, Humulin, Humulin 70/30, Humulin N, Humulin R, Humulin U-500 for diabetes; Jardiance, Mounjaro, and Trulicity for type 2 diabetes; and Zepbound for obesity. It also provides oncology products, such as Cyramza for the sec",
-   "price": 1321.72,
+   "price": 1329.23,
    "analyst": {
     "recommendation": "매수",
     "count": 30,
     "target_mean": 1531.4257,
     "target_low": 960.0,
     "target_high": 1795.0,
-    "upside_pct": 15.9,
+    "upside_pct": 15.2,
     "breakdown": {
      "strong_buy": 5,
      "buy": 21,
@@ -1326,10 +2234,10 @@
      }
     },
     "altman": {
-     "z": 10.19,
+     "z": 10.24,
      "zone": "안전"
     },
-    "summary": "재무건전성 종합 B (좋음) · 부채가 현금보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 7/9 (우량) · 알트만 Z 10.19 (안전)",
+    "summary": "재무건전성 종합 B (좋음) · 부채가 현금보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 7/9 (우량) · 알트만 Z 10.24 (안전)",
     "cash": 4885000192,
     "debt": 49502998528,
     "years": [
@@ -1384,29 +2292,29 @@
     ]
    },
    "valuation": {
-    "trailing_pe": 42.89906,
-    "forward_pe": 25.972284,
-    "price_to_book": 29.250004,
+    "trailing_pe": 42.906067,
+    "forward_pe": 26.11986,
+    "price_to_book": 29.416203,
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-23T01:27:31.265200+00:00"
+   "updated": "2026-12-24T01:31:20.083650+00:00"
   },
   "LSCC": {
    "ticker": "LSCC",
    "name": "Lattice Semiconductor Corporati",
    "sector": "Technology",
    "industry": "Semiconductors",
-   "market_cap": 26650251264,
+   "market_cap": 26155304960,
    "description": "Lattice Semiconductor Corporation, together with its subsidiaries, develops and sells semiconductor, silicon-based and silicon-enabling, evaluation boards, and development hardware products in Asia, Europe, and the Americas. It offers field programmable gate arrays (FPGA), which are regular arrays of logic that can be custom-configured by the user through software. The company's products include small FPGA platforms, including Lattice Nexus and Lattice Nexus 2; Lattice Avant, a mid-range FPGA platform; general purpose FPGA, such as Lattice Avant-G, Certus-NX, CertusPro, and Certus-N2; and spec",
-   "price": 187.38,
+   "price": 183.9,
    "analyst": {
     "recommendation": "적극 매수",
     "count": 13,
     "target_mean": 165.64923,
     "target_low": 95.44,
     "target_high": 215.0,
-    "upside_pct": -11.6,
+    "upside_pct": -9.9,
     "breakdown": {
      "strong_buy": 3,
      "buy": 10,
@@ -1510,10 +2418,10 @@
      }
     },
     "altman": {
-     "z": 95.9,
+     "z": 94.14,
      "zone": "안전"
     },
-    "summary": "재무건전성 종합 B (좋음) · 부채가 현금보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 5/9 (보통) · 알트만 Z 95.9 (안전)",
+    "summary": "재무건전성 종합 B (좋음) · 부채가 현금보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 5/9 (보통) · 알트만 Z 94.14 (안전)",
     "cash": 128277000,
     "debt": 925308032,
     "years": [
@@ -1568,29 +2476,29 @@
     ]
    },
    "valuation": {
-    "trailing_pe": 604.4516,
-    "forward_pe": 42.679874,
-    "price_to_book": 18.790613,
+    "trailing_pe": 593.22577,
+    "forward_pe": 41.887226,
+    "price_to_book": 18.441635,
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-23T01:27:31.265200+00:00"
+   "updated": "2026-12-24T01:31:20.083650+00:00"
   },
   "MPC": {
    "ticker": "MPC",
    "name": "Marathon Petroleum Corporation",
    "sector": "Energy",
    "industry": "Oil & Gas Refining & Marketing",
-   "market_cap": 99992936448,
+   "market_cap": 99309518848,
    "description": "Marathon Petroleum Corporation, together with its subsidiaries, operates as an integrated downstream energy company in the United States. The company operates through three segments: Refining & Marketing; Midstream; and Renewable Diesel. The Refining & Marketing segment refines crude oil and other feedstocks at its refineries in the Gulf Coast, Mid-Continent, and West Coast regions of the United States; and purchases refined products and ethanol for resale and distributes refined products through transportation, storage, distribution, and marketing services. Its refined products include transp",
-   "price": 367.24,
+   "price": 364.73,
    "analyst": {
     "recommendation": "매수",
     "count": 18,
     "target_mean": 423.5,
     "target_low": 236.0,
     "target_high": 564.0,
-    "upside_pct": 15.3,
+    "upside_pct": 16.1,
     "breakdown": {
      "strong_buy": 3,
      "buy": 4,
@@ -1608,7 +2516,7 @@
     "pct_of_float": 2.9,
     "days_to_cover": 2.64,
     "level": "낮음",
-    "institutions_pct": 79.7,
+    "institutions_pct": 79.6,
     "insiders_pct": 0.4
    },
    "health": {
@@ -1694,10 +2602,10 @@
      }
     },
     "altman": {
-     "z": 3.65,
+     "z": 3.64,
      "zone": "안전"
     },
-    "summary": "재무건전성 종합 B (좋음) · 부채가 현금보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 7/9 (우량) · 알트만 Z 3.65 (안전)",
+    "summary": "재무건전성 종합 B (좋음) · 부채가 현금보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 7/9 (우량) · 알트만 Z 3.64 (안전)",
     "cash": 13608999936,
     "debt": 34453999616,
     "years": [
@@ -1752,29 +2660,213 @@
     ]
    },
    "valuation": {
-    "trailing_pe": 7.2764015,
-    "forward_pe": 7.1888576,
-    "price_to_book": 4.351391,
+    "trailing_pe": 7.1333857,
+    "forward_pe": 7.139724,
+    "price_to_book": 4.32165,
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-23T01:27:31.265200+00:00"
+   "updated": "2026-12-24T01:31:20.083650+00:00"
+  },
+  "NPK": {
+   "ticker": "NPK",
+   "name": "National Presto Industries, Inc",
+   "sector": "Industrials",
+   "industry": "Aerospace & Defense",
+   "market_cap": 1127890176,
+   "description": "National Presto Industries, Inc. provides houseware and small appliance, defense, and safety products in North America. The company's Housewares/Small Appliance segment designs, markets, and distributes housewares and small electrical appliances, including pressure cookers and canners; kitchen electrics, and comfort appliances; heat control line of skillets, griddles, woks, and multipurpose cookers; slow cookers; deep fryers; air fryers; waffle makers; pizza ovens; slicer/shredders; electric heaters; corn poppers; dehydrators; vacuum sealers; microwave bacon cookers; coffee makers and coffee m",
+   "price": 158.01,
+   "analyst": {
+    "recommendation": "의견 없음",
+    "count": 1,
+    "target_mean": 170.0,
+    "target_low": 170.0,
+    "target_high": 170.0,
+    "upside_pct": 7.6,
+    "breakdown": {
+     "strong_buy": 0,
+     "buy": 1,
+     "hold": 0,
+     "sell": 0,
+     "strong_sell": 0
+    }
+   },
+   "next_earnings": "2027-02-19",
+   "earnings_est": {
+    "eps_avg": 1.49,
+    "revenue_avg": 128700000
+   },
+   "short": {
+    "pct_of_float": 10.1,
+    "days_to_cover": 2.38,
+    "level": "보통",
+    "institutions_pct": 67.9,
+    "insiders_pct": 26.1
+   },
+   "health": {
+    "overall": "B",
+    "overall_word": "좋음",
+    "items": [
+     {
+      "key": "debt",
+      "name": "부채비율",
+      "value": 2.124,
+      "unit": "%",
+      "grade": "A",
+      "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
+      "word": "매우 좋음"
+     },
+     {
+      "key": "liquidity",
+      "name": "유동비율",
+      "value": 4.765,
+      "unit": "x",
+      "grade": "A",
+      "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
+      "word": "매우 좋음"
+     },
+     {
+      "key": "fcf",
+      "name": "잉여현금흐름/매출",
+      "value": 4.5,
+      "unit": "%",
+      "grade": "B",
+      "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
+      "word": "좋음"
+     },
+     {
+      "key": "op_margin",
+      "name": "영업이익률",
+      "value": 12.1,
+      "unit": "%",
+      "grade": "B",
+      "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
+      "word": "좋음"
+     },
+     {
+      "key": "growth",
+      "name": "매출 성장(yoy)",
+      "value": 25.0,
+      "unit": "%",
+      "grade": "B",
+      "note": "최근 분기 매출의 전년 대비 성장",
+      "word": "좋음"
+     },
+     {
+      "key": "roe",
+      "name": "ROE",
+      "value": 14.2,
+      "unit": "%",
+      "grade": "C",
+      "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
+      "word": "보통"
+     },
+     {
+      "key": "net_margin",
+      "name": "순이익률",
+      "value": 10.0,
+      "unit": "%",
+      "grade": "B",
+      "note": "매출에서 최종적으로 남는 비율",
+      "word": "좋음"
+     }
+    ],
+    "piotroski": {
+     "score": 3,
+     "points": {
+      "순이익 흑자": true,
+      "영업현금흐름 흑자": false,
+      "ROA 개선": false,
+      "현금흐름 > 순이익": false,
+      "장기부채 감소": false,
+      "유동비율 개선": false,
+      "신주 발행 없음": true,
+      "매출총이익률 개선": false,
+      "자산회전율 개선": true
+     }
+    },
+    "altman": {
+     "z": 9.5,
+     "zone": "안전"
+    },
+    "summary": "재무건전성 종합 B (좋음) · 현금이 부채보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 3/9 (취약) · 알트만 Z 9.5 (안전)",
+    "cash": 11853000,
+    "debt": 9169000,
+    "years": [
+     {
+      "year": "2025",
+      "revenue": 503524000.0,
+      "operating_income": 42942000.0,
+      "net_income": 33084000.0,
+      "eps": 4.63,
+      "operating_cash_flow": -9137000.0,
+      "free_cash_flow": -36171000.0,
+      "total_debt": 33065000.0,
+      "cash": 3252000.0,
+      "equity": 395135000.0
+     },
+     {
+      "year": "2024",
+      "revenue": 388228000.0,
+      "operating_income": 45213000.0,
+      "net_income": 41460000.0,
+      "eps": 5.82,
+      "operating_cash_flow": -53426000.0,
+      "free_cash_flow": -60957000.0,
+      "total_debt": 9961000.0,
+      "cash": 17663000.0,
+      "equity": 367627000.0
+     },
+     {
+      "year": "2023",
+      "revenue": 340912000.0,
+      "operating_income": 35033000.0,
+      "net_income": 34559000.0,
+      "eps": 4.86,
+      "operating_cash_flow": 45389000.0,
+      "free_cash_flow": 43549000.0,
+      "total_debt": 10664000.0,
+      "cash": 87657000.0,
+      "equity": 356256000.0
+     },
+     {
+      "year": "2022",
+      "revenue": 321623000.0,
+      "operating_income": 27422000.0,
+      "net_income": 20699000.0,
+      "eps": 2.92,
+      "operating_cash_flow": 8768000.0,
+      "free_cash_flow": 7738000.0,
+      "total_debt": 10731000.0,
+      "cash": 70711000.0,
+      "equity": 348052000.0
+     }
+    ]
+   },
+   "valuation": {
+    "trailing_pe": 19.726591,
+    "forward_pe": 20.654902,
+    "price_to_book": 2.6126423,
+    "peg": null
+   },
+   "news": [],
+   "updated": "2026-12-24T01:31:20.083650+00:00"
   },
   "OMC": {
    "ticker": "OMC",
    "name": "Omnicom Group Inc.",
    "sector": "Communication Services",
    "industry": "Advertising Agencies",
-   "market_cap": 24299794432,
+   "market_cap": 24425304064,
    "description": "Omnicom Group Inc., together with its subsidiaries, offers advertising, marketing, and corporate communications services. It provides a range of services in the areas of media and advertising, precision marketing, public relations, healthcare, branding and retail commerce, experiential, execution, and support. The company's services include advertising, branding, content marketing, crisis communications, customer data analytics and data-driven decision making, customer relationship management, decision sciences, digital experience design, digital transformation, e-commerce optimization, entert",
-   "price": 89.06,
+   "price": 89.52,
    "analyst": {
     "recommendation": "매수",
     "count": 11,
     "target_mean": 104.27273,
     "target_low": 78.0,
     "target_high": 130.0,
-    "upside_pct": 17.1,
+    "upside_pct": 16.5,
     "breakdown": {
      "strong_buy": 3,
      "buy": 4,
@@ -1792,7 +2884,7 @@
     "pct_of_float": 9.1,
     "days_to_cover": 8.76,
     "level": "보통",
-    "institutions_pct": 108.1,
+    "institutions_pct": 107.8,
     "insiders_pct": 0.9
    },
    "health": {
@@ -1878,10 +2970,10 @@
      }
     },
     "altman": {
-     "z": 0.93,
+     "z": 0.94,
      "zone": "위험"
     },
-    "summary": "재무건전성 종합 B (좋음) · 부채가 현금보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 3/9 (취약) · 알트만 Z 0.93 (위험)",
+    "summary": "재무건전성 종합 B (좋음) · 부채가 현금보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 3/9 (취약) · 알트만 Z 0.94 (위험)",
     "cash": 3796400128,
     "debt": 11361000448,
     "years": [
@@ -1936,57 +3028,57 @@
     ]
    },
    "valuation": {
-    "trailing_pe": 89.959595,
-    "forward_pe": 8.130475,
-    "price_to_book": 2.442007,
+    "trailing_pe": 88.63366,
+    "forward_pe": 8.172469,
+    "price_to_book": 2.4546201,
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-23T01:27:31.265200+00:00"
+   "updated": "2026-12-24T01:31:20.083650+00:00"
   },
-  "PCTY": {
-   "ticker": "PCTY",
-   "name": "Paylocity Holding Corporation",
+  "QLYS": {
+   "ticker": "QLYS",
+   "name": "Qualys, Inc.",
    "sector": "Technology",
-   "industry": "Software - Application",
-   "market_cap": 9214135296,
-   "description": "Paylocity Holding Corporation provides cloud-based human capital management, finance, and IT software solutions in the United States. The company offers payroll solutions comprising payroll and tax services, global payroll, on-demand payment, garnishments, and elevate payroll; human resources (HR) solutions consisting of human resources, employee self-service, workflows and documents, HR compliance dashboard, and elevate HR and HR edge; time and labor solutions, including time and attendance, scheduling, and time collection; and talent solutions, such as recruiting, onboarding, learning, perfo",
-   "price": 177.32,
+   "industry": "Software - Infrastructure",
+   "market_cap": 8233385984,
+   "description": "Qualys, Inc. provides cloud-based platform delivering information technology (IT), security, and compliance solutions in the United States and internationally. The company provides Qualys Cloud Apps, which include cybersecurity asset management; enterprise TruRisk management; vulnerability management, detection, and response; total application security; patch management; custom assessment and remediation; multi-vector endpoint detection and response; policy audit; and file integrity monitoring. It offers TotalCloud, a cloud-native application protection platform, which include cloud workload p",
+   "price": 235.85,
    "analyst": {
-    "recommendation": "적극 매수",
-    "count": 20,
-    "target_mean": 198.45,
-    "target_low": 128.0,
-    "target_high": 250.0,
-    "upside_pct": 11.9,
+    "recommendation": "중립",
+    "count": 18,
+    "target_mean": 204.86278,
+    "target_low": 140.0,
+    "target_high": 265.0,
+    "upside_pct": -13.1,
     "breakdown": {
-     "strong_buy": 3,
-     "buy": 15,
-     "hold": 3,
-     "sell": 0,
-     "strong_sell": 0
+     "strong_buy": 1,
+     "buy": 3,
+     "hold": 16,
+     "sell": 1,
+     "strong_sell": 1
     }
    },
-   "next_earnings": "2027-02-04",
+   "next_earnings": "2027-02-02",
    "earnings_est": {
-    "eps_avg": 1.98027,
-    "revenue_avg": 455507190
+    "eps_avg": 2.08113,
+    "revenue_avg": 192143230
    },
    "short": {
-    "pct_of_float": 4.9,
-    "days_to_cover": 2.75,
-    "level": "낮음",
-    "institutions_pct": 90.7,
-    "insiders_pct": 19.8
+    "pct_of_float": 12.7,
+    "days_to_cover": 3.55,
+    "level": "보통",
+    "institutions_pct": 107.4,
+    "insiders_pct": 0.6
    },
    "health": {
-    "overall": "B",
-    "overall_word": "좋음",
+    "overall": "A",
+    "overall_word": "매우 좋음",
     "items": [
      {
       "key": "debt",
       "name": "부채비율",
-      "value": 16.231,
+      "value": 7.922,
       "unit": "%",
       "grade": "A",
       "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
@@ -1995,16 +3087,16 @@
      {
       "key": "liquidity",
       "name": "유동비율",
-      "value": 1.038,
+      "value": 1.526,
       "unit": "x",
-      "grade": "C",
+      "grade": "B",
       "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
-      "word": "보통"
+      "word": "좋음"
      },
      {
       "key": "fcf",
       "name": "잉여현금흐름/매출",
-      "value": 28.7,
+      "value": 35.4,
       "unit": "%",
       "grade": "A",
       "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
@@ -2013,7 +3105,7 @@
      {
       "key": "op_margin",
       "name": "영업이익률",
-      "value": 21.7,
+      "value": 34.5,
       "unit": "%",
       "grade": "A",
       "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
@@ -2031,7 +3123,7 @@
      {
       "key": "roe",
       "name": "ROE",
-      "value": 24.8,
+      "value": 36.3,
       "unit": "%",
       "grade": "A",
       "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
@@ -2040,7 +3132,7 @@
      {
       "key": "net_margin",
       "name": "순이익률",
-      "value": 15.4,
+      "value": 29.6,
       "unit": "%",
       "grade": "A",
       "note": "매출에서 최종적으로 남는 비율",
@@ -2054,279 +3146,95 @@
       "영업현금흐름 흑자": true,
       "ROA 개선": true,
       "현금흐름 > 순이익": true,
-      "장기부채 감소": true,
-      "유동비율 개선": false,
+      "장기부채 감소": false,
+      "유동비율 개선": true,
       "신주 발행 없음": true,
       "매출총이익률 개선": true,
       "자산회전율 개선": false
      }
     },
     "altman": {
-     "z": 2.54,
-     "zone": "회색지대"
-    },
-    "summary": "재무건전성 종합 B (좋음) · 현금이 부채보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 7/9 (우량) · 알트만 Z 2.54 (회색지대)",
-    "cash": 194523008,
-    "debt": 186592000,
-    "years": [
-     {
-      "year": "2026",
-      "revenue": 1771326000.0,
-      "operating_income": 385993000.0,
-      "net_income": 269741000.0,
-      "eps": 4.92,
-      "operating_cash_flow": 533252000.0,
-      "free_cash_flow": 427798000.0,
-      "total_debt": 132972000.0,
-      "cash": 271917000.0,
-      "equity": 1221417000.0
-     },
-     {
-      "year": "2025",
-      "revenue": 1595221000.0,
-      "operating_income": 304024000.0,
-      "net_income": 227127000.0,
-      "eps": 4.02,
-      "operating_cash_flow": 418226000.0,
-      "free_cash_flow": 342751000.0,
-      "total_debt": 217893000.0,
-      "cash": 398070000.0,
-      "equity": 1233747000.0
-     },
-     {
-      "year": "2024",
-      "revenue": 1402515000.0,
-      "operating_income": 260093000.0,
-      "net_income": 206766000.0,
-      "eps": 3.63,
-      "operating_cash_flow": 384670000.0,
-      "free_cash_flow": 305916000.0,
-      "total_debt": 54448000.0,
-      "cash": 401811000.0,
-      "equity": 1033064000.0
-     },
-     {
-      "year": "2023",
-      "revenue": 1174598000.0,
-      "operating_income": 155026000.0,
-      "net_income": 140822000.0,
-      "eps": 2.49,
-      "operating_cash_flow": 282723000.0,
-      "free_cash_flow": 215809000.0,
-      "total_debt": 70271000.0,
-      "cash": 288767000.0,
-      "equity": 842863000.0
-     }
-    ]
-   },
-   "valuation": {
-    "trailing_pe": 34.43107,
-    "forward_pe": 17.547592,
-    "price_to_book": 8.0680685,
-    "peg": null
-   },
-   "news": [],
-   "updated": "2026-12-23T01:27:31.265200+00:00"
-  },
-  "PRCT": {
-   "ticker": "PRCT",
-   "name": "PROCEPT BioRobotics Corporation",
-   "sector": "Healthcare",
-   "industry": "Medical Devices",
-   "market_cap": 1722631424,
-   "description": "PROCEPT BioRobotics Corporation, a surgical robotics company, develops transformative solutions in urology in the United States and internationally. It develops, manufactures, and sells AquaBeam Robotic System, an image-guided, surgical robotic system for use in minimally invasive urologic surgery focusing on treating benign prostatic hyperplasia. The company also provides HYDROS Robotic System, which provides Aquablation therapy image-guided robotic therapy to treat males suffering from lower urinary tract symptoms due to benign prostatic hyperplasia. PROCEPT BioRobotics Corporation was incor",
-   "price": 29.94,
-   "analyst": {
-    "recommendation": "중립",
-    "count": 12,
-    "target_mean": 25.41667,
-    "target_low": 16.0,
-    "target_high": 36.0,
-    "upside_pct": -15.1,
-    "breakdown": {
-     "strong_buy": 2,
-     "buy": 3,
-     "hold": 9,
-     "sell": 0,
-     "strong_sell": 1
-    }
-   },
-   "next_earnings": "2027-02-25",
-   "earnings_est": {
-    "eps_avg": -0.22641,
-    "revenue_avg": 119344800
-   },
-   "short": {
-    "pct_of_float": 15.0,
-    "days_to_cover": 5.77,
-    "level": "보통",
-    "institutions_pct": 99.9,
-    "insiders_pct": 3.5
-   },
-   "health": {
-    "overall": "C",
-    "overall_word": "보통",
-    "items": [
-     {
-      "key": "debt",
-      "name": "부채비율",
-      "value": 23.408,
-      "unit": "%",
-      "grade": "A",
-      "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
-      "word": "매우 좋음"
-     },
-     {
-      "key": "liquidity",
-      "name": "유동비율",
-      "value": 5.887,
-      "unit": "x",
-      "grade": "A",
-      "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
-      "word": "매우 좋음"
-     },
-     {
-      "key": "fcf",
-      "name": "잉여현금흐름/매출",
-      "value": -12.6,
-      "unit": "%",
-      "grade": "D",
-      "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
-      "word": "주의"
-     },
-     {
-      "key": "op_margin",
-      "name": "영업이익률",
-      "value": -34.5,
-      "unit": "%",
-      "grade": "F",
-      "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
-      "word": "위험"
-     },
-     {
-      "key": "growth",
-      "name": "매출 성장(yoy)",
-      "value": 18.0,
-      "unit": "%",
-      "grade": "B",
-      "note": "최근 분기 매출의 전년 대비 성장",
-      "word": "좋음"
-     },
-     {
-      "key": "roe",
-      "name": "ROE",
-      "value": -32.4,
-      "unit": "%",
-      "grade": "F",
-      "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
-      "word": "위험"
-     },
-     {
-      "key": "net_margin",
-      "name": "순이익률",
-      "value": -32.6,
-      "unit": "%",
-      "grade": "F",
-      "note": "매출에서 최종적으로 남는 비율",
-      "word": "위험"
-     }
-    ],
-    "piotroski": {
-     "score": 3,
-     "points": {
-      "순이익 흑자": false,
-      "영업현금흐름 흑자": false,
-      "ROA 개선": false,
-      "현금흐름 > 순이익": true,
-      "장기부채 감소": false,
-      "유동비율 개선": false,
-      "신주 발행 없음": false,
-      "매출총이익률 개선": true,
-      "자산회전율 개선": true
-     }
-    },
-    "altman": {
-     "z": 6.42,
+     "z": 10.53,
      "zone": "안전"
     },
-    "summary": "재무건전성 종합 C (보통) · 현금이 부채보다 많음 · 현금을 태우는 중(적자 현금흐름) · 피오트로스키 F점수 3/9 (취약) · 알트만 Z 6.42 (안전)",
-    "cash": 218368992,
-    "debt": 76992000,
+    "summary": "재무건전성 종합 A (매우 좋음) · 현금이 부채보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 7/9 (우량) · 알트만 Z 10.53 (안전)",
+    "cash": 520743008,
+    "debt": 51241000,
     "years": [
      {
       "year": "2025",
-      "revenue": 308054000.0,
-      "operating_income": -103859000.0,
-      "net_income": -95572000.0,
-      "eps": -1.72,
-      "operating_cash_flow": -48985000.0,
-      "free_cash_flow": -58341000.0,
-      "total_debt": 78483000.0,
-      "cash": 286503000.0,
-      "equity": 365870000.0
+      "revenue": 669125000.0,
+      "operating_income": 221952000.0,
+      "net_income": 198320000.0,
+      "eps": 5.44,
+      "operating_cash_flow": 309400000.0,
+      "free_cash_flow": 304410000.0,
+      "total_debt": 52274000.0,
+      "cash": 250258000.0,
+      "equity": 561153000.0
      },
      {
       "year": "2024",
-      "revenue": 224498000.0,
-      "operating_income": -96614000.0,
-      "net_income": -91413000.0,
-      "eps": -1.75,
-      "operating_cash_flow": -99213000.0,
-      "free_cash_flow": -103622000.0,
-      "total_debt": 80250000.0,
-      "cash": 333725000.0,
-      "equity": 402220000.0
+      "revenue": 607571000.0,
+      "operating_income": 187196000.0,
+      "net_income": 173680000.0,
+      "eps": 4.65,
+      "operating_cash_flow": 244094000.0,
+      "free_cash_flow": 231760000.0,
+      "total_debt": 47221000.0,
+      "cash": 232182000.0,
+      "equity": 477116000.0
      },
      {
       "year": "2023",
-      "revenue": 136191000.0,
-      "operating_income": -109170000.0,
-      "net_income": -105897000.0,
-      "eps": -2.24,
-      "operating_cash_flow": -108003000.0,
-      "free_cash_flow": -133209000.0,
-      "total_debt": 79204000.0,
-      "cash": 257222000.0,
-      "equity": 280752000.0
+      "revenue": 554458000.0,
+      "operating_income": 163069000.0,
+      "net_income": 151595000.0,
+      "eps": 4.03,
+      "operating_cash_flow": 244605000.0,
+      "free_cash_flow": 235819000.0,
+      "total_debt": 28742000.0,
+      "cash": 203665000.0,
+      "equity": 368174000.0
      },
      {
       "year": "2022",
-      "revenue": 75014000.0,
-      "operating_income": -80724000.0,
-      "net_income": -87154000.0,
-      "eps": -1.96,
-      "operating_cash_flow": -80382000.0,
-      "free_cash_flow": -83035000.0,
-      "total_debt": 77317000.0,
-      "cash": 221859000.0,
-      "equity": 197072000.0
+      "revenue": 489723000.0,
+      "operating_income": 130547000.0,
+      "net_income": 107992000.0,
+      "eps": 2.74,
+      "operating_cash_flow": 198854000.0,
+      "free_cash_flow": 174873000.0,
+      "total_debt": 42181000.0,
+      "cash": 173719000.0,
+      "equity": 289129000.0
      }
     ]
    },
    "valuation": {
-    "trailing_pe": null,
-    "forward_pe": -24.077396,
-    "price_to_book": 5.228781,
+    "trailing_pe": 39.572147,
+    "forward_pe": 27.019968,
+    "price_to_book": 12.734881,
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-23T01:27:31.265200+00:00"
+   "updated": "2026-12-24T01:31:20.083650+00:00"
   },
   "QNT": {
    "ticker": "QNT",
    "name": "Quantinuum Inc.",
    "sector": "Technology",
    "industry": "Software - Application",
-   "market_cap": 16866620416,
+   "market_cap": 16767499264,
    "description": "Quantinuum Inc. manufactures and develops quantum computing hardware and software in United States and Internationally. The company develops a quantum computing platform that offers solutions, such as hardware platforms, developer tools, application libraries, and solution-targeted intellectual property. Its integrated quantum computing platform combines quantum hardware systems and middleware with application software designed to make quantum computing deployable in real-world environments. The company was founded in 2021 and is based in Broomfield, Colorado.",
-   "price": 62.96,
+   "price": 62.59,
    "analyst": {
     "recommendation": "적극 매수",
     "count": 13,
     "target_mean": 73.07692,
     "target_low": 50.0,
     "target_high": 155.0,
-    "upside_pct": 16.1,
+    "upside_pct": 16.8,
     "breakdown": {
      "strong_buy": 3,
      "buy": 11,
@@ -2430,10 +3338,10 @@
      }
     },
     "altman": {
-     "z": 63.03,
+     "z": 62.65,
      "zone": "안전"
     },
-    "summary": "재무건전성 종합 B (좋음) · 현금이 부채보다 많음 · 피오트로스키 F점수 4/9 (보통) · 알트만 Z 63.03 (안전)",
+    "summary": "재무건전성 종합 B (좋음) · 현금이 부채보다 많음 · 피오트로스키 F점수 4/9 (보통) · 알트만 Z 62.65 (안전)",
     "cash": 1936114048,
     "debt": 31995000,
     "years": [
@@ -2465,28 +3373,212 @@
    },
    "valuation": {
     "trailing_pe": null,
-    "forward_pe": -36.351875,
-    "price_to_book": 6.005341,
+    "forward_pe": -36.13825,
+    "price_to_book": 5.9700494,
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-23T01:27:31.265200+00:00"
+   "updated": "2026-12-24T01:31:20.083650+00:00"
+  },
+  "ROIV": {
+   "ticker": "ROIV",
+   "name": "Roivant Sciences Ltd.",
+   "sector": "Healthcare",
+   "industry": "Biotechnology",
+   "market_cap": 31330039808,
+   "description": "Roivant Sciences Ltd., a clinical-stage biopharmaceutical company, focuses on the discovery, development, and commercialization of medicines and technologies. Its clinical product candidates include IMVT-1402, a fully human monoclonal antibody targeting FcRn in development across several IgG-mediated autoimmune indications; mosliciguat, an inhaled sGC activator in development for pulmonary hypertension associated with interstitial lung disease; neonatal fragment crystallizable receptor for the treatment of graves' disease, difficult-to-treat rheumatoid arthritis, sjögren's disease, myasthenia ",
+   "price": 43.24,
+   "analyst": {
+    "recommendation": "적극 매수",
+    "count": 11,
+    "target_mean": 52.54545,
+    "target_low": 44.0,
+    "target_high": 62.0,
+    "upside_pct": 21.5,
+    "breakdown": {
+     "strong_buy": 2,
+     "buy": 9,
+     "hold": 2,
+     "sell": 0,
+     "strong_sell": 0
+    }
+   },
+   "next_earnings": "2027-02-04",
+   "earnings_est": {
+    "eps_avg": -0.29333,
+    "revenue_avg": 62144000
+   },
+   "short": {
+    "pct_of_float": 8.7,
+    "days_to_cover": 5.91,
+    "level": "보통",
+    "institutions_pct": 81.9,
+    "insiders_pct": 21.3
+   },
+   "health": {
+    "overall": "C",
+    "overall_word": "보통",
+    "items": [
+     {
+      "key": "debt",
+      "name": "부채비율",
+      "value": 2.319,
+      "unit": "%",
+      "grade": "A",
+      "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
+      "word": "매우 좋음"
+     },
+     {
+      "key": "liquidity",
+      "name": "유동비율",
+      "value": 15.56,
+      "unit": "x",
+      "grade": "A",
+      "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
+      "word": "매우 좋음"
+     },
+     {
+      "key": "fcf",
+      "name": "잉여현금흐름/매출",
+      "value": -873.5,
+      "unit": "%",
+      "grade": "F",
+      "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
+      "word": "위험"
+     },
+     {
+      "key": "op_margin",
+      "name": "영업이익률",
+      "value": -3226.3,
+      "unit": "%",
+      "grade": "F",
+      "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
+      "word": "위험"
+     },
+     {
+      "key": "growth",
+      "name": "매출 성장(yoy)",
+      "value": 2135.6,
+      "unit": "%",
+      "grade": "A",
+      "note": "최근 분기 매출의 전년 대비 성장",
+      "word": "매우 좋음"
+     },
+     {
+      "key": "roe",
+      "name": "ROE",
+      "value": -8.5,
+      "unit": "%",
+      "grade": "F",
+      "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
+      "word": "위험"
+     },
+     {
+      "key": "net_margin",
+      "name": "순이익률",
+      "value": 0.0,
+      "unit": "%",
+      "grade": "C",
+      "note": "매출에서 최종적으로 남는 비율",
+      "word": "보통"
+     }
+    ],
+    "piotroski": {
+     "score": 1,
+     "points": {
+      "순이익 흑자": false,
+      "영업현금흐름 흑자": false,
+      "ROA 개선": false,
+      "현금흐름 > 순이익": false,
+      "장기부채 감소": false,
+      "유동비율 개선": false,
+      "신주 발행 없음": true,
+      "매출총이익률 개선": false,
+      "자산회전율 개선": false
+     }
+    },
+    "altman": {
+     "z": 45.32,
+     "zone": "안전"
+    },
+    "summary": "재무건전성 종합 C (보통) · 현금이 부채보다 많음 · 현금을 태우는 중(적자 현금흐름) · 피오트로스키 F점수 1/9 (취약) · 알트만 Z 45.32 (안전)",
+    "cash": 4207586048,
+    "debt": 106570000,
+    "years": [
+     {
+      "year": "2026",
+      "revenue": 8260000.0,
+      "operating_income": -1285303000.0,
+      "net_income": -299771000.0,
+      "eps": -0.54,
+      "operating_cash_flow": -750349000.0,
+      "free_cash_flow": -758558000.0,
+      "total_debt": 107438000.0,
+      "cash": 1419232000.0,
+      "equity": 4527370000.0
+     },
+     {
+      "year": "2025",
+      "revenue": 29053000.0,
+      "operating_income": -1113681000.0,
+      "net_income": -171981000.0,
+      "eps": -0.24,
+      "operating_cash_flow": -839451000.0,
+      "free_cash_flow": -844050000.0,
+      "total_debt": 100170000.0,
+      "cash": 2715411000.0,
+      "equity": 4687605000.0
+     },
+     {
+      "year": "2024",
+      "revenue": 32713000.0,
+      "operating_income": -824928000.0,
+      "net_income": 4348926000.0,
+      "eps": 5.23,
+      "operating_cash_flow": -765268000.0,
+      "free_cash_flow": -766650000.0,
+      "total_debt": 53986000.0,
+      "cash": 6494953000.0,
+      "equity": 5968581000.0
+     },
+     {
+      "year": "2023",
+      "revenue": 31530000.0,
+      "operating_income": -809014000.0,
+      "net_income": -1009030000.0,
+      "eps": -1.42,
+      "operating_cash_flow": -843393000.0,
+      "free_cash_flow": -856083000.0,
+      "total_debt": 481404000.0,
+      "cash": 1676813000.0,
+      "equity": 1157766000.0
+     }
+    ]
+   },
+   "valuation": {
+    "trailing_pe": null,
+    "forward_pe": -30.184359,
+    "price_to_book": 7.783979,
+    "peg": null
+   },
+   "news": [],
+   "updated": "2026-12-24T01:31:20.083650+00:00"
   },
   "S": {
    "ticker": "S",
    "name": "SentinelOne, Inc.",
    "sector": "Technology",
    "industry": "Software - Infrastructure",
-   "market_cap": 11802102784,
+   "market_cap": 11906178048,
    "description": "SentinelOne, Inc. operates as a cybersecurity provider in the United States and internationally. The company's Singularity Platform delivers an artificial intelligence-powered autonomous threat prevention, detection, and response capabilities across an organization's endpoints, cloud workloads, and identify credentials, which enables seamless and autonomous protection against a spectrum of cyber threats. It also offers generative AI-security agent (Purple AI), security information and event management, endpoint security, cloud security, identity security, exposure and vulnerability management,",
-   "price": 34.02,
+   "price": 34.32,
    "analyst": {
     "recommendation": "매수",
     "count": 30,
     "target_mean": 32.8,
     "target_low": 20.0,
     "target_high": 40.0,
-    "upside_pct": -3.6,
+    "upside_pct": -4.4,
     "breakdown": {
      "strong_buy": 3,
      "buy": 15,
@@ -2590,10 +3682,10 @@
      }
     },
     "altman": {
-     "z": 6.02,
+     "z": 6.08,
      "zone": "안전"
     },
-    "summary": "재무건전성 종합 C (보통) · 현금이 부채보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 3/9 (취약) · 알트만 Z 6.02 (안전)",
+    "summary": "재무건전성 종합 C (보통) · 현금이 부채보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 3/9 (취약) · 알트만 Z 6.08 (안전)",
     "cash": 1637233024,
     "debt": 1408230016,
     "years": [
@@ -2649,231 +3741,35 @@
    },
    "valuation": {
     "trailing_pe": null,
-    "forward_pe": 73.81051,
-    "price_to_book": 8.12709,
+    "forward_pe": 74.461395,
+    "price_to_book": 8.198758,
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-23T01:27:31.265200+00:00"
+   "updated": "2026-12-24T01:31:20.083650+00:00"
   },
-  "SPOT": {
-   "ticker": "SPOT",
-   "name": "Spotify Technology S.A.",
+  "STFS": {
+   "ticker": "STFS",
+   "name": "Star Fashion Culture Holdings L",
    "sector": "Communication Services",
-   "industry": "Internet Content & Information",
-   "market_cap": 127162703872,
-   "description": "Spotify Technology S.A., together with its subsidiaries, provides audio streaming subscription services worldwide. It operates in two segments, Premium and Ad-Supported. The Premium segment offers online and offline streaming access to its catalog of music and podcasts, including video, lossless music, and audiobooks in select markets through subscription offerings primarily sold directly to end users and partners. The Ad-Supported segment provides limited on-demand online access to its catalog of music and online and offline access to its catalog of podcasts on computers, tablets, mobile devi",
-   "price": 618.72,
+   "industry": "Advertising Agencies",
+   "market_cap": 94201408,
+   "description": "Star Fashion Culture Holdings Limited, together with its subsidiaries, provides content marketing solutions services in the People's Republic of China. The company offers marketing campaign planning and execution, including event design, logistics, layout of events, materials preparation, actual event set-up, and implementation; offline advertising services, which include the designing and arranging for display of offline marketing materials on bus lines; online precision marketing services, such as the designing and integrating of advertisements, marketing of materials, and promotion of video",
+   "price": 6.2,
    "analyst": {
-    "recommendation": "매수",
-    "count": 39,
-    "target_mean": 641.9092,
-    "target_low": 438.58978,
-    "target_high": 751.76544,
-    "upside_pct": 3.7,
-    "breakdown": {
-     "strong_buy": 11,
-     "buy": 22,
-     "hold": 10,
-     "sell": 0,
-     "strong_sell": 0
-    }
-   },
-   "next_earnings": "2027-02-09",
-   "earnings_est": {
-    "eps_avg": 3.20441,
-    "revenue_avg": 5233000740
+    "recommendation": "의견 없음",
+    "count": null,
+    "target_mean": null,
+    "target_low": null,
+    "target_high": null,
+    "upside_pct": null
    },
    "short": {
-    "pct_of_float": 2.2,
-    "days_to_cover": 2.27,
+    "pct_of_float": 0.3,
+    "days_to_cover": 0.07,
     "level": "낮음",
-    "institutions_pct": 70.5,
-    "insiders_pct": 23.5
-   },
-   "health": {
-    "overall": "A",
-    "overall_word": "매우 좋음",
-    "items": [
-     {
-      "key": "debt",
-      "name": "부채비율",
-      "value": 5.171,
-      "unit": "%",
-      "grade": "A",
-      "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
-      "word": "매우 좋음"
-     },
-     {
-      "key": "liquidity",
-      "name": "유동비율",
-      "value": 2.129,
-      "unit": "x",
-      "grade": "A",
-      "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
-      "word": "매우 좋음"
-     },
-     {
-      "key": "fcf",
-      "name": "잉여현금흐름/매출",
-      "value": 7.6,
-      "unit": "%",
-      "grade": "B",
-      "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
-      "word": "좋음"
-     },
-     {
-      "key": "op_margin",
-      "name": "영업이익률",
-      "value": 14.6,
-      "unit": "%",
-      "grade": "B",
-      "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
-      "word": "좋음"
-     },
-     {
-      "key": "growth",
-      "name": "매출 성장(yoy)",
-      "value": 16.3,
-      "unit": "%",
-      "grade": "B",
-      "note": "최근 분기 매출의 전년 대비 성장",
-      "word": "좋음"
-     },
-     {
-      "key": "roe",
-      "name": "ROE",
-      "value": 35.8,
-      "unit": "%",
-      "grade": "A",
-      "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
-      "word": "매우 좋음"
-     },
-     {
-      "key": "net_margin",
-      "name": "순이익률",
-      "value": 15.7,
-      "unit": "%",
-      "grade": "A",
-      "note": "매출에서 최종적으로 남는 비율",
-      "word": "매우 좋음"
-     }
-    ],
-    "piotroski": {
-     "score": 7,
-     "points": {
-      "순이익 흑자": true,
-      "영업현금흐름 흑자": true,
-      "ROA 개선": true,
-      "현금흐름 > 순이익": true,
-      "장기부채 감소": true,
-      "유동비율 개선": false,
-      "신주 발행 없음": true,
-      "매출총이익률 개선": true,
-      "자산회전율 개선": false
-     }
-    },
-    "altman": {
-     "z": 13.33,
-     "zone": "안전"
-    },
-    "summary": "재무건전성 종합 A (매우 좋음) · 현금이 부채보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 7/9 (우량) · 알트만 Z 13.33 (안전)",
-    "cash": 7082999808,
-    "debt": 452000000,
-    "years": [
-     {
-      "year": "2025",
-      "revenue": 17186000000.0,
-      "operating_income": 2198000000.0,
-      "net_income": 2212000000.0,
-      "eps": 10.51,
-      "operating_cash_flow": 2933000000.0,
-      "free_cash_flow": 2872000000.0,
-      "total_debt": 1956000000.0,
-      "cash": 5258000000.0,
-      "equity": 8329000000.0
-     },
-     {
-      "year": "2024",
-      "revenue": 15673000000.0,
-      "operating_income": 1365000000.0,
-      "net_income": 1138000000.0,
-      "eps": 5.5,
-      "operating_cash_flow": 2301000000.0,
-      "free_cash_flow": 2284000000.0,
-      "total_debt": 2076000000.0,
-      "cash": 4781000000.0,
-      "equity": 5525000000.0
-     },
-     {
-      "year": "2023",
-      "revenue": 13247000000.0,
-      "operating_income": -446000000.0,
-      "net_income": -532000000.0,
-      "eps": -2.73,
-      "operating_cash_flow": 680000000.0,
-      "free_cash_flow": 674000000.0,
-      "total_debt": 1696000000.0,
-      "cash": 3114000000.0,
-      "equity": 2523000000.0
-     },
-     {
-      "year": "2022",
-      "revenue": 11727000000.0,
-      "operating_income": -659000000.0,
-      "net_income": -430000000.0,
-      "eps": -2.93,
-      "operating_cash_flow": 46000000.0,
-      "free_cash_flow": 21000000.0,
-      "total_debt": 1683000000.0,
-      "cash": 2483000000.0,
-      "equity": 2401000000.0
-     }
-    ]
-   },
-   "valuation": {
-    "trailing_pe": 37.72683,
-    "forward_pe": 36.03194,
-    "price_to_book": 12.949607,
-    "peg": null
-   },
-   "news": [],
-   "updated": "2026-12-23T01:27:31.265200+00:00"
-  },
-  "SWIM": {
-   "ticker": "SWIM",
-   "name": "Latham Group, Inc.",
-   "sector": "Industrials",
-   "industry": "Building Products & Equipment",
-   "market_cap": 1036204992,
-   "description": "Latham Group, Inc. designs, manufactures, and markets in-ground residential swimming pools in North America, Australia, and New Zealand. The company offers in-ground swimming pools, including fiberglass and packaged pools; and covers, such as automatic safety and all-season pool covers; and liners. It sells its products directly to dealers and distributors who warehouse the products and sell to dealers under the Latham, The Pool Company brand name, as well as sub-brands comprising Narellan, CoverStar, Radiant, and GLI brands. The company was formerly known as Latham Topco, Inc. and changed its",
-   "price": 8.8,
-   "analyst": {
-    "recommendation": "중립",
-    "count": 6,
-    "target_mean": 9.3,
-    "target_low": 6.0,
-    "target_high": 13.0,
-    "upside_pct": 5.7,
-    "breakdown": {
-     "strong_buy": 0,
-     "buy": 3,
-     "hold": 2,
-     "sell": 1,
-     "strong_sell": 1
-    }
-   },
-   "next_earnings": "2027-03-09",
-   "earnings_est": {
-    "eps_avg": -0.04201,
-    "revenue_avg": 112119950
-   },
-   "short": {
-    "pct_of_float": 4.0,
-    "days_to_cover": 2.33,
-    "level": "낮음",
-    "institutions_pct": 92.9,
-    "insiders_pct": 6.7
+    "institutions_pct": 0.0,
+    "insiders_pct": 0.3
    },
    "health": {
     "overall": "C",
@@ -2882,16 +3778,16 @@
      {
       "key": "debt",
       "name": "부채비율",
-      "value": 77.307,
+      "value": 3.914,
       "unit": "%",
-      "grade": "B",
+      "grade": "A",
       "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
-      "word": "좋음"
+      "word": "매우 좋음"
      },
      {
       "key": "liquidity",
       "name": "유동비율",
-      "value": 2.379,
+      "value": 3.286,
       "unit": "x",
       "grade": "A",
       "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
@@ -2900,7 +3796,375 @@
      {
       "key": "fcf",
       "name": "잉여현금흐름/매출",
-      "value": 8.2,
+      "value": -25.9,
+      "unit": "%",
+      "grade": "F",
+      "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
+      "word": "위험"
+     },
+     {
+      "key": "op_margin",
+      "name": "영업이익률",
+      "value": -16.2,
+      "unit": "%",
+      "grade": "D",
+      "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
+      "word": "주의"
+     },
+     {
+      "key": "growth",
+      "name": "매출 성장(yoy)",
+      "value": 124.8,
+      "unit": "%",
+      "grade": "A",
+      "note": "최근 분기 매출의 전년 대비 성장",
+      "word": "매우 좋음"
+     },
+     {
+      "key": "roe",
+      "name": "ROE",
+      "value": -39.2,
+      "unit": "%",
+      "grade": "F",
+      "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
+      "word": "위험"
+     },
+     {
+      "key": "net_margin",
+      "name": "순이익률",
+      "value": -13.7,
+      "unit": "%",
+      "grade": "D",
+      "note": "매출에서 최종적으로 남는 비율",
+      "word": "주의"
+     }
+    ],
+    "piotroski": {
+     "score": 5,
+     "points": {
+      "순이익 흑자": false,
+      "영업현금흐름 흑자": false,
+      "ROA 개선": true,
+      "현금흐름 > 순이익": true,
+      "장기부채 감소": false,
+      "유동비율 개선": true,
+      "신주 발행 없음": false,
+      "매출총이익률 개선": true,
+      "자산회전율 개선": true
+     }
+    },
+    "altman": {
+     "z": 1.5,
+     "zone": "위험"
+    },
+    "summary": "재무건전성 종합 C (보통) · 부채가 현금보다 많음 · 현금을 태우는 중(적자 현금흐름) · 피오트로스키 F점수 5/9 (보통) · 알트만 Z 1.5 (위험)",
+    "cash": 471226,
+    "debt": 3941000,
+    "years": [
+     {
+      "year": "2026",
+      "revenue": 210185376.0,
+      "operating_income": -26168195.0,
+      "net_income": -28745427.0,
+      "eps": -28.76,
+      "operating_cash_flow": -26746765.0,
+      "free_cash_flow": -62434330.0,
+      "total_debt": 3941000.0,
+      "cash": 471226.0,
+      "equity": 100702062.0
+     },
+     {
+      "year": "2025",
+      "revenue": 120789049.0,
+      "operating_income": -120594102.0,
+      "net_income": -130831274.0,
+      "eps": -375.14,
+      "operating_cash_flow": -28401519.0,
+      "free_cash_flow": -28401519.0,
+      "total_debt": 5405816.0,
+      "cash": 468731.0,
+      "equity": 45921022.0
+     },
+     {
+      "year": "2024",
+      "revenue": 108805302.0,
+      "operating_income": 14712393.0,
+      "net_income": 11209523.0,
+      "eps": 41.32543,
+      "operating_cash_flow": 7234032.0,
+      "free_cash_flow": 7234032.0,
+      "total_debt": 5347463.0,
+      "cash": 1252793.0,
+      "equity": 22430461.0
+     },
+     {
+      "year": "2023",
+      "revenue": 69039405.0,
+      "operating_income": 10655370.0,
+      "net_income": 7817760.0,
+      "eps": 28.821235,
+      "operating_cash_flow": -29611617.0,
+      "free_cash_flow": -29611617.0,
+      "total_debt": 8582042.0,
+      "cash": 48527.0,
+      "equity": -20279062.0
+     }
+    ]
+   },
+   "valuation": {
+    "trailing_pe": null,
+    "forward_pe": null,
+    "price_to_book": 0.4908344,
+    "peg": null
+   },
+   "news": [],
+   "updated": "2026-12-24T01:31:20.083650+00:00"
+  },
+  "TARS": {
+   "ticker": "TARS",
+   "name": "Tarsus Pharmaceuticals, Inc.",
+   "sector": "Healthcare",
+   "industry": "Biotechnology",
+   "market_cap": 3944197888,
+   "description": "Tarsus Pharmaceuticals, Inc., a commercial stage biopharmaceutical company, focuses on the development and commercialization of therapeutic candidates for eye care in the United States. The company offers XDEMVY, a lotilaner ophthalmic solution for the treatment of demodex blepharitis caused by the infestation of Demodex mites. It sells its products to specialty pharmacies and distributors, as well as clinics, hospitals, pharmacies, and federal healthcare programs. The company also develops TP-04, a sterile aqueous gel formulation of lotilaner in Phase 2 trial for the treatment of ocular rosac",
+   "price": 79.995,
+   "analyst": {
+    "recommendation": "적극 매수",
+    "count": 9,
+    "target_mean": 105.22222,
+    "target_low": 97.0,
+    "target_high": 116.0,
+    "upside_pct": 31.5,
+    "breakdown": {
+     "strong_buy": 1,
+     "buy": 9,
+     "hold": 0,
+     "sell": 0,
+     "strong_sell": 0
+    }
+   },
+   "next_earnings": "2027-02-23",
+   "earnings_est": {
+    "eps_avg": -0.275,
+    "revenue_avg": 210973380
+   },
+   "short": {
+    "pct_of_float": 12.3,
+    "days_to_cover": 7.33,
+    "level": "보통",
+    "institutions_pct": 108.9,
+    "insiders_pct": 2.6
+   },
+   "health": {
+    "overall": "C",
+    "overall_word": "보통",
+    "items": [
+     {
+      "key": "debt",
+      "name": "부채비율",
+      "value": 85.968,
+      "unit": "%",
+      "grade": "B",
+      "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
+      "word": "좋음"
+     },
+     {
+      "key": "liquidity",
+      "name": "유동비율",
+      "value": 1.961,
+      "unit": "x",
+      "grade": "B",
+      "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
+      "word": "좋음"
+     },
+     {
+      "key": "fcf",
+      "name": "잉여현금흐름/매출",
+      "value": 11.7,
+      "unit": "%",
+      "grade": "A",
+      "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
+      "word": "매우 좋음"
+     },
+     {
+      "key": "op_margin",
+      "name": "영업이익률",
+      "value": -9.6,
+      "unit": "%",
+      "grade": "D",
+      "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
+      "word": "주의"
+     },
+     {
+      "key": "growth",
+      "name": "매출 성장(yoy)",
+      "value": 63.9,
+      "unit": "%",
+      "grade": "A",
+      "note": "최근 분기 매출의 전년 대비 성장",
+      "word": "매우 좋음"
+     },
+     {
+      "key": "roe",
+      "name": "ROE",
+      "value": -319.8,
+      "unit": "%",
+      "grade": "F",
+      "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
+      "word": "위험"
+     },
+     {
+      "key": "net_margin",
+      "name": "순이익률",
+      "value": -102.9,
+      "unit": "%",
+      "grade": "F",
+      "note": "매출에서 최종적으로 남는 비율",
+      "word": "위험"
+     }
+    ],
+    "piotroski": {
+     "score": 5,
+     "points": {
+      "순이익 흑자": false,
+      "영업현금흐름 흑자": false,
+      "ROA 개선": true,
+      "현금흐름 > 순이익": true,
+      "장기부채 감소": true,
+      "유동비율 개선": false,
+      "신주 발행 없음": false,
+      "매출총이익률 개선": true,
+      "자산회전율 개선": true
+     }
+    },
+    "altman": {
+     "z": 11.06,
+     "zone": "안전"
+    },
+    "summary": "재무건전성 종합 C (보통) · 현금이 부채보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 5/9 (보통) · 알트만 Z 11.06 (안전)",
+    "cash": 309612000,
+    "debt": 89432000,
+    "years": [
+     {
+      "year": "2025",
+      "revenue": 451360000.0,
+      "operating_income": -70969000.0,
+      "net_income": -66418000.0,
+      "eps": -1.59,
+      "operating_cash_flow": -12451000.0,
+      "free_cash_flow": -22310000.0,
+      "total_debt": 72438000.0,
+      "cash": 183641000.0,
+      "equity": 343426000.0
+     },
+     {
+      "year": "2024",
+      "revenue": 182953000.0,
+      "operating_income": -120569000.0,
+      "net_income": -115554000.0,
+      "eps": -3.07,
+      "operating_cash_flow": -83027000.0,
+      "free_cash_flow": -89594000.0,
+      "total_debt": 72453000.0,
+      "cash": 94819000.0,
+      "equity": 224534000.0
+     },
+     {
+      "year": "2023",
+      "revenue": 17447000.0,
+      "operating_income": -143158000.0,
+      "net_income": -135893000.0,
+      "eps": -4.62,
+      "operating_cash_flow": -117493000.0,
+      "free_cash_flow": -122995000.0,
+      "total_debt": 30217000.0,
+      "cash": 224947000.0,
+      "equity": 196988000.0
+     },
+     {
+      "year": "2022",
+      "revenue": 25816000.0,
+      "operating_income": -62712000.0,
+      "net_income": -62091000.0,
+      "eps": -2.52,
+      "operating_cash_flow": -49030000.0,
+      "free_cash_flow": -49536000.0,
+      "total_debt": 20155000.0,
+      "cash": 71660000.0,
+      "equity": 192900000.0
+     }
+    ]
+   },
+   "valuation": {
+    "trailing_pe": null,
+    "forward_pe": -477.5821,
+    "price_to_book": 37.912327,
+    "peg": null
+   },
+   "news": [],
+   "updated": "2026-12-24T01:31:20.083650+00:00"
+  },
+  "TBBB": {
+   "ticker": "TBBB",
+   "name": "BBB Foods Inc.",
+   "sector": "Consumer Defensive",
+   "industry": "Discount Stores",
+   "market_cap": 7852253184,
+   "description": "BBB Foods Inc., through its subsidiaries, operates a chain of grocery retail stores in Mexico. The company provides spot products comprising food and non-food products, such as clothing, electronics, household goods, and others. It also provides branded and private label products. The company serves low-to-middle income households. BBB Foods Inc. was incorporated in 2004 and is headquartered in Mexico City, Mexico.",
+   "price": 65.13,
+   "analyst": {
+    "recommendation": "매수",
+    "count": 14,
+    "target_mean": 71.50705,
+    "target_low": 47.13661,
+    "target_high": 92.85648,
+    "upside_pct": 9.8,
+    "breakdown": {
+     "strong_buy": 5,
+     "buy": 6,
+     "hold": 3,
+     "sell": 0,
+     "strong_sell": 0
+    }
+   },
+   "next_earnings": "2027-03-10",
+   "earnings_est": {
+    "eps_avg": -0.96733,
+    "revenue_avg": 30140297760
+   },
+   "short": {
+    "pct_of_float": 2.1,
+    "days_to_cover": 1.24,
+    "level": "낮음",
+    "institutions_pct": 72.0,
+    "insiders_pct": 1.5
+   },
+   "health": {
+    "overall": "D",
+    "overall_word": "주의",
+    "items": [
+     {
+      "key": "debt",
+      "name": "부채비율",
+      "value": 259.303,
+      "unit": "%",
+      "grade": "F",
+      "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
+      "word": "위험"
+     },
+     {
+      "key": "liquidity",
+      "name": "유동비율",
+      "value": 0.689,
+      "unit": "x",
+      "grade": "F",
+      "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
+      "word": "위험"
+     },
+     {
+      "key": "fcf",
+      "name": "잉여현금흐름/매출",
+      "value": 4.4,
       "unit": "%",
       "grade": "B",
       "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
@@ -2909,7 +4173,7 @@
      {
       "key": "op_margin",
       "name": "영업이익률",
-      "value": 6.7,
+      "value": 0.5,
       "unit": "%",
       "grade": "C",
       "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
@@ -2918,146 +4182,146 @@
      {
       "key": "growth",
       "name": "매출 성장(yoy)",
-      "value": 12.5,
+      "value": 40.3,
       "unit": "%",
-      "grade": "C",
+      "grade": "A",
       "note": "최근 분기 매출의 전년 대비 성장",
-      "word": "보통"
+      "word": "매우 좋음"
      },
      {
       "key": "roe",
       "name": "ROE",
-      "value": 2.2,
+      "value": -36.2,
       "unit": "%",
-      "grade": "D",
+      "grade": "F",
       "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
-      "word": "주의"
+      "word": "위험"
      },
      {
       "key": "net_margin",
       "name": "순이익률",
-      "value": 1.6,
+      "value": -2.0,
       "unit": "%",
-      "grade": "C",
+      "grade": "D",
       "note": "매출에서 최종적으로 남는 비율",
-      "word": "보통"
+      "word": "주의"
      }
     ],
     "piotroski": {
-     "score": 8,
+     "score": 5,
      "points": {
-      "순이익 흑자": true,
+      "순이익 흑자": false,
       "영업현금흐름 흑자": true,
-      "ROA 개선": true,
+      "ROA 개선": false,
       "현금흐름 > 순이익": true,
       "장기부채 감소": true,
-      "유동비율 개선": true,
-      "신주 발행 없음": false,
-      "매출총이익률 개선": true,
+      "유동비율 개선": false,
+      "신주 발행 없음": true,
+      "매출총이익률 개선": false,
       "자산회전율 개선": true
      }
     },
     "altman": {
-     "z": 2.41,
+     "z": 2.02,
      "zone": "회색지대"
     },
-    "summary": "재무건전성 종합 C (보통) · 부채가 현금보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 8/9 (우량) · 알트만 Z 2.41 (회색지대)",
-    "cash": 94810000,
-    "debt": 327988000,
+    "summary": "재무건전성 종합 D (주의) · 부채가 현금보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 5/9 (보통) · 알트만 Z 2.02 (회색지대)",
+    "cash": 7294539776,
+    "debt": 17057215488,
     "years": [
      {
       "year": "2025",
-      "revenue": 545912000.0,
-      "operating_income": 30579000.0,
-      "net_income": 11124000.0,
-      "eps": 0.09,
-      "operating_cash_flow": 63430000.0,
-      "free_cash_flow": 26045000.0,
-      "total_debt": 311435000.0,
-      "cash": 71043000.0,
-      "equity": 405861000.0
+      "revenue": 78152943000.0,
+      "operating_income": -675230000.0,
+      "net_income": -2839571000.0,
+      "eps": -24.69,
+      "operating_cash_flow": 4681613000.0,
+      "free_cash_flow": 1108297000.0,
+      "total_debt": 13979395000.0,
+      "cash": 1385970000.0,
+      "equity": 4125433000.0
      },
      {
       "year": "2024",
-      "revenue": 508520000.0,
-      "operating_income": 18277000.0,
-      "net_income": -17860000.0,
-      "eps": -0.15,
-      "operating_cash_flow": 61307000.0,
-      "free_cash_flow": 41191000.0,
-      "total_debt": 310835000.0,
-      "cash": 56398000.0,
-      "equity": 387222000.0
+      "revenue": 57439019000.0,
+      "operating_income": 1328509000.0,
+      "net_income": 334422000.0,
+      "eps": 2.4,
+      "operating_cash_flow": 3748537000.0,
+      "free_cash_flow": 1310393000.0,
+      "total_debt": 9198948000.0,
+      "cash": 1410281000.0,
+      "equity": 4034782000.0
      },
      {
       "year": "2023",
-      "revenue": 566492000.0,
-      "operating_income": 16129000.0,
-      "net_income": -2388000.0,
-      "eps": -0.02,
-      "operating_cash_flow": 116369000.0,
-      "free_cash_flow": 83180000.0,
-      "total_debt": 333121000.0,
-      "cash": 102763000.0,
-      "equity": 399200000.0
+      "revenue": 44078459000.0,
+      "operating_income": 793863000.0,
+      "net_income": -306153000.0,
+      "eps": -2.728618,
+      "operating_cash_flow": 3140349000.0,
+      "free_cash_flow": 1341145000.0,
+      "total_debt": 11906129000.0,
+      "cash": 1195137000.0,
+      "equity": -4634848000.0
      },
      {
       "year": "2022",
-      "revenue": 695736000.0,
-      "operating_income": 30010000.0,
-      "net_income": -5694000.0,
-      "eps": -0.05,
-      "operating_cash_flow": 32309000.0,
-      "free_cash_flow": -7375000.0,
-      "total_debt": 352195000.0,
-      "cash": 32626000.0,
-      "equity": 382790000.0
+      "revenue": 32580397000.0,
+      "operating_income": 520269000.0,
+      "net_income": -565110000.0,
+      "eps": -5.036597,
+      "operating_cash_flow": 2116335000.0,
+      "free_cash_flow": 990653000.0,
+      "total_debt": 10553470000.0,
+      "cash": 984632000.0,
+      "equity": -4713261000.0
      }
     ]
    },
    "valuation": {
-    "trailing_pe": 110.00001,
-    "forward_pe": 32.98351,
-    "price_to_book": 2.4424093,
+    "trailing_pe": null,
+    "forward_pe": 521.8658,
+    "price_to_book": 23.429972,
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-23T01:27:31.265200+00:00"
+   "updated": "2026-12-24T01:31:20.083650+00:00"
   },
-  "TGTX": {
-   "ticker": "TGTX",
-   "name": "TG Therapeutics, Inc.",
-   "sector": "Healthcare",
-   "industry": "Biotechnology",
-   "market_cap": 9942503424,
-   "description": "TG Therapeutics, Inc., a commercial stage biopharmaceutical company, focuses on the acquisition, development, and commercialization of novel treatments for B-cell mediated diseases in the United States and internationally. The company provides BRIUMVI, an anti-CD20 monoclonal antibody for the treatment of adult patients with relapsing forms of multiple sclerosis (RMS), including clinically isolated syndrome, relapsing-remitting disease, and active secondary progressive disease in adults. The company's development pipeline comprises Ublituximab IV, glycoengineered anti-CD20 mAb for the treatmen",
-   "price": 65.78,
+  "TOST": {
+   "ticker": "TOST",
+   "name": "Toast, Inc.",
+   "sector": "Technology",
+   "industry": "Software - Infrastructure",
+   "market_cap": 19783049216,
+   "description": "Toast, Inc. operates a cloud-based digital technology platform for the restaurant industry in the United States, Ireland, India, and internationally. It offers a platform of software-as-a-service for restaurant operations and point of sale, such as Toast POS; Toast IQ, a conversational artificial intelligence; vendor management; multi-location management; kitchen display system; online ordering and delivery. It offers payroll and team management; inventory and supply chain tools; xtraCHEF by toast, a set of back-office tools for restaurants, including accounts payable automation, inventory man",
+   "price": 34.05,
    "analyst": {
     "recommendation": "매수",
-    "count": 6,
-    "target_mean": 67.33333,
-    "target_low": 25.0,
-    "target_high": 83.0,
-    "upside_pct": 2.4,
+    "count": 29,
+    "target_mean": 38.75862,
+    "target_low": 27.0,
+    "target_high": 45.0,
+    "upside_pct": 13.8,
     "breakdown": {
-     "strong_buy": 1,
-     "buy": 5,
-     "hold": 0,
+     "strong_buy": 6,
+     "buy": 15,
+     "hold": 13,
      "sell": 0,
-     "strong_sell": 1
+     "strong_sell": 0
     }
    },
-   "next_earnings": "2027-03-01",
+   "next_earnings": "2027-02-11",
    "earnings_est": {
-    "eps_avg": 0.3,
-    "revenue_avg": 293205060
+    "eps_avg": 0.34968,
+    "revenue_avg": 1961731270
    },
    "short": {
-    "pct_of_float": 27.2,
-    "days_to_cover": 11.88,
-    "level": "매우 높음",
-    "institutions_pct": 78.7,
-    "insiders_pct": 7.5
+    "pct_of_float": 5.5,
+    "days_to_cover": 3.09,
+    "level": "보통",
+    "institutions_pct": 94.6,
+    "insiders_pct": 5.8
    },
    "health": {
     "overall": "B",
@@ -3066,16 +4330,16 @@
      {
       "key": "debt",
       "name": "부채비율",
-      "value": 131.854,
+      "value": null,
       "unit": "%",
-      "grade": "C",
+      "grade": null,
       "note": "자본 대비 부채. 150% 이하면 스크리너 장기 기준 통과",
-      "word": "보통"
+      "word": "정보 없음"
      },
      {
       "key": "liquidity",
       "name": "유동비율",
-      "value": 4.496,
+      "value": 2.658,
       "unit": "x",
       "grade": "A",
       "note": "1년 안에 갚을 돈 대비 현금화 가능 자산. 1 미만이면 단기 자금 압박",
@@ -3084,7 +4348,7 @@
      {
       "key": "fcf",
       "name": "잉여현금흐름/매출",
-      "value": 9.5,
+      "value": 6.7,
       "unit": "%",
       "grade": "B",
       "note": "영업으로 실제 남는 현금. 마이너스면 외부 자금(증자·차입)에 의존",
@@ -3093,34 +4357,34 @@
      {
       "key": "op_margin",
       "name": "영업이익률",
-      "value": 21.5,
+      "value": 7.3,
       "unit": "%",
-      "grade": "A",
+      "grade": "C",
       "note": "본업 수익성. 10% 이상이면 스크리너 장기 기준 통과",
-      "word": "매우 좋음"
+      "word": "보통"
      },
      {
       "key": "growth",
       "name": "매출 성장(yoy)",
-      "value": 60.7,
+      "value": 21.3,
       "unit": "%",
-      "grade": "A",
+      "grade": "B",
       "note": "최근 분기 매출의 전년 대비 성장",
-      "word": "매우 좋음"
+      "word": "좋음"
      },
      {
       "key": "roe",
       "name": "ROE",
-      "value": 18.0,
+      "value": 25.6,
       "unit": "%",
-      "grade": "B",
+      "grade": "A",
       "note": "자본 대비 이익. 15% 이상이면 스크리너 장기 기준 통과",
-      "word": "좋음"
+      "word": "매우 좋음"
      },
      {
       "key": "net_margin",
       "name": "순이익률",
-      "value": 11.8,
+      "value": 7.7,
       "unit": "%",
       "grade": "B",
       "note": "매출에서 최종적으로 남는 비율",
@@ -3128,98 +4392,101 @@
      }
     ],
     "piotroski": {
-     "score": 5,
+     "score": 6,
      "points": {
       "순이익 흑자": true,
-      "영업현금흐름 흑자": false,
+      "영업현금흐름 흑자": true,
       "ROA 개선": true,
-      "현금흐름 > 순이익": false,
-      "장기부채 감소": true,
-      "유동비율 개선": false,
-      "신주 발행 없음": true,
-      "매출총이익률 개선": false,
-      "자산회전율 개선": true
+      "현금흐름 > 순이익": true,
+      "장기부채 감소": false,
+      "유동비율 개선": true,
+      "신주 발행 없음": false,
+      "매출총이익률 개선": true,
+      "자산회전율 개선": false
      }
     },
-    "altman": null,
-    "summary": "재무건전성 종합 B (좋음) · 부채가 현금보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 5/9 (보통)",
-    "cash": 504671008,
-    "debt": 754372992,
+    "altman": {
+     "z": 13.99,
+     "zone": "안전"
+    },
+    "summary": "재무건전성 종합 B (좋음) · 현금이 부채보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 6/9 (보통) · 알트만 Z 13.99 (안전)",
+    "cash": 1884999936,
+    "debt": 0,
     "years": [
      {
       "year": "2025",
-      "revenue": 616287000.0,
-      "operating_income": 123324000.0,
-      "net_income": 447179000.0,
-      "eps": 2.77,
-      "operating_cash_flow": -24772000.0,
-      "free_cash_flow": -24986000.0,
-      "total_debt": 253710000.0,
-      "cash": 79148000.0,
-      "equity": 648020000.0
+      "revenue": 6153000000.0,
+      "operating_income": 304000000.0,
+      "net_income": 342000000.0,
+      "eps": 0.56,
+      "operating_cash_flow": 661000000.0,
+      "free_cash_flow": 608000000.0,
+      "total_debt": 20000000.0,
+      "cash": 1353000000.0,
+      "equity": 2124000000.0
      },
      {
       "year": "2024",
-      "revenue": 329004000.0,
-      "operating_income": 41929000.0,
-      "net_income": 23383000.0,
-      "eps": 0.15,
-      "operating_cash_flow": -40517000.0,
-      "free_cash_flow": -40562000.0,
-      "total_debt": 253719000.0,
-      "cash": 179894000.0,
-      "equity": 222364000.0
+      "revenue": 4960000000.0,
+      "operating_income": 62000000.0,
+      "net_income": 19000000.0,
+      "eps": 0.03,
+      "operating_cash_flow": 360000000.0,
+      "free_cash_flow": 306000000.0,
+      "total_debt": 24000000.0,
+      "cash": 903000000.0,
+      "equity": 1545000000.0
      },
      {
       "year": "2023",
-      "revenue": 233662000.0,
-      "operating_income": 20633000.0,
-      "net_income": 12672000.0,
-      "eps": 0.09,
-      "operating_cash_flow": -31413000.0,
-      "free_cash_flow": -31413000.0,
-      "total_debt": 110795000.0,
-      "cash": 92933000.0,
-      "equity": 160502000.0
+      "revenue": 3865000000.0,
+      "operating_income": -287000000.0,
+      "net_income": -246000000.0,
+      "eps": -0.47,
+      "operating_cash_flow": 135000000.0,
+      "free_cash_flow": 93000000.0,
+      "total_debt": 33000000.0,
+      "cash": 605000000.0,
+      "equity": 1194000000.0
      },
      {
       "year": "2022",
-      "revenue": 2785000.0,
-      "operating_income": -218316000.0,
-      "net_income": -223812000.0,
-      "eps": -1.65,
-      "operating_cash_flow": -176170000.0,
-      "free_cash_flow": -176184000.0,
-      "total_debt": 83060000.0,
-      "cash": 102304000.0,
-      "equity": 58587000.0
+      "revenue": 2731000000.0,
+      "operating_income": -384000000.0,
+      "net_income": -275000000.0,
+      "eps": -0.72,
+      "operating_cash_flow": -156000000.0,
+      "free_cash_flow": -189000000.0,
+      "total_debt": 94000000.0,
+      "cash": 547000000.0,
+      "equity": 1098000000.0
      }
     ]
    },
    "valuation": {
-    "trailing_pe": 98.1791,
-    "forward_pe": 29.04194,
-    "price_to_book": 16.110703,
+    "trailing_pe": 37.833332,
+    "forward_pe": 19.375986,
+    "price_to_book": 8.635556,
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-23T01:27:31.265200+00:00"
+   "updated": "2026-12-24T01:31:20.083650+00:00"
   },
   "TTEC": {
    "ticker": "TTEC",
    "name": "TTEC Holdings, Inc.",
    "sector": "Technology",
    "industry": "Information Technology Services",
-   "market_cap": 207408800,
+   "market_cap": 188643248,
    "description": "TTEC Holdings, Inc. operates as a customer experience (CX) company that designs, builds, and operates technology-enabled customer experiences across live interaction channels. It operates through TTEC Digital and TTEC Engage segments. The TTEC Digital segment provides CX technologies for contact center as a service, customer relationship management, and artificial intelligence (AI) and analytics; creates and implements strategic CX transformation roadmaps; sells, operates, and provides managed services for cloud platforms and premise based CX technologies; creates proprietary IP to support ind",
-   "price": 4.2,
+   "price": 3.82,
    "analyst": {
     "recommendation": "의견 없음",
     "count": 1,
     "target_mean": 3.0,
     "target_low": 3.0,
     "target_high": 3.0,
-    "upside_pct": -28.6,
+    "upside_pct": -21.5,
     "breakdown": {
      "strong_buy": 0,
      "buy": 1,
@@ -3382,28 +4649,28 @@
    },
    "valuation": {
     "trailing_pe": null,
-    "forward_pe": 3.5146441,
-    "price_to_book": 3.097345,
+    "forward_pe": 3.1966524,
+    "price_to_book": 2.817109,
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-23T01:27:31.265200+00:00"
+   "updated": "2026-12-24T01:31:20.083650+00:00"
   },
   "TXN": {
    "ticker": "TXN",
    "name": "Texas Instruments Incorporated",
    "sector": "Technology",
    "industry": "Semiconductors",
-   "market_cap": 266692984832,
+   "market_cap": 268374343680,
    "description": "Texas Instruments Incorporated designs, manufactures, and sells semiconductors to electronics designers and manufacturers in the United States, China, the rest of Asia, Europe, the Middle East, Africa, Japan, and internationally. It operates through Analog and Embedded Processing segments. The Analog segment offers power products to manage power requirements across various voltage levels, including battery-management solutions, DC/DC switching regulators, AC/DC and isolated controllers and converters, power switches, linear regulators, voltage references, multiphase controllers and power stage",
-   "price": 291.86,
+   "price": 293.7,
    "analyst": {
     "recommendation": "매수",
     "count": 29,
     "target_mean": 341.55173,
     "target_low": 278.0,
     "target_high": 422.0,
-    "upside_pct": 17.0,
+    "upside_pct": 16.3,
     "breakdown": {
      "strong_buy": 2,
      "buy": 19,
@@ -3507,10 +4774,10 @@
      }
     },
     "altman": {
-     "z": 12.33,
+     "z": 12.38,
      "zone": "안전"
     },
-    "summary": "재무건전성 종합 A (매우 좋음) · 부채가 현금보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 7/9 (우량) · 알트만 Z 12.33 (안전)",
+    "summary": "재무건전성 종합 A (매우 좋음) · 부채가 현금보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 7/9 (우량) · 알트만 Z 12.38 (안전)",
     "cash": 8142000128,
     "debt": 13555000320,
     "years": [
@@ -3565,13 +4832,13 @@
     ]
    },
    "valuation": {
-    "trailing_pe": 37.854733,
-    "forward_pe": 24.791084,
-    "price_to_book": 13.904716,
+    "trailing_pe": 39.003986,
+    "forward_pe": 24.947378,
+    "price_to_book": 13.992378,
     "peg": null
    },
    "news": [],
-   "updated": "2026-12-23T01:27:31.265200+00:00"
+   "updated": "2026-12-24T01:31:20.083650+00:00"
   }
  },
  "market": "us"
