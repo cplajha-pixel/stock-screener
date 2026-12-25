@@ -23,7 +23,6 @@ ALB,Albemarle Corporation,Materials,True,False
 ALGN,Align Technology,Health Care,True,False
 ALL,Allstate,Financials,True,False
 ALLE,Allegion,Industrials,True,False
-ALNY,Alnylam Pharmaceuticals,Health Care,False,True
 AMAT,Applied Materials,Information Technology,True,True
 AMCR,Amcor,Materials,True,False
 AMD,Advanced Micro Devices,Information Technology,True,True
@@ -33,6 +32,7 @@ AMP,Ameriprise Financial,Financials,True,False
 AMT,American Tower,Real Estate,True,False
 AMZN,Amazon,Consumer Discretionary,True,True
 ANET,Arista Networks,Information Technology,True,False
+ANT,Anthropic,Technology,False,True
 AON,Aon plc,Financials,True,False
 AOS,A. O. Smith,Industrials,True,False
 APA,APA Corporation,Energy,True,False
@@ -41,7 +41,6 @@ APH,Amphenol,Information Technology,True,False
 APO,Apollo Global Management,Financials,True,False
 APP,AppLovin,Communication Services,True,True
 APTV,Aptiv,Consumer Discretionary,True,False
-ARE,Alexandria Real Estate Equities,Real Estate,True,False
 ARES,Ares Management,Financials,True,False
 ARM,Arm Holdings,Technology,False,True
 ASML,ASML Holding,Technology,False,True
@@ -119,7 +118,6 @@ CRH,CRH plc,Materials,True,False
 CRL,Charles River Laboratories,Health Care,True,False
 CRM,Salesforce,Information Technology,True,False
 CRWD,CrowdStrike,Information Technology,True,True
-CRWV,CoreWeave,Technology,False,True
 CSCO,Cisco,Information Technology,True,True
 CSGP,CoStar Group,Real Estate,True,False
 CSX,CSX Corporation,Industrials,True,True
@@ -152,7 +150,7 @@ DTE,DTE Energy,Utilities,True,False
 DUK,Duke Energy,Utilities,True,False
 DVA,DaVita,Health Care,True,False
 DVN,Devon Energy,Energy,True,False
-DXCM,Dexcom,Health Care,True,True
+DXCM,Dexcom,Health Care,True,False
 EBAY,eBay Inc.,Consumer Discretionary,True,False
 ECHO,EchoStar,Communication Services,True,False
 ECL,Ecolab,Materials,True,False
@@ -212,7 +210,7 @@ GILD,Gilead Sciences,Health Care,True,True
 GIS,General Mills,Consumer Staples,True,False
 GL,Globe Life,Financials,True,False
 GLW,Corning Inc.,Information Technology,True,False
-GM,General Motors,Consumer Discretionary,True,False
+GM,General Motors,Consumer Discretionary,True,True
 GNRC,Generac,Industrials,True,False
 GOOG,Alphabet Inc. (Class C),Communication Services,True,True
 GOOGL,Alphabet Inc. (Class A),Communication Services,True,True
@@ -228,7 +226,7 @@ HCA,HCA Healthcare,Health Care,True,False
 HD,Home Depot (The),Consumer Discretionary,True,False
 HIG,Hartford (The),Financials,True,False
 HII,Huntington Ingalls Industries,Industrials,True,False
-HLT,Hilton Worldwide,Consumer Discretionary,True,False
+HLT,Hilton Worldwide,Consumer Discretionary,True,True
 HON,Honeywell Technologies,Industrials,True,True
 HONA,Honeywell Aerospace,Industrials,True,True
 HOOD,Robinhood Markets,Financials,True,False
@@ -274,7 +272,7 @@ KHC,Kraft Heinz,Consumer Staples,True,False
 KIM,Kimco Realty,Real Estate,True,False
 KKR,KKR & Co.,Financials,True,False
 KLAC,KLA Corporation,Information Technology,True,True
-KMB,Kimberly-Clark,Consumer Staples,True,False
+KMB,Kimberly-Clark,Consumer Staples,True,True
 KMI,Kinder Morgan,Energy,True,False
 KO,Coca-Cola Company (The),Consumer Staples,True,False
 KR,Kroger,Consumer Staples,True,False
@@ -288,6 +286,7 @@ LIN,Linde plc,Materials,True,True
 LITE,Lumentum,Information Technology,True,True
 LLY,Lilly (Eli),Health Care,True,False
 LMT,Lockheed Martin,Industrials,True,False
+LNG,Cheniere Energy,Energy,True,False
 LNT,Alliant Energy,Utilities,True,False
 LOW,Lowe's,Consumer Discretionary,True,False
 LRCX,Lam Research,Information Technology,True,True
@@ -301,9 +300,10 @@ MAA,Mid-America Apartment Communities,Real Estate,True,False
 MAR,Marriott International,Consumer Discretionary,True,True
 MAS,Masco,Industrials,True,False
 MCD,McDonald's,Consumer Discretionary,True,False
-MCHP,Microchip Technology,Information Technology,True,True
+MCHP,Microchip Technology,Information Technology,True,False
 MCK,McKesson,Health Care,True,False
 MCO,Moody's Corporation,Financials,True,False
+MDLN,Medline Inc.,Health Care,False,True
 MDLZ,Mondelez International,Consumer Staples,True,True
 MDT,Medtronic,Health Care,True,False
 MELI,Mercado Libre,Consumer Discretionary,False,True
@@ -315,7 +315,6 @@ MLM,Martin Marietta Materials,Materials,True,False
 MMM,3M,Industrials,True,False
 MNST,Monster Beverage,Consumer Staples,True,True
 MO,Altria,Consumer Staples,True,False
-MOS,Mosaic Company (The),Materials,True,False
 MPC,Marathon Petroleum,Energy,True,False
 MPWR,Monolithic Power Systems,Information Technology,True,True
 MRK,Merck & Co.,Health Care,True,False
@@ -352,7 +351,7 @@ NWS,News Corp (Class B),Communication Services,True,False
 NWSA,News Corp (Class A),Communication Services,True,False
 NXPI,NXP Semiconductors,Information Technology,True,True
 O,Realty Income,Real Estate,True,False
-ODFL,Old Dominion,Industrials,True,True
+ODFL,Old Dominion,Industrials,True,False
 OKE,Oneok,Energy,True,False
 OKTA,"Okta, Inc.",Information Technology,True,False
 OMC,Omnicom Group,Communication Services,True,False
@@ -403,6 +402,7 @@ RKLB,Rocket Lab,Industrials,False,True
 RKT,Rocket Companies,Financials,True,False
 RL,Ralph Lauren Corporation,Consumer Discretionary,True,False
 RMD,ResMed,Health Care,True,False
+ROIV,Roivant Sciences,Health Care,True,False
 ROK,Rockwell Automation,Industrials,True,False
 ROL,"Rollins, Inc.",Industrials,True,False
 ROP,Roper Technologies,Information Technology,True,True
