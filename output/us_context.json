@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T01:59:03Z",
+ "generated_at": "2027-01-02T02:04:18Z",
  "count": 15,
  "items": {
   "AEYE": {
@@ -184,7 +184,7 @@
     "peg": null
    },
    "news": [],
-   "updated": "2027-01-01T01:59:03.576580+00:00"
+   "updated": "2027-01-02T02:04:18.615107+00:00"
   },
   "AMC": {
    "ticker": "AMC",
@@ -368,7 +368,7 @@
     "peg": null
    },
    "news": [],
-   "updated": "2027-01-01T01:59:03.576580+00:00"
+   "updated": "2027-01-02T02:04:18.615107+00:00"
   },
   "APA": {
    "ticker": "APA",
@@ -546,13 +546,13 @@
     ]
    },
    "valuation": {
-    "trailing_pe": 6.933333,
+    "trailing_pe": 6.736177,
     "forward_pe": 7.537311,
     "price_to_book": 2.018557,
     "peg": null
    },
    "news": [],
-   "updated": "2027-01-01T01:59:03.576580+00:00"
+   "updated": "2027-01-02T02:04:18.615107+00:00"
   },
   "APP": {
    "ticker": "APP",
@@ -736,7 +736,7 @@
     "peg": null
    },
    "news": [],
-   "updated": "2027-01-01T01:59:03.576580+00:00"
+   "updated": "2027-01-02T02:04:18.615107+00:00"
   },
   "BBNX": {
    "ticker": "BBNX",
@@ -920,7 +920,7 @@
     "peg": null
    },
    "news": [],
-   "updated": "2027-01-01T01:59:03.576580+00:00"
+   "updated": "2027-01-02T02:04:18.615107+00:00"
   },
   "CBIO": {
    "ticker": "CBIO",
@@ -1050,7 +1050,7 @@
     "peg": null
    },
    "news": [],
-   "updated": "2027-01-01T01:59:03.576580+00:00"
+   "updated": "2027-01-02T02:04:18.615107+00:00"
   },
   "EOG": {
    "ticker": "EOG",
@@ -1212,13 +1212,13 @@
     ]
    },
    "valuation": {
-    "trailing_pe": 9.4490185,
+    "trailing_pe": 9.632021,
     "forward_pe": 8.998273,
     "price_to_book": 2.3435535,
     "peg": null
    },
    "news": [],
-   "updated": "2027-01-01T01:59:03.576580+00:00"
+   "updated": "2027-01-02T02:04:18.615107+00:00"
   },
   "FTNT": {
    "ticker": "FTNT",
@@ -1397,12 +1397,12 @@
    },
    "valuation": {
     "trailing_pe": 69.8268,
-    "forward_pe": 54.767235,
+    "forward_pe": 54.74002,
     "price_to_book": 69.849625,
     "peg": null
    },
    "news": [],
-   "updated": "2027-01-01T01:59:03.576580+00:00"
+   "updated": "2027-01-02T02:04:18.615107+00:00"
   },
   "LLY": {
    "ticker": "LLY",
@@ -1586,7 +1586,7 @@
     "peg": null
    },
    "news": [],
-   "updated": "2027-01-01T01:59:03.576580+00:00"
+   "updated": "2027-01-02T02:04:18.615107+00:00"
   },
   "LSCC": {
    "ticker": "LSCC",
@@ -1770,7 +1770,7 @@
     "peg": null
    },
    "news": [],
-   "updated": "2027-01-01T01:59:03.576580+00:00"
+   "updated": "2027-01-02T02:04:18.615107+00:00"
   },
   "PRCT": {
    "ticker": "PRCT",
@@ -1804,7 +1804,7 @@
     "pct_of_float": 14.1,
     "days_to_cover": 6.48,
     "level": "보통",
-    "institutions_pct": 100.4,
+    "institutions_pct": 100.3,
     "insiders_pct": 3.5
    },
    "health": {
@@ -1954,7 +1954,7 @@
     "peg": null
    },
    "news": [],
-   "updated": "2027-01-01T01:59:03.576580+00:00"
+   "updated": "2027-01-02T02:04:18.615107+00:00"
   },
   "QNT": {
    "ticker": "QNT",
@@ -2114,7 +2114,7 @@
     "peg": null
    },
    "news": [],
-   "updated": "2027-01-01T01:59:03.576580+00:00"
+   "updated": "2027-01-02T02:04:18.615107+00:00"
   },
   "STFS": {
    "ticker": "STFS",
@@ -2286,7 +2286,7 @@
     "peg": null
    },
    "news": [],
-   "updated": "2027-01-01T01:59:03.576580+00:00"
+   "updated": "2027-01-02T02:04:18.615107+00:00"
   },
   "TGTX": {
    "ticker": "TGTX",
@@ -2320,7 +2320,7 @@
     "pct_of_float": 26.1,
     "days_to_cover": 14.02,
     "level": "매우 높음",
-    "institutions_pct": 79.0,
+    "institutions_pct": 78.9,
     "insiders_pct": 7.5
    },
    "health": {
@@ -2405,8 +2405,11 @@
       "자산회전율 개선": true
      }
     },
-    "altman": null,
-    "summary": "재무건전성 종합 B (좋음) · 부채가 현금보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 5/9 (보통)",
+    "altman": {
+     "z": 14.31,
+     "zone": "안전"
+    },
+    "summary": "재무건전성 종합 B (좋음) · 부채가 현금보다 많음 · 현금을 벌고 있음 · 피오트로스키 F점수 5/9 (보통) · 알트만 Z 14.31 (안전)",
     "cash": 504671008,
     "debt": 754372992,
     "years": [
@@ -2467,7 +2470,7 @@
     "peg": null
    },
    "news": [],
-   "updated": "2027-01-01T01:59:03.576580+00:00"
+   "updated": "2027-01-02T02:04:18.615107+00:00"
   },
   "TXN": {
    "ticker": "TXN",
@@ -2501,7 +2504,7 @@
     "pct_of_float": 2.8,
     "days_to_cover": 2.94,
     "level": "낮음",
-    "institutions_pct": 92.6,
+    "institutions_pct": 92.5,
     "insiders_pct": 0.3
    },
    "health": {
@@ -2651,7 +2654,7 @@
     "peg": null
    },
    "news": [],
-   "updated": "2027-01-01T01:59:03.576580+00:00"
+   "updated": "2027-01-02T02:04:18.615107+00:00"
   }
  },
  "market": "us"
